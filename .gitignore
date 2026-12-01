@@ -9,3 +9,6 @@ out/*.mp4
 # Local tool environments (recreate with scripts/setup.sh)
 .venv-whisperx/
 __pycache__/
+
+# Local backup archives of this repo
+*.zip
