@@ -107,3 +107,11 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 | # | Title | Length | Voice credits | Thumbnail | Status |
 |---|---|---|---|---|---|
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
+
+## 10. Channel branding
+
+- **Name:** What If: You Decide · **Handle:** @YouDecideWhatIf (not found in vidIQ's index on Dec 1 2026; YouTube confirms availability when claimed).
+- Alternatives considered: "Pick A or B" (taken).
+- **Profile picture:** `out/channel/Profile-Picture.png` (800×800) — the kid's shocked face + yellow "?" on a yellow sunburst.
+- **Banner:** `out/channel/Banner.png` (2560×1440; `Banner-Guides.png` shows the 1546×423 all-device safe area) — day/night split, kid + Biscuit, title, A/B buttons, "YOU VOTE. THE STORY CHANGES."
+- Source: `src/channel/Branding.tsx` (Remotion `<Still>`s in the "Channel" folder).
