@@ -110,8 +110,9 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 
 ## 10. Channel branding
 
-- **Name:** What If: You Decide · **Handle:** @YouDecideWhatIf (not found in vidIQ's index on Dec 1 2026; YouTube confirms availability when claimed).
-- Alternatives considered: "Pick A or B" (taken).
+- **Name:** What If: You Decide · **Handle:** to be confirmed (first choice @YouDecideWhatIf was taken on YouTube).
+- Alternatives considered: "Pick A or B" (taken). @YouDecideWhatIf turned out to be unavailable on YouTube; try @WhatIfYouDecide, @YouDecideWhatIfs, @WhatIfYouDecideTV, @WhatIfVote, @WhatIfYouChoose.
+- **Channel description:** `channel-description.md` (paste into YouTube Studio → Customization → Basic info).
 - **Profile picture:** `out/channel/Profile-Picture.png` (800×800) — the kid's shocked face + yellow "?" on a yellow sunburst.
 - **Banner:** `out/channel/Banner.png` (2560×1440; `Banner-Guides.png` shows the 1546×423 all-device safe area) — day/night split, kid + Biscuit, title, A/B buttons, "YOU VOTE. THE STORY CHANGES."
 - Source: `src/channel/Branding.tsx` (Remotion `<Still>`s in the "Channel" folder).
