@@ -92,7 +92,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 
 - Huge shocked **face of our kid** on the left, filling ~40 % of the frame.
 - One **big concept image** on the right (Ep 1: Earth full of people-dots fading to one, circled in red).
-- **2–3 words max** in giant outlined text, white + yellow (Ep 1: "8 BILLION → 1").
+- **2–3 words max** in giant outlined text, white + yellow (Ep 1: "NOT ALONE?" — the creator's pick; "8 BILLION → 1" scored highest with vidIQ at 94).
 - Tight crop, no empty space, strong contrast. Red circle/arrow on the mystery element.
 
 ## 8. Environment notes (cloud container)
@@ -106,7 +106,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 
 | # | Title | Length | Voice credits | Thumbnail | Status |
 |---|---|---|---|---|---|
-| 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
+| 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
 
 ## 10. Channel branding
 
@@ -116,3 +116,4 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 - **Profile picture:** `out/channel/Profile-Picture.png` (800×800) — the kid's shocked face + yellow "?" on a yellow sunburst.
 - **Banner:** `out/channel/Banner.png` (2560×1440; `Banner-Guides.png` shows the 1546×423 all-device safe area) — day/night split, kid + Biscuit, title, A/B buttons, "YOU VOTE. THE STORY CHANGES."
 - Source: `src/channel/Branding.tsx` (Remotion `<Still>`s in the "Channel" folder).
+- **Creator's taste (Ep 1):** preferred "NOT ALONE?" — the kid + Biscuit together, night sky, a mystery in the sky. Lead with characters + mood; use the vidIQ score as a tiebreaker, not the decider.

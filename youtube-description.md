@@ -52,5 +52,5 @@ what if, what if everyone disappeared, last person on earth, what if you were th
 
 ## Notes
 - Chapters: YouTube needs the first chapter at 0:00, at least 3 chapters, and each at least 10 seconds long. All of these qualify.
-- Thumbnail: out/thumbnails/thumb-Billion-v2.png (1280×720).
+- Thumbnail: out/thumbnails/thumb-NotAlone.png (1280×720) — creator's pick. Backup / A-B test: thumb-Billion-v2.png (vidIQ 94).
 - After a day or two, pin a comment such as "A or B? Reply below 👇" to collect votes in one place.
