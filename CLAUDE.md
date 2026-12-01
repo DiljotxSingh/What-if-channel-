@@ -1,0 +1,26 @@
+# YouTube "What If" channel workspace
+
+**Read `CHANNEL-BIBLE.md` first.** It holds the voice, characters, visual style, script DNA,
+thumbnail formula and the full production pipeline. Every new episode must reuse them.
+
+- Script rules: `script-rules.md`. Episode ideas: `ideas.md`.
+- Fresh container? Run `bash scripts/setup.sh` (npm install, whisperX venv, NLTK data, sound effects).
+
+## Tools
+- **Remotion** project at the root (`src/`, `public/`). Studio: `npm run dev` (port 3000).
+  Render with `--browser-executable=/opt/pw-browsers/chromium_headless_shell`.
+- Official Remotion skills live in `.agents/skills` (linked as `.claude/skills`). Start with `remotion-best-practices`.
+- **whisperX** lives in `.venv-whisperx` (Python 3.12):
+  `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
+  → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
+  Whispered lines are often missed — check gaps with ffmpeg `silencedetect` and patch them in.
+- Cues: `python3 scripts/make_cues.py` turns the word timings into `src/full/cues.ts` (frame per named moment).
+- Sound effects: `scripts/make_sfx.py` → `public/sfx/`.
+- ffmpeg is at `/usr/bin/ffmpeg`.
+
+## Code map
+- `src/demo/Kid.tsx`, `src/demo/Dog.tsx` — the main characters (never change their look between episodes).
+- `src/full/kit.tsx` (BigText, Stage, Glow, Heart, Bubble), `src/full/scene-kit.tsx` (useScene, Sfx, Room, Outdoors, Window, Card, Cross),
+  `src/full/props.tsx` (all props), `src/full/act1-3.tsx` (Ep 1 scenes), `src/full/WhatIfVanished.tsx` (Ep 1 timeline),
+  `src/full/Thumbnails.tsx` (thumbnail stills).
+- `src/tests/` — early style tests (not used).

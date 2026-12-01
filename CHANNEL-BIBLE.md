@@ -1,0 +1,109 @@
+# Channel Bible — "What If" series
+
+Everything needed to make the next video look, sound and read like the first one.
+Episode 1: **What If You Were the Last Person on Earth… Or Were You?** (7:19, Dec 2026).
+
+---
+
+## 1. Format
+
+- Second-person **"What If" story**, 6–9 min, animated, narrator only.
+- Ends with an **A/B choice**; the comment vote decides **Part 2**.
+- Everything is original: our own characters, our own art style (built in code), our own scripts.
+
+## 2. Voice (ElevenLabs)
+
+| Setting | Value |
+|---|---|
+| Voice | **Christian – Warm Documentary Narrator** |
+| voice_id | `KMLpM4tgKxYUlv81Ue0p` |
+| Model | `eleven_v4` (supports performance tags) |
+| Takes | 1 (`generations_count: 1`) |
+| Cost | ≈ 1 credit per character, tags included (Ep 1 ≈ 8,000 credits) |
+
+**Directing the read** (this is what made Ep 1 sound alive — see `script-directed.md`):
+- Keep the script words untouched; only add tags in `[brackets]` where the mood **changes** (a tag lasts until the next one).
+- Tags that worked: `[curious] [softly] [puzzled] [whispers] [nervous] [dramatically] [excited] [laughs] [chuckles] [sighs] [sarcastic] [mischievously] [ominously] [relieved] [disgusted] [determined] [warmly] [sad] [happy] [in awe] [gasps] [breathless] [crying] [serious] [pause] [slowly]`.
+- CAPS for one key word ("ZERO", "FREE"); `...` for longer pauses.
+- **Whisper the twist lines** (e.g. "But they weren't on Earth.") — they hit hardest.
+- **5,000-character limit per request:** split the directed script in two at a scene break, generate both, join with a 0.9 s pause (ffmpeg concat).
+- Always do a cheap test of the opening (~800 credits) before the full read when trying a new direction.
+
+## 3. Characters (code-drawn SVG puppets)
+
+### "You" — `src/demo/Kid.tsx`
+- Big round head, messy dark-brown hair with spiky fringe, light-brown skin, small ears.
+- **Mustard-yellow hoodie** (`#f2b33d`, shade `#d38f22`), hood strings, front pocket; **grey sweatpants** (`#6d7487`); white socks, no shoes.
+- Thick dark outline `#22160f` on everything.
+- Props: `pose` stand | walk | sit · `expr` neutral | surprised | curious | sad | happy | soft · `look`, `turn`, `headTilt`, `leftHand`/`rightHand` (kid-space points, shoulders at ±108,−392), `holding` (drawn between arms and hands). Auto-blinks and breathes.
+- The narrator never names him; he is the viewer.
+
+### Biscuit — `src/demo/Dog.tsx`
+- Small scruffy caramel mutt (`#c7843f`), cream muzzle/chest, big dark eyes.
+- **Left ear (viewer-right) stands up, right ear (viewer-left) flops** — keep this consistent.
+- **Red collar, gold round tag "BISCUIT".**
+- Props: `expr` neutral | sad | happy | excited | meh · `look` · `headTilt` · `earFlop` · `wag` (wags/sec) · `headDown` (eat/nudge) · `tagText/tagScale/tagSwing`.
+
+### Supporting cast / props — `src/full/props.tsx`
+Astronauts, doctor, lion, giraffe, alarm clock, phone, bed, TV, bus, cart, sports car (with driver slot), pizza, fridge, can shelf, gas pump, globe (day/night, city light), ISS, capsule, radio, boat, helicopter, star sky, skyline.
+
+## 4. Visual style rules
+
+- Flat 2D cartoon, thick dark outlines, warm lit rooms (radial `Glow`), soft vignette, saturated colours.
+- **On-screen text** (`BigText` in `src/full/kit.tsx`): Inter Display 900, white or yellow `#ffd23f`, thick dark stroke + drop shadow, pops in with overshoot, slight rotation. 1–4 words per beat; red `#ff6b6b` for danger.
+- One clear idea per shot; camera = slow push-ins and pans (`Stage s/cx/cy`).
+- Scenes are cut on **words**: every animation keys off a cue (see §6).
+- Fonts are local (Inter, Inter Display, JetBrains Mono) — no Google Fonts (blocked network).
+
+## 5. Script DNA
+
+Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, written in our own words). Short version:
+1. Open mid-moment (no intro); 2–3 quick "proof" beats; title question at ~0:30–0:50.
+2. Rules of the world + one limit → escalation ladder (each rung = real fact + payoff) → the cost → heart (a lovable side character) → **main twist at 65–75 %** → payoff → **second hook at 90–95 %** → A/B vote + "Part 2".
+3. Second person, present tense, mostly <10-word sentences, dry warm humour.
+4. Every real fact gets checked against a source before recording (list them in the description).
+5. Narrator words only in `script.md` — no headings, scene directions or emojis.
+
+Ep 1 files: `script.md` (clean), `script-directed.md` (voice tags), `ideas.md` (9 more episode ideas with search demand; ★ = strongest).
+
+## 6. Production pipeline (Ep 1 took one session)
+
+```
+1  Write script.md (follow script-rules.md), fact-check, ~150 wpm target
+2  Write script-directed.md (same words + tags); verify words identical
+3  ElevenLabs: test opening → full read in 2 halves → join → voiceover.mp3 (+ copy to public/)
+4  whisperX:  .venv-whisperx/bin/python scripts/transcribe.py voiceover.mp3 --model small
+5  Fix transcript: whispered lines are often MISSED — find them with
+   `ffmpeg -af silencedetect` and insert them into voiceover.words.json; fix misheard words
+6  Cues:      python3 scripts/make_cues.py   (edit the CUES list for the new script)
+7  Build scenes in src/<episode>/ using kit.tsx, scene-kit.tsx (useScene, Sfx, Room, Outdoors…), props.tsx
+8  QA: render one still per scene into contact sheets, fix, then full render:
+   npx remotion render <bundle> <CompositionId> out/<name>.mp4 --codec=h264 --crf=20 \
+     --browser-executable=/opt/pw-browsers/chromium_headless_shell --concurrency=4
+9  Thumbnail: <Still> in src/full/Thumbnails.tsx → render --scale=0.6667 (1280×720)
+   → upload to vidIQ (vidiq_upload_image) → vidiq_score_thumbnail → iterate (Ep 1 winner: 94/100)
+10 Title: vidiq_keyword_research + vidiq_generate_titles + vidiq_score_title (Ep 1: 99/100)
+11 youtube-description.md: hook, A/B vote, chapters from cues (each ≥10 s), real-science list, tags (<500 chars)
+```
+
+Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (remotion.media is blocked). Add new ones there.
+
+## 7. Thumbnail formula (what scored best)
+
+- Huge shocked **face of our kid** on the left, filling ~40 % of the frame.
+- One **big concept image** on the right (Ep 1: Earth full of people-dots fading to one, circled in red).
+- **2–3 words max** in giant outlined text, white + yellow (Ep 1: "8 BILLION → 1").
+- Tight crop, no empty space, strong contrast. Red circle/arrow on the mystery element.
+
+## 8. Environment notes (cloud container)
+
+- Network hosts added for this project: huggingface.co (+ HF CDNs), download.pytorch.org, elevenlabsusercontent.com, mcp.vidiq.com.
+- whisperX env lives in `.venv-whisperx` (Python 3.12) — not in git; recreate with `scripts/setup.sh`.
+- Chromium for rendering: `/opt/pw-browsers/chromium_headless_shell`.
+- Rendered videos (`out/*.mp4`) are not in git (too big); thumbnails are.
+
+## 9. Episode log
+
+| # | Title | Length | Voice credits | Thumbnail | Status |
+|---|---|---|---|---|---|
+| 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |

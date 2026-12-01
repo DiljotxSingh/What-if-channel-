@@ -1,0 +1,114 @@
+{
+  "text": "Welcome back to the channel. Today we are building a video with emotion and whisper ex.",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.031,
+      "end": 1.54,
+      "text": "Welcome back to the channel."
+    },
+    {
+      "start": 1.983,
+      "end": 5.344,
+      "text": "Today we are building a video with emotion and whisper ex."
+    }
+  ],
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0.031,
+      "end": 0.474,
+      "score": 0.924
+    },
+    {
+      "word": "back",
+      "start": 0.534,
+      "end": 0.735,
+      "score": 0.997
+    },
+    {
+      "word": "to",
+      "start": 0.836,
+      "end": 0.957,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 0.997,
+      "end": 1.118,
+      "score": 0.906
+    },
+    {
+      "word": "channel.",
+      "start": 1.158,
+      "end": 1.54,
+      "score": 0.927
+    },
+    {
+      "word": "Today",
+      "start": 1.983,
+      "end": 2.325,
+      "score": 0.846
+    },
+    {
+      "word": "we",
+      "start": 2.366,
+      "end": 2.486,
+      "score": 0.899
+    },
+    {
+      "word": "are",
+      "start": 2.527,
+      "end": 2.627,
+      "score": 0.749
+    },
+    {
+      "word": "building",
+      "start": 2.667,
+      "end": 3.05,
+      "score": 0.857
+    },
+    {
+      "word": "a",
+      "start": 3.09,
+      "end": 3.151,
+      "score": 0.809
+    },
+    {
+      "word": "video",
+      "start": 3.191,
+      "end": 3.573,
+      "score": 0.815
+    },
+    {
+      "word": "with",
+      "start": 3.613,
+      "end": 3.795,
+      "score": 0.753
+    },
+    {
+      "word": "emotion",
+      "start": 3.855,
+      "end": 4.338,
+      "score": 0.884
+    },
+    {
+      "word": "and",
+      "start": 4.579,
+      "end": 4.7,
+      "score": 0.878
+    },
+    {
+      "word": "whisper",
+      "start": 4.761,
+      "end": 5.143,
+      "score": 0.703
+    },
+    {
+      "word": "ex.",
+      "start": 5.223,
+      "end": 5.344,
+      "score": 0.787
+    }
+  ]
+}

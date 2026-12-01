@@ -1,0 +1,103 @@
+# Script Rules for "What If" Videos
+
+These rules come from studying the 3 most-viewed long-form videos on @IfverseTales (Ifverse):
+
+| Video | Views | Length | Notes |
+|---|---|---|---|
+| What If Your Reaction Time Was 10x Faster? | 4.77M | 7:13 | Ends on a cliffhanger that sets up a sequel |
+| What If You Had 500 IQ? | 1.49M | 8:56 | Ends by asking for "Part Two" |
+| What If One Second Felt Like Ten? | 707K | 6:47 | The Part 2 of the reaction-time video |
+
+The rules are written in my own words. No lines are taken from the videos.
+
+---
+
+## 1. Length and pacing
+
+- **Aim for 6–9 minutes.** All three hits land there. The channel's 20+ minute "full movie" cuts get far fewer views.
+- **Keep it fast and short.** Narration plus dialogue runs at a quick pace, roughly 130–150 words a minute (my estimate). That means around 900–1,300 words a script.
+- **Change something every 10–20 seconds:** a new example, a new number, a new character or a new location. No idea stays on screen longer than that.
+
+## 2. The first 30 seconds (the hook)
+
+1. **Open in the middle of a moment, never with an intro.** The first line is the power already happening in an ordinary scene (breakfast, a dropped object, a fight already underway). No "Hey guys", and no "In this video".
+2. **Show it 2–3 times in quick succession**, each more impressive than the last, so the viewer understands the power before it's named.
+3. **Let a bystander react** with a short line of disbelief. This gives the viewer permission to be impressed.
+4. **Give the real-world number next to the "you" number.** State what a normal person scores and what you score. The gap is the hook ("normal is X; you are 10X").
+5. **Say the title question out loud at about 0:30–0:50**, after the viewer is already hooked, not before.
+6. **Promise two sides:** the power will be amazing *and* it will cost something. This opens a loop the viewer wants closed.
+7. **For a Part 2, open with a flash-forward** to the most dangerous scene, then jump back with a "days earlier" line. The first scene of a Part 2 also calls back to how Part 1 ended.
+
+## 3. Story structure (the timeline)
+
+Percentages are positions in the video. The three videos follow this shape closely.
+
+| Section | Where | What happens |
+|---|---|---|
+| **Hook** | 0–8% | Power shown in everyday moments, then the normal-vs-you number, then the title question. |
+| **Rules of the power** | 8–15% | Explain how it works in 3 simple steps, plus **one clear limit** (e.g. the mind is faster but the body isn't). The limit matters later. |
+| **Escalation montage** | 15–55% | A ladder of examples, each bigger than the last: home → street → games → sport/school → national level. Every rung = one real fact + one payoff. Alternate upsides with small downsides. |
+| **The cost** | ~55–65% | The price shows up: boredom, headaches, hunger, isolation, being watched or tested. Plant at least one cost early so it can come back at the end. |
+| **Heart / setup** | ~40–55% (in story-led videos) | Bring in one person you care about (a parent, a sibling, a kid) and give them a small, concrete detail that makes them lovable. |
+| **Crisis + main twist** | **~65–75%** | A time jump ("two years later") or a sudden threat. The twist is a **choice or a reveal**: winning versus saving someone, or the mentor turns out to be the one in danger. |
+| **Payoff** | 75–90% | The power is used *morally*, not for gain. Something set up earlier pays off (an early fact or flaw returns, now meaning something new). |
+| **Final hook** | **~90–95%** | A second, smaller twist that opens the next part: a stranger arrives, a screen turns on by itself, someone is suddenly one step ahead of you. |
+| **Ending + call to action** | last 15–20 s | Question to the viewer, then like and subscribe tied to the next part. |
+
+Extra rules for the middle:
+- **Use segment labels** to make it easy to follow: "Test one / Test two / Test three", "Plus / Minus", or named sports or places.
+- **Return to the opening scene** in the middle if the video started with a flash-forward. Show the failure first, then the fix.
+- **Add a short "is this real?" section near the end** of science-heavy episodes: 2–3 true facts that tie the fantasy to the real world (sports rules, how animals perceive, real measurements).
+
+## 4. Sentences: length, tone and point of view
+
+- **Second person, present tense, from start to finish.** The narrator says "you" and describes what is happening now. The viewer *is* the main character.
+- **Give the hero a name, but only in other characters' dialogue.** Side characters call them by name, while the narration keeps saying "you". This keeps the viewer inside the story and still makes it feel like a story.
+- **Short sentences.** Most are 3–10 words. Fragments are allowed and encouraged ("One chip. One wire. Done.").
+- **Pause before the payoff.** Use an ellipsis or a line break right before the reveal word, so the voiceover can hold for a beat.
+- **One-word verdicts after an example** (e.g. "Saved.", "Caught.") work well when repeated as a rhythm.
+- **Every big claim gets a concrete number**: speed, distance, time, score. Compare it with what a normal person or a professional manages.
+- **Tone: dry, warm and a little funny.** Make one light joke every minute or so, often a sarcastic aside from the narrator or a deadpan reply from the hero. Stay sincere in emotional scenes and drop the jokes there.
+- **Dialogue lines are short, everyday speech** from 2–4 side characters (friend, parent, mentor, rival). Each has one clear job: to react, warn or challenge.
+- **Use the power's own logic in the wording.** A super-smart hero answers in short, precise lines; a super-fast hero gets one-word action beats.
+
+## 5. Where the twist goes
+
+- **The main twist goes at about 65–75%** (around 4:30–5:30 in a 7-minute video).
+- **Make the twist a choice or a reveal, not just an action scene:**
+  - a **choice**: winning versus doing the right thing, where the hero picks the right thing and pays for it;
+  - a **reveal**: the helper or mentor is the one who needs saving, or the power has a hidden end point.
+- **The twist must use the limit or the cost** set up in the rules section. Nothing comes out of nowhere.
+- **Turn the loss into a win right away.** The hero loses the obvious prize and gains respect, love or a bigger opportunity.
+- **Add a second, smaller twist at about 90–95%** to open the next part.
+
+## 6. How each video ends
+
+1. **Close the emotional loop.** Bring back the early flaw or cost and resolve it (for example, the hero who could never feel surprised finally does).
+2. **Then open a new loop:** a mysterious invitation, a stranger, a rival who is faster or smarter. Leave it unanswered.
+3. **Ask the viewer one question about themselves**: what they would do with the power, or which side they would pick.
+4. **Tie the like button to a specific moment** ("like if you'd have made the same choice").
+5. **Name the next part** ("subscribe for Part 2/Part 3"). The sequel promise is part of the format.
+
+### Your format: the A/B vote ending
+
+Ifverse ends with an open question. **Your channel should replace it with a clear choice**, built from the same pieces:
+- Freeze on the final hook, then show **two options on screen (A and B)**, each one short line.
+- **Both options must be good.** A safe path versus a risky path, or a selfish choice versus a heroic one. There should be no obvious right answer.
+- **Ask people to vote in the comments**, and promise that the winning choice becomes Part 2.
+- **Open Part 2 by naming the winning option** and thanking voters, then go straight into a flash-forward hook (rule 2.7).
+
+## 7. Quick checklist before recording
+
+- [ ] First line shows the power happening, with no intro
+- [ ] Normal-vs-you number within the first 30 seconds
+- [ ] Title question said out loud by about 0:45
+- [ ] One clear limit explained early
+- [ ] At least 5 escalating examples, each with a real fact
+- [ ] One lovable side character with a specific detail
+- [ ] Cost planted early and paid off at the end
+- [ ] Main twist (choice or reveal) at 65–75%
+- [ ] Second hook at 90–95%
+- [ ] A/B choice, comment vote and a promise of Part 2
+- [ ] Present tense and "you" throughout; most sentences under 10 words
+- [ ] Total length 6–9 minutes
