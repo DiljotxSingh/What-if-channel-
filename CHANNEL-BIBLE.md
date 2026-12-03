@@ -27,7 +27,7 @@ Episode 1: **What If You Were the Last Person on Earth… Or Were You?** (7:19, 
 - CAPS for one key word ("ZERO", "FREE"); `...` for longer pauses.
 - **Whisper the twist lines** (e.g. "But they weren't on Earth.") — they hit hardest.
 - **5,000-character limit per request:** split the directed script in two at a scene break, generate both, join with a 0.9 s pause (ffmpeg concat).
-- Always do a cheap test of the opening (~800 credits) before the full read when trying a new direction.
+- **Record ONCE, directed, no test** (creator's rule since Ep 2 — re-records waste credits). Write the tags carefully up front; Ep 2's single directed take (9,707 chars) needed no redo.
 
 ## 3. Characters (code-drawn SVG puppets)
 
@@ -46,6 +46,14 @@ Episode 1: **What If You Were the Last Person on Earth… Or Were You?** (7:19, 
 
 ### Supporting cast / props — `src/full/props.tsx`
 Astronauts, doctor, lion, giraffe, alarm clock, phone, bed, TV, bus, cart, sports car (with driver slot), pizza, fridge, can shelf, gas pump, globe (day/night, city light), ISS, capsule, radio, boat, helicopter, star sky, skyline.
+
+### Recurring humans — `src/characters/Person.tsx` (since Ep 2; same proportions/outline as "You")
+`<Person who=… />` with the same pose/expr/look/turn/hands/holding props as Kid. Presets in `LOOKS`:
+- **Rosa** (`rosa`) — 81, neighbour in 4B: grey bun, round glasses, lavender cardigan, skirt, wrinkles. Ham-radio operator, Morse teacher.
+- **Mr. Patel** (`patel`) — neighbour: short black hair with grey streaks, moustache, green top.
+- `barista` (ponytail, teal apron), `nurse` (teal scrubs), `traveller` (glasses, blue top), `girl` (pigtails, red, small).
+- **Gerald** — Rosa's old radio (`<Gerald on signal />`), a character in his own right. `TeaCup` too.
+Ep 2 props: `src/ep02/props2.tsx` (BigPhone, Spinner, ATM, CardMachine, Wallet, ShoeBox, DepartureBoard, Hatchback, SmartDoor, MarketShelf, Truck, SeabedCables, Anchor, CableShip, MorseKey, IndexCard, CatTeaCozy, AppTile…).
 
 ## 4. Visual style rules
 
@@ -71,11 +79,12 @@ Ep 1 files: `script.md` (clean), `script-directed.md` (voice tags), `ideas.md` (
 ```
 1  Write script.md (follow script-rules.md), fact-check, ~150 wpm target
 2  Write script-directed.md (same words + tags); verify words identical
-3  ElevenLabs: test opening → full read in 2 halves → join → voiceover.mp3 (+ copy to public/)
+3  ElevenLabs: ONE directed full read in 2 halves (no test take) → join → voiceover.mp3 (+ copy to public/)
 4  whisperX:  .venv-whisperx/bin/python scripts/transcribe.py voiceover.mp3 --model small
 5  Fix transcript: whispered lines are often MISSED — find them with
    `ffmpeg -af silencedetect` and insert them into voiceover.words.json; fix misheard words
-6  Cues:      python3 scripts/make_cues.py   (edit the CUES list for the new script)
+6  Cues:      python3 scripts/make_cues.py --words <words.json> --cues <cues.txt> --out src/<ep>/cues.ts
+             cues.txt: `name  phrase with |target word` per line; `a || b` = alternatives (earliest wins)
 7  Build scenes in src/<episode>/ using kit.tsx, scene-kit.tsx (useScene, Sfx, Room, Outdoors…), props.tsx
 8  QA: render one still per scene into contact sheets, fix, then full render:
    npx remotion render <bundle> <CompositionId> out/<name>.mp4 --codec=h264 --crf=20 \
@@ -107,7 +116,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 | # | Title | Length | Voice credits | Thumbnail | Status |
 |---|---|---|---|---|---|
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
-| 2 | What If the Internet Went Dark Around the World? (working title) | ~10:00 (1,544 words) | — | — | Script written: episodes/ep02-internet-blackout/script.md — awaiting approval, then directed read |
+| 2 | What If the Internet Went Dark Around the World? (working title) | 9:16 | ≈ 9,700 | — | Video rendered: out/WhatIf-Internet-Blackout.mp4 (src/ep02/, episodes/ep02-internet-blackout/). Part 2 vote: A (keep it off, with Rosa) vs B (answer the phone) |
 
 ## 10. Channel branding
 

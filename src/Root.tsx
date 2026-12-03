@@ -2,6 +2,8 @@ import { Composition, Folder, Still } from "remotion";
 import { BiscuitDemo } from "./demo/BiscuitDemo";
 import { WhatIfVanished } from "./full/WhatIfVanished";
 import { Banner, BannerGuides, ProfilePicture } from "./channel/Branding";
+import { CastLineup } from "./ep02/CastLineup";
+import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
 import { ThumbAlone, ThumbBillion, ThumbBillion2, ThumbNotAlone } from "./full/Thumbnails";
 import { Blueprint } from "./tests/Blueprint";
 import { NeonNoir } from "./tests/NeonNoir";
@@ -18,6 +20,17 @@ export const RemotionRoot: React.FC = () => {
       width={1920}
       height={1080}
     />
+    <Composition
+      id="WhatIf-Internet-Blackout"
+      component={WhatIfBlackout}
+      durationInFrames={16694}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Folder name="Ep02">
+      <Still id="Ep02-Cast" component={CastLineup} width={1920} height={1080} />
+    </Folder>
     <Folder name="Channel">
       <Still id="Profile-Picture" component={ProfilePicture} width={800} height={800} />
       <Still id="Banner" component={Banner} width={2560} height={1440} />

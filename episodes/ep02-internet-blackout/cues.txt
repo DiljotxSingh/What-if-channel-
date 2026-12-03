@@ -1,0 +1,144 @@
+# Episode 2 cues: "name: phrase" (| marks the word the cue lands on). Scenes start at the cues marked [S].
+vidFreeze: your video freezes
+spinning: and |spinning
+restart: you restart the
+mobileData: you switch to
+offOn: you turn your phone
+doesnt: it doesn't
+lookOut: you look out the
+neighborPhone: your neighbor is
+sixBillion: about six billion || about |6 billion || about 6
+staring: right now every
+title: so what if the internet
+howWorks: here's how it works
+powerOn: the power is
+internetGone: but the internet
+everyContinent: on every continent
+catch: and here's the catch
+explain: because the thing everyone
+hour1: hour one || hour 1
+phonesSky: the whole street walks
+groupChat: the group chat
+biscuitBest: biscuit thinks this
+hour2: hour two || hour 2
+boss: your boss can't
+speaker: your smart speaker
+snowDay: for about ten || for about 10
+outages: we've had outages
+fb2021: in 2021 || in |2021
+sixHours: that was six hours
+everything: this is everything
+hour3: hour three || hour 3
+cardMachine: the card machine
+cashOnly: cash |only
+wallet: you check your wallet
+twelve: twelve dollars || 12 dollars || |12
+atm: the atm across
+shoebox: suddenly the richest
+hour5: hour five || hour 5
+gpsWorks: gps still works
+satellites: those satellites
+badNews: bad news
+blueDot: so you're a little blue dot
+hour8: hour eight || hour 8
+in2024: in 2024 || in |2024
+cancelled: thousands of flights
+oneCompany: that was one company
+allAirlines: now every check in || now every checkin || now every
+planesFine: the planes are fine
+nobodyGetOn: nobody can get on
+thatNight: that night the whole street
+radioOn: radio on
+realPerson: it's the first time in years
+guitar: someone brings out
+soup: somebody's grandma
+nowhere: there's nowhere to post
+smartLock: when you finally go back
+appYes: it's waiting for an app
+brick: with a |brick
+brickWorks: the brick works
+day2: day two || day 2
+shelves: most supermarkets
+trucks: the trucks don't
+byLunch: by lunch
+kale: somehow one sad bag
+day3: day three || day 3
+cablesBottom: almost all the data
+cables570: about five hundred || about |570
+hose: garden |hose
+breaks: normally one of those
+anchor: usually it's snagged
+anotherRoute: the data just takes
+ships: but when one breaks
+month: a single repair
+winter: if something happened
+quiet: but the strangest part
+noNotif: no notifications
+noNumber: you don't know a single phone number
+mom: not even your mom's
+knock4b: on day four || on day 4
+rosaNever: you've lived next to rosa
+rosaIntro: rosa is |eighty || rosa is |81
+teaCozy: shaped like a cat
+gerald: she calls it gerald
+toasters: two husbands
+traitor: biscuit falls asleep
+operator: decades ago
+hamRadio: ham radio
+noInternet: it doesn't need the internet
+y1859: she tells you about
+sparks: telegraph wires
+unplugged: some operators unplugged
+talk: people always find
+everyNight: so every night you sit
+morseLesson: she teaches you morse
+terrible: you are terrible
+snores: biscuit snores
+noPhoneCheck: for the first time in your life
+day6: by day six || by day 6
+lineForms: so every evening a line
+nurse: a nurse wants
+lisbon: a man is looking
+girl: a little girl
+indexCard: rosa writes each
+cheer: sometimes an answer
+twentyMin: the internet took a second
+meansMore: somehow it means more
+day9: day nine || day 9
+crackles: gerald crackles
+rhythm: not a voice
+morse: short long short |morse
+teaSpill: rosa sits up
+repeats: it repeats
+overShoulder: you read it over
+msg1: it was not an accident
+msg2: it was switched off
+shaking: rosa's hands are shaking
+msg3: do not turn it back on
+onPurpose: somebody turned off the internet
+why: why what were they
+reply: rosa taps out a reply
+static: static
+batteries: until the batteries
+hacker: was it a hacker
+noSleep: nobody on your street sleeps
+walkHome: you walk back to your apartment
+inPocket: and then in your pocket
+buzz: your phone buzzes
+freeze: you freeze
+oneBar: one bar
+fourWords: four words
+didYou: did you hear it
+window2: you look out the window
+patelShake: mr patel is standing
+justYours: just yours
+knows: somebody somewhere knows
+choose: so now you have to choose
+optA: option a
+optB: option b
+cantBoth: you can't do both
+whatWould: what would you do
+vote: vote a or b
+part2: the most popular
+phoneNum: and if you also
+like: hit like
