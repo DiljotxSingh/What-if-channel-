@@ -107,6 +107,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 | # | Title | Length | Voice credits | Thumbnail | Status |
 |---|---|---|---|---|---|
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
+| 2 | What If the Internet Went Dark Around the World? (working title) | ~10:00 (1,544 words) | — | — | Script written: episodes/ep02-internet-blackout/script.md — awaiting approval, then directed read |
 
 ## 10. Channel branding
 
