@@ -7,7 +7,7 @@ import { INK, Stage, YELLOW } from "./kit";
 
 // Three thumbnail concepts, authored at 1920x1080 and rendered at 1280x720.
 
-const ThumbText: React.FC<{ text: string; x: number; y: number; size: number; color?: string; rot?: number }> = ({ text, x, y, size, color = YELLOW, rot = 0 }) => (
+export const ThumbText: React.FC<{ text: string; x: number; y: number; size: number; color?: string; rot?: number }> = ({ text, x, y, size, color = YELLOW, rot = 0 }) => (
   <div
     style={{
       position: "absolute",
@@ -42,7 +42,7 @@ const MysteryDot: React.FC<{ x: number; y: number; r?: number }> = ({ x, y, r = 
   </g>
 );
 
-const RedArrow: React.FC<{ d: string; head: [number, number, number] }> = ({ d, head }) => (
+export const RedArrow: React.FC<{ d: string; head: [number, number, number] }> = ({ d, head }) => (
   <g strokeLinecap="round" strokeLinejoin="round" fill="none">
     <path d={d} stroke={INK} strokeWidth={42} />
     <path d={d} stroke="#ff2d2d" strokeWidth={26} />
