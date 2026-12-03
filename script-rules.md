@@ -101,3 +101,11 @@ Ifverse ends with an open question. **Your channel should replace it with a clea
 - [ ] A/B choice, comment vote and a promise of Part 2
 - [ ] Present tense and "you" throughout; most sentences under 10 words
 - [ ] Total length 6–9 minutes
+
+## Lessons from our own analytics (Ep 1, first 2 days, ~45 views, so treat as early signals)
+Retention curve for "Last Person on Earth" (7:20):
+- **0:00–0:30, 53% left.** The premise ("everyone vanished") only arrived at 0:34. → **State the premise in the first sentence**, the same promise as the title, then tease the twist ("…and on day 14, you see something in the sky") within 15 s. Mood-building comes *after* the promise.
+- **0:45–2:15, flat at ~40%.** Once people got the premise, the story held them.
+- **2:20–3:15, dropped from 35% to 13%.** That is the run of facts (power plants, control rods, fridge 4 h, freezer 48 h, canned food, stale fuel) with no character and nothing happening. → **At most 2 facts in a row**, and each one must *happen to you* on screen. Bring the companion in early (by about 1:30, not 3:50). Open a new question every 30–45 s.
+- **After 3:15, flat at ~11% to the end.** The second half (Biscuit, the sky, the twist) works; people who reach it finish.
+- 89% of views came from **Suggested**: YouTube is already testing the video next to others. Retention decides whether it keeps doing so.
