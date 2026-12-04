@@ -70,3 +70,21 @@ what if, what if the internet went down, internet blackout, what if the internet
 - Chapters: the first one is at 0:00, there are 20 in total, and each is at least 10 seconds long.
 - After a day or two, pin a comment such as "A or B? Reply below 👇" to collect votes.
 - End screen: link Episode 1 ("What If You Were the Last Person on Earth… Or Were You?").
+
+---
+
+# Short (teaser) — `out/Short-Internet-Blackout.mp4` (1080×1920, 1:25)
+Cold open on the dead phone buzzing → "9 DAYS EARLIER" → 6 billion offline, empty shelves, the Morse warning → A/B vote. Re-uses the recorded voiceover (no voice credits). Music: `public/music/ep02-short-glitch.mp3` (vidIQ AI music, royalty-free).
+
+**YouTube Shorts title:** The internet died 9 days ago… so why did MY phone just buzz? 😳 #whatif #shorts
+**YouTube Shorts description:**
+The internet went dark everywhere, all at once. 9 days later, one dead phone gets a message: "Did you hear it?"
+A) Keep it off  B) Answer the phone
+Comment A or B 👇 The winner becomes Part 2.
+Full story: "What If the Internet Went Dark Around the World… On Purpose?" on the channel.
+
+#whatif #shorts #animation #whatifscenario #internet #nointernet #blackout #morsecode #hamradio #animatedstory #storytime #youdecide #mystery #plottwist #cartoon
+
+**Instagram / TikTok caption:**
+The internet is gone. Everywhere. Then your dead phone buzzes. 📱 A or B? 👇
+#whatif #animation #nointernet #storytime #plottwist

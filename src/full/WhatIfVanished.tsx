@@ -125,20 +125,25 @@ const SCENES: SceneDef[] = [
   ["50 Outro", "whatWould", wrap(A3.S50Outro)],
 ];
 
+/** All scenes (pictures + their sound effects, no voiceover). Reused by the vertical Short. */
+export const VanishedScenes: React.FC = () => (
+  <Track name="Scenes">
+    {SCENES.map(([name, start, Comp], i) => {
+      const from = i === 0 ? 0 : CUE[start];
+      const next = i + 1 < SCENES.length ? CUE[SCENES[i + 1][1]] : VIDEO_FRAMES;
+      const dur = next - from;
+      return (
+        <Sequence key={name} name={name} from={from} durationInFrames={dur}>
+          <Comp dur={dur} />
+        </Sequence>
+      );
+    })}
+  </Track>
+);
+
 export const WhatIfVanished: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
-    <Track name="Scenes">
-      {SCENES.map(([name, start, Comp], i) => {
-        const from = i === 0 ? 0 : CUE[start];
-        const next = i + 1 < SCENES.length ? CUE[SCENES[i + 1][1]] : VIDEO_FRAMES;
-        const dur = next - from;
-        return (
-          <Sequence key={name} name={name} from={from} durationInFrames={dur}>
-            <Comp dur={dur} />
-          </Sequence>
-        );
-      })}
-    </Track>
+    <VanishedScenes />
     <Audio name="Voiceover" src={staticFile("voiceover.mp3")} />
     <Audio name="Room tone" src={staticFile("sfx/room-tone.wav")} loop volume={0.35} />
   </AbsoluteFill>
