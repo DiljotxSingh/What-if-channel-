@@ -6,6 +6,7 @@ import { CastLineup } from "./ep02/CastLineup";
 import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
 import { WhatIfAging } from "./ep03/WhatIfAging";
 import { ThumbDidYouHear, ThumbSwitchedOff } from "./ep02/Thumbnails2";
+import { ThumbSameFace } from "./ep03/Thumbnails3";
 import { ThumbAlone, ThumbBillion, ThumbBillion2, ThumbNotAlone } from "./full/Thumbnails";
 import { Blueprint } from "./tests/Blueprint";
 import { NeonNoir } from "./tests/NeonNoir";
@@ -52,6 +53,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Thumb-NotAlone" component={ThumbNotAlone} width={1920} height={1080} />
       <Still id="Thumb2-SwitchedOff" component={ThumbSwitchedOff} width={1920} height={1080} />
       <Still id="Thumb2-DidYouHear" component={ThumbDidYouHear} width={1920} height={1080} />
+      <Still id="Thumb3-SameFace" component={ThumbSameFace} width={1920} height={1080} />
       <Still id="Thumb-Billion-v2" component={ThumbBillion2} width={1920} height={1080} />
     </Folder>
     <Folder name="Demos">

@@ -53,7 +53,10 @@ Astronauts, doctor, lion, giraffe, alarm clock, phone, bed, TV, bus, cart, sport
 - **Mr. Patel** (`patel`) — neighbour: short black hair with grey streaks, moustache, green top.
 - `barista` (ponytail, teal apron), `nurse` (teal scrubs), `traveller` (glasses, blue top), `girl` (pigtails, red, small).
 - **Gerald** — Rosa's old radio (`<Gerald on signal />`), a character in his own right. `TeaCup` too.
+- Ep 3: **Maya** (`maya` → `maya40` grey streak → `mayaOld` short grey hair, glasses) — best friend, bakes a lemon cake every birthday. **Elena** (`elena`, auburn bun, green dress) — ageless since 1921, florist. `doctor` / `doctorOld`, `bartender`.
+- Biscuit can age: `<Dog grey={0..1} />` greys the muzzle (default 0 = his normal look).
 Ep 2 props: `src/ep02/props2.tsx` (BigPhone, Spinner, ATM, CardMachine, Wallet, ShoeBox, DepartureBoard, Hatchback, SmartDoor, MarketShelf, Truck, SeabedCables, Anchor, CableShip, MorseKey, IndexCard, CatTeaCozy, AppTile…).
+Ep 3 props: `src/ep03/props3.tsx` (LemonCake, Ramp, Vial, Jellyfish, Shark, OldPhoto, FlowerShop, Piano, AgeBadge, License, NewsTV, Van, Box, Envelope, Armchair, BarCounter, FinishBanner).
 
 ## 4. Visual style rules
 
@@ -117,7 +120,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 |---|---|---|---|---|---|
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
 | 2 | What If the Internet Went Dark Around the World… On Purpose? | 9:16 | ≈ 9,700 | SWITCHED OFF? (backup: ONLY MY PHONE?) | Video rendered: out/WhatIf-Internet-Blackout.mp4 (src/ep02/, episodes/ep02-internet-blackout/). Part 2 vote: A (keep it off, with Rosa) vs B (answer the phone) |
-| 3 | What If You Stopped Aging at 25… Forever? | ~5:45 (953 words) | — | SAME FACE? (planned) | Script written with /yt-script (hook 82/100) + channel DNA: episodes/ep03-stopped-aging/ — awaiting approval |
+| 3 | What If You Stopped Aging at 25… Forever? | 5:49 | ≈ 6,000 | SAME FACE? (out/thumbnails/thumb3-SameFace.png) | Video rendered: out/WhatIf-Stopped-Aging.mp4 (src/ep03/, episodes/ep03-stopped-aging/). Scheduled Sat Dec 5, 2026, 11 AM Pacific. Part 2 vote: A (tell the world) vs B (keep the secret, leave with Elena) |
 
 ## 10. Channel branding
 
