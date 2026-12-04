@@ -3,6 +3,7 @@ import { AbsoluteFill, Sequence, Track, staticFile } from "remotion";
 import * as A from "./actA";
 import * as B from "./actB";
 import { CUE, VIDEO_FRAMES, type CueName } from "./cues";
+import { Score } from "./Score";
 
 // Episode 3: "What If You Stopped Aging at 25… Forever?" — scenes placed on their cue frames.
 const SCENES: [string, CueName, React.FC][] = [
@@ -50,5 +51,6 @@ export const WhatIfAging: React.FC = () => (
     <AgingScenes />
     <Audio name="Voiceover" src={staticFile("ep03/voiceover.mp3")} />
     <Audio name="Room tone" src={staticFile("sfx/room-tone.wav")} loop volume={0.3} />
+    <Score />
   </AbsoluteFill>
 );
