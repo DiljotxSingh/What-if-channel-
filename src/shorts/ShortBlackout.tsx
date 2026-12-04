@@ -4,7 +4,8 @@ import { BlackoutScenes } from "../ep02/WhatIfBlackout";
 import { RED, ShortVideo, shortFrames, type ShortConfig } from "./ShortKit";
 import { WORDS } from "./words-ep02";
 
-// Ep 2 Short: cold open on the dead phone buzzing → "9 DAYS EARLIER" → offline, shelves, the Morse warning → A/B.
+// Ep 2 trailer Short: cold open on the dead phone buzzing → "9 DAYS EARLIER" → offline, shelves, the Morse warning
+// → cliffhanger → "watch the full video on YouTube".
 const C: ShortConfig = {
   Scenes: BlackoutScenes,
   voice: "ep02/voiceover.mp3",
@@ -18,12 +19,15 @@ const C: ShortConfig = {
     { kind: "card", text: "9 DAYS\nEARLIER", sec: 1.0, boxes: [{ label: "PEOPLE OFFLINE", value: "0" }, { label: "DAY", value: "1" }] },
     { kind: "clip", a: 0.1, b: 3.2 }, // Your video freezes right at the best part.
     { kind: "clip", a: 23.85, b: 31.2 }, // About six billion people…
-    { kind: "clip", a: 230.5, b: 238.15 }, // shelves… DELETE. Bread? Gone…
+    { kind: "clip", a: 230.5, b: 233.75 }, // By lunch, the shelves look like someone pressed DELETE.
     { kind: "clip", a: 407.5, b: 416.2 }, // Day 9. 2 in the morning. Gerald crackles… Morse.
-    { kind: "clip", a: 427.8, b: 442.5 }, // It was not an accident… Do not turn it back on.
-    { kind: "clip", a: 509.9, b: 519.0 }, // Every other phone is still dead. Just yours…
-    { kind: "clip", a: 519.2, b: 536.5 }, // choose: A / B / You can't do both.
-    { kind: "clip", a: 544.4, b: 547.2 }, // What would you do? Vote A or B in the comments.
+    { kind: "clip", a: 429.7, b: 442.5 }, // It was not an accident… Do not turn it back on.
+    { kind: "clip", a: 513.75, b: 519.0 }, // Somebody, somewhere, knows exactly who you are…
+    {
+      kind: "cta", audio: "trailer/cta-ep02.mp3", sec: 5.0, thumb: "trailer/thumb-ep02.png",
+      title: "What If the Internet Went Dark Around the World… On Purpose?",
+      words: [["And", 0.2, 0.36], ["who", 0.52, 0.68], ["sent", 0.84, 1.08], ["that", 1.2, 1.32], ["message?", 1.4, 2.16], ["Watch", 2.44, 2.68], ["the", 2.76, 2.84], ["full", 2.92, 3.08], ["video", 3.16, 3.4], ["on", 3.48, 3.64], ["YouTube.", 3.92, 4.25]],
+    },
   ],
   counters: [
     [488.2, [{ label: "PHONES ONLINE", value: "1", color: "#d43b3b" }, { label: "DAY", value: "9" }]],
@@ -31,7 +35,7 @@ const C: ShortConfig = {
     [23.85, [{ label: "PEOPLE OFFLINE", value: { from: 0, to: 6_000_000_000, secs: 3 }, color: "#d43b3b" }, { label: "DAY", value: "1" }]],
     [230.5, [{ label: "PEOPLE OFFLINE", value: "6,000,000,000", color: "#d43b3b" }, { label: "DAY", value: "2" }]],
     [407.5, [{ label: "PEOPLE OFFLINE", value: "6,000,000,000", color: "#d43b3b" }, { label: "DAY", value: "9" }]],
-    [509.9, [{ label: "PHONES ONLINE", value: "1", color: "#d43b3b" }, { label: "DAY", value: "9" }]],
+    [513.75, [{ label: "PHONES ONLINE", value: "1", color: "#d43b3b" }, { label: "DAY", value: "9" }]],
   ],
   heads: [
     [488.2, "A DEAD PHONE JUST BUZZED.", YELLOW],
@@ -45,13 +49,7 @@ const C: ShortConfig = {
     [415.5, "MORSE CODE.", YELLOW],
     [429.7, "IT WAS NOT AN ACCIDENT.", RED],
     [440.4, "DO NOT TURN IT BACK ON.", RED],
-    [509.9, "ONLY YOUR PHONE WORKS.", YELLOW],
-    [513.7, "THEY KNOW WHO YOU ARE.", RED],
-    [519.2, "CHOOSE.", YELLOW],
-    [521.3, "A: KEEP IT OFF", YELLOW],
-    [529.1, "B: ANSWER THE PHONE", YELLOW],
-    [535.3, "YOU CAN'T DO BOTH.", RED],
-    [544.4, "COMMENT A OR B 👇", YELLOW],
+    [513.75, "THEY KNOW WHO YOU ARE.", RED],
   ],
 };
 

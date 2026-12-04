@@ -73,18 +73,16 @@ what if, what if the internet went down, internet blackout, what if the internet
 
 ---
 
-# Short (teaser) — `out/Short-Internet-Blackout.mp4` (1080×1920, 1:25)
-Cold open on the dead phone buzzing → "9 DAYS EARLIER" → 6 billion offline, empty shelves, the Morse warning → A/B vote. Re-uses the recorded voiceover (no voice credits). Music: `public/music/ep02-short-glitch.mp3` (vidIQ AI music, royalty-free).
+# Trailer Short — `out/Short-Internet-Blackout.mp4` (1080×1920, 1:00)
+Cold open on the dead phone buzzing → "9 DAYS EARLIER" → 6 billion offline, empty shelves, the Morse warning → cliffhanger → end card "WATCH THE FULL VIDEO ON YOUTUBE" (spoken: "And who sent that message? Watch the full video on YouTube."). Re-uses the recorded voiceover (no voice credits). Music: `public/music/ep02-short-glitch.mp3` (vidIQ AI music, royalty-free).
 
 **YouTube Shorts title:** The internet died 9 days ago… so why did MY phone just buzz? 😳 #whatif #shorts
 **YouTube Shorts description:**
 The internet went dark everywhere, all at once. 9 days later, one dead phone gets a message: "Did you hear it?"
-A) Keep it off  B) Answer the phone
-Comment A or B 👇 The winner becomes Part 2.
-Full story: "What If the Internet Went Dark Around the World… On Purpose?" on the channel.
+▶ Watch the full video: "What If the Internet Went Dark Around the World… On Purpose?" (tap the link above 👆)
 
 #whatif #shorts #animation #whatifscenario #internet #nointernet #blackout #morsecode #hamradio #animatedstory #storytime #youdecide #mystery #plottwist #cartoon
 
 **Instagram / TikTok caption:**
-The internet is gone. Everywhere. Then your dead phone buzzes. 📱 A or B? 👇
+The internet is gone. Everywhere. Then your dead phone buzzes. 📱 Full video on YouTube: @whatifvote
 #whatif #animation #nointernet #storytime #plottwist

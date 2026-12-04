@@ -70,13 +70,14 @@ what if, what if you stopped aging, what if you never aged, stop aging at 25, im
 
 ---
 
-# Short (teaser) — `out/Short-Stopped-Aging.mp4` (1080×1920, 1:11)
+# Trailer Short — `out/Short-Stopped-Aging.mp4` (1080×1920, 1:12)
+Cold open on the breaking news → "60 YEARS EARLIER" → Biscuit, the fake ID, the blood test → "TODAY" → the two photos → "they find all of us" → end card "WATCH THE FULL VIDEO ON YOUTUBE" (spoken: "What happens when they find you? Watch the full video on YouTube.").
 Built with the "cold open on the climax" rules (script-rules.md), from the recorded voiceover (no new voice credits). Music: original royalty-free suspense track made with vidIQ AI music (`public/music/ep03-short-suspense.mp3`, 25 vidIQ credits).
 
 **Title:** They made the cure for aging… from MY blood 😳 #whatif
 **Description:**
-You stopped aging at 25. 60 years later, the news finds out why. A or B? 👇
-Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
+You stopped aging at 25. 60 years later, the news finds out why.
+▶ Watch the full video on YouTube (tap the link above 👆)
 #whatif #animation #shorts
 
 **When:** publish the Short **Friday ~11 AM Pacific** (a day before the long video) or right after the long video goes live on Saturday. In both cases, use the Short's "Related video" field to link the long video (once it's uploaded/scheduled).
@@ -85,12 +86,10 @@ Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
 **YouTube Shorts title:** They made the cure for aging… from MY blood 😳 #whatif #shorts
 **YouTube Shorts description:**
 You stopped aging at 25. 60 years later, it's on the news… and they want your blood. 🩸
-A) Tell the world  B) Keep the secret
-Comment A or B 👇 The winner becomes Part 2.
-Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
+▶ Watch the full video: "What If You Stopped Aging at 25… Forever?" (tap the link above 👆)
 
 #whatif #shorts #animation #whatifscenario #stopaging #immortal #immortality #neveraging #animatedstory #storytime #choosewisely #youdecide #mystery #plottwist #cartoon
 
 **Instagram / TikTok caption:**
-You stopped aging at 25. 60 years later, they want your blood. 🩸 A or B? 👇 Part 2 = your vote.
+You stopped aging at 25. 60 years later, they want your blood. 🩸 Full video on YouTube: @whatifvote
 #whatif #animation #immortality #storytime #plottwist

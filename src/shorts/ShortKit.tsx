@@ -4,8 +4,9 @@ import { INK, YELLOW } from "../full/kit";
 import { Sfx } from "../full/scene-kit";
 
 // Reusable vertical Short (1080×1920) built from a long episode, following the "viral reel" hook rules
-// in script-rules.md: cold open on the climax → "X EARLIER" card → story beats → A/B vote.
-// Re-uses the recorded voiceover and the long video's scenes, so it costs no voice credits.
+// in script-rules.md: cold open on the climax → "X EARLIER" card → story beats → cliffhanger →
+// (trailer) a "WATCH THE FULL VIDEO ON YOUTUBE" end card with the episode's thumbnail and a spoken call to action.
+// Re-uses the recorded voiceover and the long video's scenes; only the short call-to-action line is new audio.
 
 export const FPS = 30;
 export const RED = "#ff5a5a";
@@ -15,13 +16,16 @@ type Val = string | { from: number; to: number; secs?: number };
 export type Box = { label: string; value: Val; color?: string };
 export type Clip = { kind: "clip"; a: number; b: number; zoom?: number; focus?: [number, number] }; // focus = point of the 1920×1080 scene to zoom into
 export type Card = { kind: "card"; text: string; sec: number; boxes: Box[] };
+/** Trailer end card: thumbnail + "watch the full video on YouTube", with its own voice line (words relative to `audio`). */
+export type Cta = { kind: "cta"; audio: string; sec: number; thumb: string; title: string; words: [string, number, number][] };
+type Seg = Clip | Card | Cta;
 
 export type ShortConfig = {
   Scenes: React.FC;
   voice: string; // staticFile path of the long video's voiceover
   words: [string, number, number][];
   sceneFrames: number; // length of the long video
-  segs: (Clip | Card)[];
+  segs: Seg[];
   heads: [number, string, string][]; // [voiceover s, text, colour]
   counters: [number, Box[]][]; // [voiceover s, boxes] — top counter during clips
   music: string;
@@ -29,7 +33,7 @@ export type ShortConfig = {
   musicDelay?: number; // seconds of silence before the music comes in
 };
 
-const segLen = (s: Clip | Card) => Math.round((s.kind === "clip" ? s.b - s.a : s.sec) * FPS);
+const segLen = (s: Seg) => Math.round((s.kind === "clip" ? s.b - s.a : s.sec) * FPS);
 export const shortFrames = (c: ShortConfig) => c.segs.reduce((n, s) => n + segLen(s), 0);
 const starts = (c: ShortConfig) => c.segs.reduce<number[]>((acc, s, i) => [...acc, i === 0 ? 0 : acc[i - 1] + segLen(c.segs[i - 1])], []);
 
@@ -55,6 +59,7 @@ const Counter: React.FC<{ c: ShortConfig }> = ({ c }) => {
   const { seg, local, t } = useNow(c);
   let boxes: Box[] = [];
   let since = 0; // seconds since these boxes appeared
+  if (seg.kind === "cta") return null;
   if (seg.kind === "card") {
     boxes = seg.boxes;
     since = local / FPS;
@@ -99,9 +104,11 @@ const Headline: React.FC<{ c: ShortConfig }> = ({ c }) => {
 };
 
 const Captions: React.FC<{ c: ShortConfig }> = ({ c }) => {
-  const { seg, t } = useNow(c);
-  if (seg.kind !== "clip" || t === null) return null;
-  const words = c.words.filter(([, s]) => s >= seg.a - 0.05 && s < seg.b);
+  const now = useNow(c);
+  const { seg } = now;
+  if (seg.kind === "card") return null;
+  const t = seg.kind === "cta" ? now.local / FPS : (now.t as number);
+  const words = seg.kind === "cta" ? seg.words : c.words.filter(([, s]) => s >= seg.a - 0.05 && s < seg.b);
   const chunks: (typeof words)[] = [];
   let cur: typeof words = [];
   for (const w of words) {
@@ -151,6 +158,36 @@ const ClipView: React.FC<{ c: ShortConfig; seg: Clip }> = ({ c, seg }) => {
   );
 };
 
+const CtaView: React.FC<{ seg: Cta }> = ({ seg }) => {
+  const f = useCurrentFrame();
+  const pop = (at: number) => interpolate(f, [at, at + 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.bezier(0.34, 1.6, 0.64, 1) });
+  const pulse = 1 + 0.04 * Math.sin(f / 5);
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 45%, #3a1020 0%, #0b0f22 70%)" }}>
+      <div style={{ position: "absolute", top: 150, left: 30, right: 30, textAlign: "center", ...font, fontSize: 104, lineHeight: 0.95, color: YELLOW, ...stroke(18), transform: `scale(${pop(0)}) rotate(-2deg)` }}>
+        WATCH THE<br />FULL VIDEO
+      </div>
+      <div style={{ position: "absolute", top: 470, left: 60, width: 960, height: 540, borderRadius: 28, overflow: "hidden", border: `10px solid ${INK}`, boxShadow: "0 0 0 8px #ff0033, 0 20px 60px rgba(0,0,0,0.6)", transform: `scale(${pop(4) * 0.98})` }}>
+        <img src={staticFile(seg.thumb)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+        <div style={{ position: "absolute", left: "50%", top: "50%", width: 170, height: 120, marginLeft: -85, marginTop: -60, background: "#ff0033", borderRadius: 34, border: `6px solid ${INK}`, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${pulse})` }}>
+          <div style={{ width: 0, height: 0, borderTop: "28px solid transparent", borderBottom: "28px solid transparent", borderLeft: "46px solid #fff", marginLeft: 10 }} />
+        </div>
+      </div>
+      <div style={{ position: "absolute", top: 1050, left: 50, right: 50, textAlign: "center", fontFamily: "Inter Display", fontWeight: 800, fontSize: 50, lineHeight: 1.1, color: "#fff", opacity: pop(10) }}>
+        {seg.title}
+      </div>
+      <div style={{ position: "absolute", top: 1235, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${pop(14) * pulse})` }}>
+        <div style={{ background: "#ff0033", border: `8px solid ${INK}`, borderRadius: 60, padding: "12px 50px", ...font, fontSize: 70, color: "#fff", letterSpacing: 0, whiteSpace: "nowrap" }}>▶ ON YOUTUBE</div>
+      </div>
+      <div style={{ position: "absolute", top: 1385, left: 0, right: 0, textAlign: "center", fontFamily: "Inter Display", fontWeight: 900, fontSize: 52, color: "#fff", opacity: pop(18) }}>
+        @whatifvote
+      </div>
+      <Audio name="Call to action" src={staticFile(seg.audio)} />
+      <Sfx name="low-boom" at={0} vol={0.8} />
+    </AbsoluteFill>
+  );
+};
+
 const CardView: React.FC<{ seg: Card }> = ({ seg }) => {
   const f = useCurrentFrame();
   const s = interpolate(f, [0, 7], [1.4, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
@@ -178,14 +215,15 @@ export const ShortVideo: React.FC<{ c: ShortConfig }> = ({ c }) => {
   return (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 50%, #26305e 0%, #0b0f22 70%)" }}>
       {c.segs.map((seg, i) => (
-        <Sequence key={i} from={st[i]} durationInFrames={segLen(seg)} name={seg.kind === "clip" ? `Clip ${seg.a}s–${seg.b}s` : `Card ${seg.text}`}>
-          {seg.kind === "clip" ? <ClipView c={c} seg={seg} /> : <CardView seg={seg} />}
+        <Sequence key={i} from={st[i]} durationInFrames={segLen(seg)} name={seg.kind === "clip" ? `Clip ${seg.a}s–${seg.b}s` : seg.kind === "card" ? `Card ${seg.text}` : "Watch the full video"}>
+          {seg.kind === "clip" ? <ClipView c={c} seg={seg} /> : seg.kind === "card" ? <CardView seg={seg} /> : <CtaView seg={seg} />}
         </Sequence>
       ))}
+      {c.segs.map((seg, i) => (seg.kind === "cta" ? <Sfx key={`riser${i}`} name="riser" at={Math.max(0, st[i] - 45)} vol={0.5} dur={45} /> : null))}
       <Counter c={c} />
       <Headline c={c} />
       <Captions c={c} />
-      {f > total - 75 && (
+      {f > total - 75 && c.segs[c.segs.length - 1].kind !== "cta" && (
         <div style={{ position: "absolute", top: 1640, left: 0, right: 0, textAlign: "center", ...font, fontSize: 56, color: "#fff", ...stroke(12) }}>
           FULL STORY ON THE CHANNEL ▶
         </div>
