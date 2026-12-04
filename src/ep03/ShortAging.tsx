@@ -162,6 +162,14 @@ const CardView: React.FC<{ seg: Card }> = ({ seg }) => {
   );
 };
 
+/** Music level per frame: 0.17 under the voice, 0.5 on the "YEARS EARLIER"/"TODAY" cards, fade in/out. */
+const musicVolume = (f: number) => {
+  const onCard = SEGS.some((seg, i) => seg.kind === "card" && f >= STARTS[i] - 3 && f < STARTS[i] + len(seg) + 3);
+  const base = onCard ? 0.5 : 0.17;
+  const fade = interpolate(f, [0, 8, SHORT_FRAMES - 30, SHORT_FRAMES], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return base * fade;
+};
+
 export const ShortAging: React.FC = () => {
   const f = useCurrentFrame();
   const endCard = f > SHORT_FRAMES - 75;
@@ -180,7 +188,9 @@ export const ShortAging: React.FC = () => {
           FULL STORY ON THE CHANNEL ▶
         </div>
       )}
-      <Audio name="Room tone" src={staticFile("sfx/room-tone.wav")} loop volume={0.3} />
+      <Audio name="Room tone" src={staticFile("sfx/room-tone.wav")} loop volume={0.2} />
+      {/* Original suspense track (vidIQ AI music, royalty-free): ducked under the voice, louder on the time cards. */}
+      <Audio name="Music" src={staticFile("music/ep03-short-suspense.mp3")} volume={musicVolume} />
     </AbsoluteFill>
   );
 };

@@ -71,7 +71,7 @@ what if, what if you stopped aging, what if you never aged, stop aging at 25, im
 ---
 
 # Short (teaser) — `out/Short-Stopped-Aging.mp4` (1080×1920, 1:11)
-Built with the "cold open on the climax" rules (script-rules.md), from the recorded voiceover (no new credits).
+Built with the "cold open on the climax" rules (script-rules.md), from the recorded voiceover (no new voice credits). Music: original royalty-free suspense track made with vidIQ AI music (`public/music/ep03-short-suspense.mp3`, 25 vidIQ credits).
 
 **Title:** They made the cure for aging… from MY blood 😳 #whatif
 **Description:**
