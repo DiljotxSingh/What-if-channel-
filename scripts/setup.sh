@@ -16,4 +16,7 @@ NLTK_ALLOW_PROXIED_URLOPEN=1 .venv-whisperx/bin/python -c "import nltk; nltk.dow
 # Synthesized sound effects
 .venv-whisperx/bin/python scripts/make_sfx.py
 
+# Voice profile read by the yt-* skills (.agents/skills/yt-*)
+mkdir -p ~/.claude/youtube && cp voice.md ~/.claude/youtube/voice.md
+
 echo "Setup done. Models for whisperX download on first transcription."
