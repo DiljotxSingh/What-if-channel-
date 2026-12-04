@@ -30,19 +30,24 @@ const SCENES: [string, CueName, React.FC][] = [
   ["22 Outro", "whatWould", B.F22Outro],
 ];
 
+/** All 22 scenes (pictures + their sound effects, no voiceover). Reused by the vertical Short. */
+export const AgingScenes: React.FC = () => (
+  <Track name="Scenes">
+    {SCENES.map(([name, start, Comp], i) => {
+      const from = i === 0 ? 0 : CUE[start];
+      const next = i + 1 < SCENES.length ? CUE[SCENES[i + 1][1]] : VIDEO_FRAMES;
+      return (
+        <Sequence key={name} name={name} from={from} durationInFrames={next - from}>
+          <Comp />
+        </Sequence>
+      );
+    })}
+  </Track>
+);
+
 export const WhatIfAging: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
-    <Track name="Scenes">
-      {SCENES.map(([name, start, Comp], i) => {
-        const from = i === 0 ? 0 : CUE[start];
-        const next = i + 1 < SCENES.length ? CUE[SCENES[i + 1][1]] : VIDEO_FRAMES;
-        return (
-          <Sequence key={name} name={name} from={from} durationInFrames={next - from}>
-            <Comp />
-          </Sequence>
-        );
-      })}
-    </Track>
+    <AgingScenes />
     <Audio name="Voiceover" src={staticFile("ep03/voiceover.mp3")} />
     <Audio name="Room tone" src={staticFile("sfx/room-tone.wav")} loop volume={0.3} />
   </AbsoluteFill>

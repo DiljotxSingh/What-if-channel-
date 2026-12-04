@@ -67,3 +67,16 @@ what if, what if you stopped aging, what if you never aged, stop aging at 25, im
 - Chapters: the first one is at 0:00, there are 17 in total, and each is at least 10 seconds long. Short beats were merged.
 - After a day or two, pin a comment such as "A or B? Reply below 👇" to collect votes.
 - End screen: link Episode 2 ("What If the Internet Went Dark Around the World… On Purpose?") and Episode 1.
+
+---
+
+# Short (teaser) — `out/Short-Stopped-Aging.mp4` (1080×1920, 1:11)
+Built with the "cold open on the climax" rules (script-rules.md), from the recorded voiceover (no new credits).
+
+**Title:** They made the cure for aging… from MY blood 😳 #whatif
+**Description:**
+You stopped aging at 25. 60 years later, the news finds out why. A or B? 👇
+Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
+#whatif #animation #shorts
+
+**When:** publish the Short **Friday ~11 AM Pacific** (a day before the long video) or right after the long video goes live on Saturday. In both cases, use the Short's "Related video" field to link the long video (once it's uploaded/scheduled).

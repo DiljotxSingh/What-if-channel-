@@ -7,6 +7,7 @@ import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
 import { WhatIfAging } from "./ep03/WhatIfAging";
 import { ThumbDidYouHear, ThumbSwitchedOff } from "./ep02/Thumbnails2";
 import { ThumbSameFace } from "./ep03/Thumbnails3";
+import { SHORT_FRAMES, ShortAging } from "./ep03/ShortAging";
 import { ThumbAlone, ThumbBillion, ThumbBillion2, ThumbNotAlone } from "./full/Thumbnails";
 import { Blueprint } from "./tests/Blueprint";
 import { NeonNoir } from "./tests/NeonNoir";
@@ -30,6 +31,14 @@ export const RemotionRoot: React.FC = () => {
       fps={30}
       width={1920}
       height={1080}
+    />
+    <Composition
+      id="Short-Stopped-Aging"
+      component={ShortAging}
+      durationInFrames={SHORT_FRAMES}
+      fps={30}
+      width={1080}
+      height={1920}
     />
     <Composition
       id="WhatIf-Internet-Blackout"

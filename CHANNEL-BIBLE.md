@@ -70,6 +70,7 @@ Ep 3 props: `src/ep03/props3.tsx` (LemonCake, Ramp, Vial, Jellyfish, Shark, OldP
 
 Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, written in our own words). Short version:
 1. Open mid-moment (no intro); 2–3 quick "proof" beats; title question at ~0:30–0:50.
+   Since Ep 4: cold open on the climax (5–10 s) → "X YEARS EARLIER" card; a live on-screen counter (age, money, timer); Part 2s show the winning comment ("TOP COMMENT: …"). Shorts: cut every 1.5–2.5 s. See script-rules.md, "Hook lessons from a viral reel".
 2. Rules of the world + one limit → escalation ladder (each rung = real fact + payoff) → the cost → heart (a lovable side character) → **main twist at 65–75 %** → payoff → **second hook at 90–95 %** → A/B vote + "Part 2".
 3. Second person, present tense, mostly <10-word sentences, dry warm humour.
 4. Every real fact gets checked against a source before recording (list them in the description).

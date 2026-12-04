@@ -109,3 +109,12 @@ Retention curve for "Last Person on Earth" (7:20):
 - **2:20–3:15, dropped from 35% to 13%.** That is the run of facts (power plants, control rods, fridge 4 h, freezer 48 h, canned food, stale fuel) with no character and nothing happening. → **At most 2 facts in a row**, and each one must *happen to you* on screen. Bring the companion in early (by about 1:30, not 3:50). Open a new question every 30–45 s.
 - **After 3:15, flat at ~11% to the end.** The second half (Biscuit, the sky, the twist) works; people who reach it finish.
 - 89% of views came from **Suggested**: YouTube is already testing the video next to others. Retention decides whether it keeps doing so.
+
+## Hook lessons from a viral "you decide" reel (Dec 2026, a $1B-for-your-$90K-house story, same A/B format as ours)
+1. **Cold open on the climax, not the premise.** Line 1 is the most extreme moment, with a deadline: "A man offers you one billion dollars for a house worth ninety grand… and you have one minute to answer." Then cut to **"X HOURS / YEARS EARLIER"** and explain. For long videos: 5–10 s of the climax, then the time card, then the normal story.
+2. **Make the stakes readable with the sound off.** A live counter on screen from frame 1 (bid, age, timer, money, days left) that keeps changing. One number the viewer can watch move.
+3. **Each beat answers one question and opens the next** (why does everyone want the house → why are they hiding their phones → why 4,000 missed calls → the will). Never close a loop without opening a new one.
+4. **Cut every 1.5–2.5 s in Shorts** (zooms count as cuts). No still shot longer than ~3 s.
+5. **One last twist right before the vote** ("something knocks from the inside… 'He's early.'") so both choices feel risky.
+6. **Show the audience's winning comment on screen in Part 2** ("TOP COMMENT: …"). Viewers see their vote steer the story, which makes them vote again.
+7. Spoken first words + on-screen text + visual must all say the same thing in the first 3 s.
