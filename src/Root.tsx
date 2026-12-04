@@ -4,6 +4,7 @@ import { WhatIfVanished } from "./full/WhatIfVanished";
 import { Banner, BannerGuides, ProfilePicture } from "./channel/Branding";
 import { CastLineup } from "./ep02/CastLineup";
 import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
+import { WhatIfAging } from "./ep03/WhatIfAging";
 import { ThumbDidYouHear, ThumbSwitchedOff } from "./ep02/Thumbnails2";
 import { ThumbAlone, ThumbBillion, ThumbBillion2, ThumbNotAlone } from "./full/Thumbnails";
 import { Blueprint } from "./tests/Blueprint";
@@ -17,6 +18,14 @@ export const RemotionRoot: React.FC = () => {
       id="WhatIf-Everyone-Vanished"
       component={WhatIfVanished}
       durationInFrames={13186}
+      fps={30}
+      width={1920}
+      height={1080}
+    />
+    <Composition
+      id="WhatIf-Stopped-Aging"
+      component={WhatIfAging}
+      durationInFrames={10505}
       fps={30}
       width={1920}
       height={1080}

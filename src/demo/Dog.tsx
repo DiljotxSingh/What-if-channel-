@@ -30,6 +30,8 @@ export const Dog: React.FC<{
   tagScale?: number;
   tagSwing?: number;
   blinkSeed?: number;
+  /** 0..1 grey muzzle and brows for an old dog (Ep 3). Default 0 = Biscuit's normal look. */
+  grey?: number;
 }> = ({
   x,
   y,
@@ -45,6 +47,7 @@ export const Dog: React.FC<{
   tagScale = 1,
   tagSwing = 0,
   blinkSeed = 0,
+  grey = 0,
 }) => {
   const f = useCurrentFrame();
   const tailA = wag > 0 ? Math.sin((f / 30) * Math.PI * 2 * wag) * 28 : 0;
@@ -130,6 +133,13 @@ export const Dog: React.FC<{
         <ellipse cx={hc[0]} cy={hc[1]} rx={96} ry={82} fill={FUR} stroke={INK} strokeWidth={6} />
         <path d={`M ${hc[0] - 60} ${hc[1] - 70} Q ${hc[0] - 40} ${hc[1] - 92} ${hc[0] - 18} ${hc[1] - 74} Q ${hc[0] - 6} ${hc[1] - 96} ${hc[0] + 14} ${hc[1] - 76}`} stroke={INK} strokeWidth={5} fill={FUR} />
         <ellipse cx={hc[0]} cy={hc[1] + 28} rx={56} ry={42} fill={CREAM} stroke={INK} strokeWidth={5} />
+        {grey > 0 && (
+          <g opacity={grey} fill="#d8d4cf">
+            <ellipse cx={hc[0]} cy={hc[1] + 30} rx={50} ry={36} />
+            <ellipse cx={hc[0] - 38} cy={hc[1] - 44} rx={22} ry={9} />
+            <ellipse cx={hc[0] + 38} cy={hc[1] - 44} rx={22} ry={9} />
+          </g>
+        )}
         {eyes}
         {brows}
         <path d={`M ${hc[0] - 15} ${hc[1] + 8} Q ${hc[0]} ${hc[1]} ${hc[0] + 15} ${hc[1] + 8} Q ${hc[0] + 12} ${hc[1] + 26} ${hc[0]} ${hc[1] + 28} Q ${hc[0] - 12} ${hc[1] + 26} ${hc[0] - 15} ${hc[1] + 8} Z`} fill={INK} />

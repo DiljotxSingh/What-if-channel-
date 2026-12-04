@@ -108,8 +108,8 @@ export const LOOKS = {
   maya: {
     skin: "#d9a07a",
     skinShade: "#c0865f",
-    hair: "side",
-    hairColor: "#2a1a12",
+    hair: "ponytail",
+    hairColor: "#3a2418",
     top: "#ff8a65",
     topShade: "#e8724f",
     bottom: "#4f6fa8",
@@ -119,8 +119,8 @@ export const LOOKS = {
   maya40: {
     skin: "#d9a07a",
     skinShade: "#c0865f",
-    hair: "side",
-    hairColor: "#2a1a12",
+    hair: "ponytail",
+    hairColor: "#3a2418",
     hairStreak: "#b9b4ad",
     top: "#ff8a65",
     topShade: "#e8724f",
@@ -131,7 +131,7 @@ export const LOOKS = {
   mayaOld: {
     skin: "#d4a07e",
     skinShade: "#bb8763",
-    hair: "side",
+    hair: "short",
     hairColor: "#e4e1dc",
     top: "#f4ead5",
     topShade: "#e2d4b8",
@@ -152,7 +152,6 @@ export const LOOKS = {
     bottom: "#5f9a6a",
     bottomShade: "#4f8459",
     feet: "#6b4226",
-    apron: "#efe3c4",
     skirt: true,
   },
   doctor: {
