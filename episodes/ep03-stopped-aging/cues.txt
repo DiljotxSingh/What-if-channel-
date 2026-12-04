@@ -1,0 +1,128 @@
+# Episode 3 cues: "name: phrase" (| marks the word the cue lands on; a || b = alternatives).
+# Scenes start at: hook, birthday, howWorks, avg73, puppy, age30, age35, age37, price, fourteen, age40, doctor, age50, perks, age60, mayaNever, age85, photo1, shop, tvOn, choose, whatWould
+hook: you stop aging
+exceptOne: except one
+title: so what if you stopped
+birthday: it starts on
+blowOut: you blow them
+clicks: inside you |clicks
+nothingHurts: nothing hurts
+mornings: and the morning after
+howWorks: here's how it works
+notInvincible: but you're not
+breakLeg: break a leg
+cold: catch a cold
+neverOlder: you just never get
+avg73: the average person
+calment: the oldest person
+calmentName: named |jeanne || named |jean
+finish: there's no finish
+puppy: you adopt a puppy
+paws: huge |paws
+ear: one ear
+nameBiscuit: you name him
+eats: eats your shoes
+bankLetter: very important letter
+perfect: he's perfect
+dogYears: most dogs live
+age30: age |30 || age |thirty
+maya: except |maya
+bestFriend: maya is your
+squints: she squints
+moisturizer: what moisturizer
+laugh: you laugh
+age35: age |35 || age |thirty-five
+fake: he's sure
+faceFake: your face is
+age37: age |37 || age |thirty-seven
+sunbeams: he sleeps in
+ramp: tiny |ramp
+still25: you're still
+oldMan: an old man
+price: and that's when
+everyone: paid by everyone
+fourteen: gets |14 || gets |fourteen
+lastNight: on the last night
+tiny: when he was tiny
+age40: age |40 || age |forty
+scream: and screams
+checkYours: you check yours
+guilty: strangely guilty
+doctor: then your doctor
+unusual: these results
+theSame: not similar
+jelly: about a tiny
+younger: it can turn
+immortal: the immortal
+tests: a few more tests
+sample: she keeps a sample
+sayYes: you say yes
+age50: age |50 || age |fifty
+ownSon: your own son
+moveAway: so you move
+perks: but forever has
+piano: learn the piano
+spanish: then spanish
+japanese: then japanese
+marathon: first marathon
+goKid: go on kid
+noCorrect: you don't correct
+wrinkles: worry about wrinkles
+caught: getting caught
+age60: age |60 || age |sixty
+goodbyes: good at goodbyes
+age70: age |70 || age |seventy
+nineJobs: nine jobs || 9 jobs
+rampCorner: one tiny ramp
+mayaNever: maya never moves
+letters: writes you letters
+mailCake: lemon cake arrives
+flatter: a little flatter
+age85: age |85 || age |eighty-five
+shake: her hands shake
+bringCake: for once
+envelope: she presses
+openIt: open it
+photo1: inside a black
+y1921: |1921 || nineteen twenty-one
+youngWoman: a young woman
+photo2: then a second
+y1975: |1975 || nineteen seventy-five
+sameFace: the same face
+notOlder: not one day
+notOnly: you're not the only
+shop: the flower shop is
+looksUp: she looks up
+tookYou: took you long
+elenaName: her name is
+airplane: the first airplane
+others: there are others
+dozen: a few dozen
+moveTen: they move every
+neverStay: they never stay
+nature: nature does this
+shark: some greenland
+four100: almost |400 || almost |four
+noBlood: nobody asks them
+bloodSamples: samples |blood
+tvOn: that night
+breaking: breaking news
+lab: a lab says
+single: a single blood
+fortyFive: |45 years ago || |forty-five years
+scientist: the scientist on
+yourDoctor: it's your doctor
+pale: elena goes pale
+lookFor: look for the person
+findAll: they find all
+choose: so now you have
+optA: tell the world
+wanted: most wanted
+optB: keep the secret
+leftBehind: left behind
+cantBoth: you can't do both
+whatWould: what would you do
+vote: vote a or b
+part2: becomes part
+like: hit like
+subscribe: and subscribe
