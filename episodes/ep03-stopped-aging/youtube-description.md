@@ -80,3 +80,17 @@ Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
 #whatif #animation #shorts
 
 **When:** publish the Short **Friday ~11 AM Pacific** (a day before the long video) or right after the long video goes live on Saturday. In both cases, use the Short's "Related video" field to link the long video (once it's uploaded/scheduled).
+
+## Short caption (ready to paste)
+**YouTube Shorts title:** They made the cure for aging… from MY blood 😳 #whatif #shorts
+**YouTube Shorts description:**
+You stopped aging at 25. 60 years later, it's on the news… and they want your blood. 🩸
+A) Tell the world  B) Keep the secret
+Comment A or B 👇 The winner becomes Part 2.
+Full story: "What If You Stopped Aging at 25… Forever?" on the channel.
+
+#whatif #shorts #animation #whatifscenario #stopaging #immortal #immortality #neveraging #animatedstory #storytime #choosewisely #youdecide #mystery #plottwist #cartoon
+
+**Instagram / TikTok caption:**
+You stopped aging at 25. 60 years later, they want your blood. 🩸 A or B? 👇 Part 2 = your vote.
+#whatif #animation #immortality #storytime #plottwist
