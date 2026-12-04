@@ -383,8 +383,8 @@ export const F19Elena = () => {
         </Stage>
       )}
       <Vignette strength={0.3} />
-      <BigText text="ELENA" x={1300} y={170} appear={c("elenaName")} exit={c("others")} size={150} color={YELLOW} rot={-3} />
-      <BigText text="BORN BEFORE 1903" x={1300} y={330} appear={c("airplane")} exit={c("others")} size={80} />
+      <BigText text="ELENA" x={420} y={900} appear={c("elenaName")} exit={c("others")} size={150} color={YELLOW} rot={-3} />
+      <BigText text="BORN BEFORE 1903" x={420} y={1010} appear={c("airplane")} exit={c("others")} size={80} />
       <BigText text="A FEW DOZEN OF US." x={960} y={150} appear={c("dozen") + 6} exit={c("shark")} size={110} color={YELLOW} />
       <BigText text="MOVE EVERY 10 YEARS." x={960} y={960} appear={c("moveTen")} exit={c("shark")} size={96} />
       <BigText text="GREENLAND SHARK" x={960} y={150} appear={c("shark")} exit={c("four100")} size={110} />
@@ -406,7 +406,7 @@ export const F20News = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#141a33" }}>
       {!map ? (
-        <Stage s={f >= c("yourDoctor") ? lerp(f, [c("yourDoctor"), c("pale")], [1, 1.5], inOut) : 1} cx={f >= c("yourDoctor") && f < c("pale") ? 1150 : 960} cy={f >= c("yourDoctor") && f < c("pale") ? 330 : 540}>
+        <Stage s={lerp(f, [c("yourDoctor"), c("yourDoctor") + 40], [1, 1.45], inOut)} cx={lerp(f, [c("yourDoctor"), c("yourDoctor") + 40], [960, 1100], inOut)} cy={lerp(f, [c("yourDoctor"), c("yourDoctor") + 40], [540, 420], inOut)}>
           <Room wall="#2a2f50" floor="#2a2030" wainscot="#22263f" />
           <Glow id="f20" x={1150} y={330} r={600} color="#7fc4ec" opacity={0.35} />
           <NewsTV x={1150} y={330} s={1.1} headline={f >= c("single") ? "…FROM ONE BLOOD SAMPLE" : "KEY TO STOPPING AGING FOUND"}>
