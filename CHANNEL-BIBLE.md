@@ -132,24 +132,28 @@ Spend more only if the creator asks. Ep 4 wasted 115 credits learning this; the 
 - **2–3 words max** in giant outlined text, white + yellow (Ep 1: "NOT ALONE?" — the creator's pick; "8 BILLION → 1" scored highest with vidIQ at 94).
 - Tight crop, no empty space, strong contrast. Red circle/arrow on the mystery element.
 
-## 7b. Music rule (from the creator, after Ep 4)
+## 7b. Music & mix rule (from the creator, after Ep 4: "worst BGM, overpowering the vocals")
 
-**The cartoon look is cute; the MUSIC must not be.** Ep 4's long "playful" bed (136 s) and its one 2-minute twist track
-sounded like a kids' show and killed the twists. From Ep 5 on, the score is **dynamic, cinematic, thriller-documentary**:
+**What went wrong in Ep 4 (measured):** voice −26 LUFS (far too quiet); music only ~5 dB under the voice,
+and LOUDER than the voice in every pause; whole video −22 LUFS. The vidIQ AI tracks also sounded cheap and kiddy.
 
-- **Banned:** ukulele, glockenspiel, whistling, bouncy pizzicato, "happy kids" or corporate-upbeat beds, and any single track over ~60 s.
-- **Palette:** dark ambient pads, pulsing synth bass, ticking or clock percussion, low strings, heartbeat kicks, tension risers, sub drops.
-  Warm moments are allowed, but as emotional piano and strings, never cheerful.
-- **Follow the story beat by beat (a music map in plan.md, tied to cue names):** a new section every 20–45 s.
-  The energy curve should rise and fall, not stay flat:
-  intrigue (cold open) → curious pulse (rules) → rising tension (first secret) → emotional (family) →
-  driving chase → false calm → **SILENCE** → twist hit → dark build to the cliffhanger choice.
-- **Twists get a cut, not a crossfade:** 0.5–1 s of total silence (music and ambience off) right before the reveal line,
-  then a hit (impact + sub drop from `scripts/make_sfx.py`) on the reveal word. Add a riser in the 2–4 s before every big reveal.
-- **Stingers:** a short hit or whoosh on each "but…", hour change or secret thought, so the score reacts to the story.
-- **vidIQ music prompts must say:** "cinematic thriller / mystery documentary score, tense, NOT playful, NOT for kids, no ukulele,
-  no glockenspiel", plus the section's mood and BPM. Ask for 30–45 s tracks only. Make each track once: **no test or retry generations.**
-- QA: listen to every twist moment in the final mix (scrub ±5 s around each reveal cue) before the full render.
+**1. The voice is the star. Mix numbers are a hard rule (check them with `ffmpeg -af ebur128` before the full render):**
+- Normalise the voiceover to **−16 LUFS** before mixing.
+- Music under speech sits **≥ 20 dB below the voice** (≈ −36 LUFS). In pauses it may rise to at most **−28 LUFS**, never near the voice.
+- Final master **−14 LUFS integrated, true peak ≤ −1 dB**.
+- If the voice is not clearly on top at laptop-speaker volume, turn the music down. When in doubt, quieter.
+
+**2. Less music, not more.** No wall-to-wall bed. Under long narration use a very soft, simple pad or nothing.
+Music does its work in pauses, scene changes and twists. Sound effects (`make_sfx.py`) carry much of the energy.
+
+**3. Twists:** a riser in the 2–4 s before the reveal → 0.5–1 s of total silence → impact + sub drop on the reveal word.
+
+**4. Source:** no more vidIQ AI music by default; it sounded cheap. **Ask the creator first** which source to use
+(tracks they pick from the free YouTube Audio Library and drop into `public/music/`, or no music + SFX only).
+Never generate music without the creator's OK. No playful, ukulele, glockenspiel or kids-show sounds, ever.
+
+**5. Creator approval before the full render:** send a ~30 s audio preview (the opening plus one twist) of the final mix.
+Render the full video only after the creator says the mix is good.
 
 ## 8. Environment notes (cloud container)
 

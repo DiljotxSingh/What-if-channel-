@@ -5,7 +5,7 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
 
 **Thumbnails: make ONE vidIQ generate call using the one-shot recipe in bible §7. The first thumbnail must be the best. Never waste vidIQ credits on refines, variants or re-scores.**
 
-**Music: dynamic cinematic thriller score, never kid-show/playful. Read the bible §7b music rule before making any music.**
+**Music/mix: the voice is the star. Music ≥20 dB under the voice, final −14 LUFS, no vidIQ AI music unless the creator OKs it, and send a 30 s mix preview for approval before the full render. See bible §7b.**
 
 - Script rules: `script-rules.md`. Episode ideas: `ideas.md`.
 - Fresh container? Run `bash scripts/setup.sh` (npm install, whisperX venv, NLTK data, sound effects).
