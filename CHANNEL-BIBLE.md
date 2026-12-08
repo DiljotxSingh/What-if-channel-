@@ -132,6 +132,25 @@ Spend more only if the creator asks. Ep 4 wasted 115 credits learning this; the 
 - **2–3 words max** in giant outlined text, white + yellow (Ep 1: "NOT ALONE?" — the creator's pick; "8 BILLION → 1" scored highest with vidIQ at 94).
 - Tight crop, no empty space, strong contrast. Red circle/arrow on the mystery element.
 
+## 7b. Music rule (from the creator, after Ep 4)
+
+**The cartoon look is cute; the MUSIC must not be.** Ep 4's long "playful" bed (136 s) and its one 2-minute twist track
+sounded like a kids' show and killed the twists. From Ep 5 on, the score is **dynamic, cinematic, thriller-documentary**:
+
+- **Banned:** ukulele, glockenspiel, whistling, bouncy pizzicato, "happy kids" or corporate-upbeat beds, and any single track over ~60 s.
+- **Palette:** dark ambient pads, pulsing synth bass, ticking or clock percussion, low strings, heartbeat kicks, tension risers, sub drops.
+  Warm moments are allowed, but as emotional piano and strings, never cheerful.
+- **Follow the story beat by beat (a music map in plan.md, tied to cue names):** a new section every 20–45 s.
+  The energy curve should rise and fall, not stay flat:
+  intrigue (cold open) → curious pulse (rules) → rising tension (first secret) → emotional (family) →
+  driving chase → false calm → **SILENCE** → twist hit → dark build to the cliffhanger choice.
+- **Twists get a cut, not a crossfade:** 0.5–1 s of total silence (music and ambience off) right before the reveal line,
+  then a hit (impact + sub drop from `scripts/make_sfx.py`) on the reveal word. Add a riser in the 2–4 s before every big reveal.
+- **Stingers:** a short hit or whoosh on each "but…", hour change or secret thought, so the score reacts to the story.
+- **vidIQ music prompts must say:** "cinematic thriller / mystery documentary score, tense, NOT playful, NOT for kids, no ukulele,
+  no glockenspiel", plus the section's mood and BPM. Ask for 30–45 s tracks only. Make each track once: **no test or retry generations.**
+- QA: listen to every twist moment in the final mix (scrub ±5 s around each reveal cue) before the full render.
+
 ## 8. Environment notes (cloud container)
 
 - Network hosts added for this project: huggingface.co (+ HF CDNs), download.pytorch.org, elevenlabsusercontent.com, mcp.vidiq.com.
