@@ -54,8 +54,10 @@ Astronauts, doctor, lion, giraffe, alarm clock, phone, bed, TV, bus, cart, sport
 - `barista` (ponytail, teal apron), `nurse` (teal scrubs), `traveller` (glasses, blue top), `girl` (pigtails, red, small).
 - **Gerald** — Rosa's old radio (`<Gerald on signal />`), a character in his own right. `TeaCup` too.
 - Ep 3: **Maya** (`maya` → `maya40` grey streak → `mayaOld` short grey hair, glasses) — best friend, bakes a lemon cake every birthday. **Elena** (`elena`, auburn bun, green dress) — ageless since 1921, florist. `doctor` / `doctorOld`, `bartender`.
+- Ep 4: **the man in the grey coat** (`greyCoat`, grey fedora `hat` + long `coat`): had the power for 41 years, keeps his mind silent. **Grandpa** (`grandpa`, white hair, moustache, glasses, green cardigan): can't speak since a stroke. **Mom** (`mom`, brown bun, purple top). `crush` (side hair, green top). Person now supports `hat` and `coat` in a look.
 - Biscuit can age: `<Dog grey={0..1} />` greys the muzzle (default 0 = his normal look).
 Ep 2 props: `src/ep02/props2.tsx` (BigPhone, Spinner, ATM, CardMachine, Wallet, ShoeBox, DepartureBoard, Hatchback, SmartDoor, MarketShelf, Truck, SeabedCables, Anchor, CableShip, MorseKey, IndexCard, CatTeaCozy, AppTile…).
+Ep 4 kit: `src/ep04/kit4.tsx` — `<Thought>` cloud bubbles (thoughts are ALWAYS clouds, never speech bubbles; tones kind/dog/sad/dark/red/gold), `Ripples`, `Chatter` (crowd thoughts), `Hud` (HOUR + THOUGHTS HEARD). Props: `src/ep04/props4.tsx` (WallClock, Digital, BusInside, CafeCounter, Desk, TestPaper, Lockers, Fedora, Lamp, Brain, Mall, Booth, FoodTruck, Door, Balloon, Banner…).
 Ep 3 props: `src/ep03/props3.tsx` (LemonCake, Ramp, Vial, Jellyfish, Shark, OldPhoto, FlowerShop, Piano, AgeBadge, License, NewsTV, Van, Box, Envelope, Armchair, BarCounter, FinishBanner).
 
 ## 4. Visual style rules
@@ -122,6 +124,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
 | 2 | What If the Internet Went Dark Around the World… On Purpose? | 9:16 | ≈ 9,700 | SWITCHED OFF? (backup: ONLY MY PHONE?) | Video rendered: out/WhatIf-Internet-Blackout.mp4 (src/ep02/, episodes/ep02-internet-blackout/). Part 2 vote: A (keep it off, with Rosa) vs B (answer the phone) |
 | 3 | What If You Stopped Aging at 25… Forever? | 5:49 | ≈ 6,000 | SAME FACE? (out/thumbnails/thumb3-SameFace.png) | Video rendered: out/WhatIf-Stopped-Aging.mp4 (src/ep03/, episodes/ep03-stopped-aging/). Scheduled Sat Dec 5, 2026, 11 AM Pacific. Part 2 vote: A (tell the world) vs B (keep the secret, leave with Elena) |
+| 4 | What If You Could Hear Everyone's Thoughts for 24 Hours? | 7:17 | ≈ 8,250 | I HEARD THAT. (out/thumbnails/thumb4-HeardThat.png) | Video rendered: out/WhatIf-Hear-Thoughts.mp4 (src/ep04/, episodes/ep04-hear-thoughts/), 7-part vidIQ score. Short: out/Short-Hear-Thoughts.mp4 (~50 s). Schedule Sat Dec 12, 2026, 11 AM Pacific. Part 2 vote: A (keep it, talk to Grandpa) vs B (give it back, find out what he meant) |
 
 ## 10. Channel branding
 

@@ -62,3 +62,21 @@ You stopped aging at 25. Everyone else didn't. ⏳
 60 years later… they want your blood. 🩸
 What happens when they find you? Full video on YouTube 👉 link in bio
 #whatif #animation #immortality #storytime #plottwist
+
+---
+
+## Ep 4 — `out/Short-Hear-Thoughts.mp4`
+
+**YouTube Shorts title**
+He smiled and said "nice to meet you"… but I heard what he THOUGHT 😳 #whatif #shorts
+
+**YouTube Shorts description**
+For 24 hours, you can hear every thought around you. At 11:58 PM, a stranger says "Nice to meet you"… but in his head: "Give it back." 🤫
+A) Keep it, or B) give it back? Comment below 👇 Most votes = Part 2.
+▶ Full video: tap the link above 👆
+
+#whatif #shorts #animation #whatifscenario #mindreading #telepathy #superpower #readminds #animatedstory #storytime #youdecide #choosewisely #mystery #plottwist #cartoon
+
+**Instagram / TikTok**
+You can hear every thought for 24 hours. 🤫 Then a stranger shakes your hand… A or B? 👇 Full video on YouTube: @whatifvote
+#whatif #animation #mindreading #storytime #plottwist

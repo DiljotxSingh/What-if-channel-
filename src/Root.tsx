@@ -5,6 +5,10 @@ import { Banner, BannerGuides, ProfilePicture } from "./channel/Branding";
 import { CastLineup } from "./ep02/CastLineup";
 import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
 import { WhatIfAging } from "./ep03/WhatIfAging";
+import { WhatIfHearThoughts } from "./ep04/WhatIfHearThoughts";
+import { VIDEO_FRAMES as EP4_FRAMES } from "./ep04/cues";
+import { SHORT4_FRAMES, ShortThoughts } from "./ep04/ShortThoughts";
+import { ThumbHeardThat } from "./ep04/Thumbnails4";
 import { ThumbDidYouHear, ThumbSwitchedOff } from "./ep02/Thumbnails2";
 import { ThumbSameFace } from "./ep03/Thumbnails3";
 import { SHORT_FRAMES, ShortAging } from "./ep03/ShortAging";
@@ -34,6 +38,7 @@ export const RemotionRoot: React.FC = () => {
       width={1920}
       height={1080}
     />
+    <Composition id="WhatIf-Hear-Thoughts" component={WhatIfHearThoughts} durationInFrames={EP4_FRAMES} fps={30} width={1920} height={1080} />
     <Composition
       id="Short-Stopped-Aging"
       component={ShortAging}
@@ -42,6 +47,7 @@ export const RemotionRoot: React.FC = () => {
       width={1080}
       height={1920}
     />
+    <Composition id="Short-Hear-Thoughts" component={ShortThoughts} durationInFrames={SHORT4_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Short-Last-Person" component={ShortVanished} durationInFrames={SHORT1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Short-Internet-Blackout" component={ShortBlackout} durationInFrames={SHORT2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition
@@ -67,6 +73,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Thumb2-SwitchedOff" component={ThumbSwitchedOff} width={1920} height={1080} />
       <Still id="Thumb2-DidYouHear" component={ThumbDidYouHear} width={1920} height={1080} />
       <Still id="Thumb3-SameFace" component={ThumbSameFace} width={1920} height={1080} />
+      <Still id="Thumb4-HeardThat" component={ThumbHeardThat} width={1920} height={1080} />
       <Still id="Thumb-Billion-v2" component={ThumbBillion2} width={1920} height={1080} />
     </Folder>
     <Folder name="Demos">

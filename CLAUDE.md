@@ -17,6 +17,9 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
   `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
   → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
   Whispered lines are often missed — check gaps with ffmpeg `silencedetect` and patch them in.
+  Better (since Ep 4): `scripts/force_align.py <audio> <script.md> <whisper.words.json> <out.words.json>`
+  aligns the exact script text (every word kept), using whisper only as anchors; fix any leftover squeezed lines with silencedetect.
+  Note: transcribe.py overwrites `public/voiceover.words.json` (Ep 1) — run `git checkout public/voiceover.words.json` after.
 - Cues: `python3 scripts/make_cues.py` turns the word timings into `src/full/cues.ts` (frame per named moment).
 - Sound effects: `scripts/make_sfx.py` → `public/sfx/`.
 - ffmpeg is at `/usr/bin/ffmpeg`.

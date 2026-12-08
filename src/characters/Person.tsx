@@ -25,6 +25,8 @@ export type PersonLook = {
   wrinkles?: boolean;
   skirt?: boolean;
   scale?: number; // children are smaller
+  hat?: string; // fedora colour (Ep 4 grey-coat man)
+  coat?: string; // long coat over the outfit (Ep 4)
 };
 
 export const LOOKS = {
@@ -193,6 +195,59 @@ export const LOOKS = {
     feet: "#1c1412",
     mustache: true,
   },
+  // Episode 4
+  greyCoat: {
+    skin: "#e6c3a4",
+    skinShade: "#cfa888",
+    hair: "short",
+    hairColor: "#6d6a66",
+    hairStreak: "#b9b4ad",
+    top: "#3a3d45",
+    topShade: "#2f3239",
+    bottom: "#3a3d45",
+    bottomShade: "#2f3239",
+    feet: "#1c1412",
+    hat: "#5c5f66",
+    coat: "#8a8d93",
+    wrinkles: true,
+  },
+  grandpa: {
+    skin: "#e2b590",
+    skinShade: "#c99a75",
+    hair: "short",
+    hairColor: "#ecebe8",
+    top: "#f4ead5",
+    topShade: "#e2d4b8",
+    bottom: "#6b5a48",
+    bottomShade: "#58493a",
+    feet: "#3a2a20",
+    cardigan: "#7a9a6a",
+    glasses: true,
+    wrinkles: true,
+    mustache: true,
+  },
+  mom: {
+    skin: "#e8b896",
+    skinShade: "#cf9a78",
+    hair: "bun",
+    hairColor: "#5a3a22",
+    top: "#8f6fbf",
+    topShade: "#7a5ca8",
+    bottom: "#3f4a66",
+    bottomShade: "#343d55",
+    feet: "#3a2a20",
+  },
+  crush: {
+    skin: "#b57a52",
+    skinShade: "#9a6440",
+    hair: "side",
+    hairColor: "#2a1a12",
+    top: "#4fbf8f",
+    topShade: "#41a67b",
+    bottom: "#2b3f5f",
+    bottomShade: "#22324c",
+    feet: "#f4f1ea",
+  },
 } satisfies Record<string, PersonLook>;
 
 export type PersonName = keyof typeof LOOKS;
@@ -305,7 +360,7 @@ export const Person: React.FC<{
   const lh: Pt = leftHand ? [leftHand[0], leftHand[1] + dy] : [-128 - walkPhase * 30, -232 + dy];
   const rh: Pt = rightHand ? [rightHand[0], rightHand[1] + dy] : [128 + walkPhase * 30, -232 + dy];
   const elbow = (sh: Pt, h: Pt, side: number): Pt => [(sh[0] + h[0]) / 2 + side * 28, (sh[1] + h[1]) / 2 + 22];
-  const sleeve = L.cardigan ?? L.top;
+  const sleeve = L.coat ?? L.cardigan ?? L.top;
   const headCy = -575 + dy;
   const faceX = turn * 24;
 
@@ -350,8 +405,18 @@ export const Person: React.FC<{
             ))}
           </g>
         )}
+        {L.coat && (
+          <g>
+            <path d="M -116 -414 Q 0 -446 116 -414 L 150 -110 Q 0 -92 -150 -110 Z" fill={L.coat} {...O} />
+            <path d="M -30 -420 L 0 -330 L 30 -420" fill="none" stroke={INK} strokeWidth={5} />
+            <path d="M 0 -330 V -100" stroke={INK} strokeWidth={4} />
+            {[-300, -240, -180].map((by) => (
+              <circle key={by} cx={16} cy={by} r={7} fill="#3a3d45" stroke={INK} strokeWidth={3} />
+            ))}
+          </g>
+        )}
         {L.apron && <path d="M -80 -370 H 80 V -200 Q 0 -190 -80 -200 Z" fill={L.apron} {...O} />}
-        {!L.cardigan && !L.apron && <path d="M -40 -425 Q 0 -390 40 -425" fill="none" stroke={INK} strokeWidth={5} />}
+        {!L.cardigan && !L.apron && !L.coat && <path d="M -40 -425 Q 0 -390 40 -425" fill="none" stroke={INK} strokeWidth={5} />}
       </g>
       <Limb pts={[shoulderL, elbow(shoulderL, lh, -1), lh]} w={44} color={sleeve} />
       <Limb pts={[shoulderR, elbow(shoulderR, rh, 1), rh]} w={44} color={sleeve} />
@@ -363,6 +428,14 @@ export const Person: React.FC<{
         <g transform={`translate(${faceX * 0.4} 0)`}>
           <Hair style={L.hair} color={L.hairColor} streak={L.hairStreak} cy={headCy} back={false} />
         </g>
+        {L.hat && (
+          <g>
+            <path d={`M -96 ${headCy - 70} Q -100 ${headCy - 190} 0 ${headCy - 196} Q 100 ${headCy - 190} 96 ${headCy - 70} Z`} fill={L.hat} {...O} />
+            <path d={`M -40 ${headCy - 186} Q 0 ${headCy - 160} 40 ${headCy - 186}`} fill="none" stroke={INK} strokeWidth={5} />
+            <rect x={-98} y={headCy - 104} width={196} height={30} fill="#2b2d36" />
+            <ellipse cx={0} cy={headCy - 72} rx={178} ry={30} fill={L.hat} {...O} />
+          </g>
+        )}
         <g transform={`translate(${faceX} 0)`}>
           <Eye cx={-44} cy={headCy + 10} expr={expr} look={look} blink={blink} />
           <Eye cx={44} cy={headCy + 10} expr={expr} look={look} blink={blink} />

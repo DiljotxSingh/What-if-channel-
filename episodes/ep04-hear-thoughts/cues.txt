@@ -1,0 +1,155 @@
+# Episode 4 cues: "name: phrase" (| marks the word the cue lands on; a || b = alternatives).
+hook: for twenty-four
+clock58: two minutes left
+stranger: a stranger in
+niceMeet: nice to meet
+inHead: but in his head
+giveBack: please give it
+earlier: midnight
+wakeUp: you wake up
+food: food food
+itsBiscuit: it's biscuit
+everyWord: every word inside
+title: so what if you could
+howWorks: here's how it works
+tenSteps: about |ten
+whisper: like a whisper
+cantOff: you can't turn it off
+endsMid: and it ends at
+youHope: you hope
+hour1: hour one
+walk: walk you say
+walkWalk: walk walk
+bath: bath you say
+silence: silence then
+notHere: i am not here
+dog89: scientists found the
+ignores: he just ignores
+hour3: hour three
+sleepOk: sleep okay
+inside: inside she's not
+cantDo: i can't do this
+talkingAbout: she's talking about
+cereal: you eat your cereal
+hour7: hour seven
+forty: forty people
+stove: did i leave
+smarter: said something smarter
+staring: is that kid
+yesYou: yes you are
+th6000: researchers estimate
+thirdStop: by the third
+hour8: hour eight
+baristaNo: the barista doesn't
+insideHer: but inside her
+extraShot: they look tired
+lesson: so that's your first
+mostThem: most of them
+hour9: hour nine
+genius: the girl next
+q4: question four
+pen: your pen is
+wouldYou: would you
+ownAnswer: you write your own
+hour10: hour ten
+crush: your crush walks
+brace: you brace yourself
+nuggets: i wonder if
+wholeThought: that's the whole
+relief: honestly
+hour12: hour twelve
+laughs: she laughs at
+tellThem: i have to tell
+tellWhat: tell you what
+cantAsk: you can't ask
+hour14: hour fourteen
+greyMan: a man in a
+onBus: on the bus
+storm: everyone around him
+silent: he's silent
+innerVoice: some people say
+door: but this is different
+hour16: hour sixteen
+stroke: two years ago
+window: most days
+sitWith: you sit with
+firstTime: and for the first time
+favorite: there's my favorite
+cantBreathe: you can't breathe
+grandma: the day he met
+fish: terrible fish
+proud: how proud
+remember: tell your mom
+nurses: you stay until
+callMom: on the way out
+heRemembers: he remembers you tell
+overPhone: over the phone
+crying: she's crying
+stanford: here's something real
+pct74: up to
+password: to protect their
+chitty: chitty
+hasYou: grandpa doesn't have
+hour18: hour eighteen
+mistake: big mistake
+twoThousand: two thousand people
+parking: parking ticket
+stadium: it's like standing
+changing: you hide in
+ears: thoughts don't go
+onlyQuiet: the only quiet
+couch: thinking about the couch
+hour20: hour twenty you
+buses: three buses
+park: cut through
+foodTruck: food truck
+everyTime: he's there every
+walkUp: so you walk straight
+whatWant: what do you want
+tipsHat: he just smiles
+hour22: hour twenty-two
+lightsOff: the lights are off
+thirty: and through the door
+surprise: surprise surprise
+sneeze: sneeze
+secret: so that was
+walkIn: you walk in
+screams: everyone screams
+fakeFace: best fake
+mayaCries: maya is so happy
+noIdea: you had no
+bestFriend: best friend in
+hour23: hour twenty-three
+outside: you step outside
+there: and he's there
+letsHear: he lets you
+dontScared: don't be scared
+jumped: it jumped
+picks: it picks
+noConcerts: no concerts
+wife: my wife
+otherOnes: the other ones
+quietMind: i learned to keep
+forever: it stays with
+handshake: unless you give
+following: now you know why
+foreverMeans: and you know what forever
+butGrandpa: but also
+final58: two minutes left
+holdsHand: he holds out
+nice2: nice to meet
+please2: he thinks
+reach: you start to reach
+lastThought: one last thought
+wontLet: and this time
+choose: so now you have
+optA: keep it
+silenceA: never hear silence
+optB: give it back get
+meant: find out what he meant
+cantBoth: you can't do both
+whatWould: what would you do
+vote: vote a
+part2: becomes part
+faked: and if you've ever
+subscribe: hit like
