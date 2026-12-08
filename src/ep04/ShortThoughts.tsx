@@ -17,7 +17,7 @@ const C: ShortConfig = {
   segs: [
     { kind: "clip", a: 0.0, b: 3.8, focus: [935, 600] }, // For twenty-four hours, you can hear every thought around you.
     { kind: "clip", a: 7.5, b: 15.6, focus: [960, 520] }, // A stranger… "Nice to meet you"… "Please. Give it back."
-    { kind: "card", text: "24 HOURS\nEARLIER", sec: 0.8, boxes: [{ label: "HOUR 0", value: "12:00 AM" }, { label: "THOUGHTS HEARD", value: { from: 35880, to: 0 } }] },
+    { kind: "card", text: "24 HOURS\nEARLIER", sec: 0.8, boxes: [{ label: "HOUR 0 · AM", value: "12:00" }, { label: "THOUGHTS HEARD", value: { from: 35880, to: 0 } }] },
     { kind: "clip", a: 22.45, b: 25.8, focus: [960, 480] }, // Biscuit: "Food. Food. Is that food? I love you. Food."
     { kind: "clip", a: 210.2, b: 215.35, focus: [1000, 600] }, // Grandpa: "There's my favorite."
     { kind: "clip", a: 351.3, b: 354.55, focus: [1000, 420] }, // "I had it for forty-one years. Last night, it jumped to you."
@@ -27,14 +27,14 @@ const C: ShortConfig = {
     { kind: "clip", a: 424.6, b: 427.6, focus: [960, 560] }, // What would you do? Vote A or B in the comments.
   ],
   counters: [
-    [0, [{ label: "HOUR 23", value: "11:58 PM", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: "35,880" }]],
-    [22.45, [{ label: "HOUR 0", value: "12:00 AM" }, { label: "THOUGHTS HEARD", value: { from: 0, to: 4 } }]],
-    [210.2, [{ label: "HOUR 16", value: "4:00 PM" }, { label: "THOUGHTS HEARD", value: { from: 5700, to: 5988 } }]],
-    [351.3, [{ label: "HOUR 23", value: "11:00 PM", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: { from: 35100, to: 35177 } }]],
-    [403.35, [{ label: "HOUR 23", value: "11:58 PM", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: "35,880" }]],
+    [0, [{ label: "HOUR 23 · PM", value: "11:58", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: "35,880" }]],
+    [22.45, [{ label: "HOUR 0 · AM", value: "12:00" }, { label: "THOUGHTS HEARD", value: { from: 0, to: 4 } }]],
+    [210.2, [{ label: "HOUR 16 · PM", value: "4:00" }, { label: "THOUGHTS HEARD", value: { from: 5700, to: 5988 } }]],
+    [351.3, [{ label: "HOUR 23 · PM", value: "11:00", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: { from: 35100, to: 35177 } }]],
+    [403.35, [{ label: "HOUR 23 · PM", value: "11:58", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: "35,880" }]],
   ],
   heads: [
-    [0, "YOU HEAR EVERY THOUGHT.", YELLOW],
+    [0, "WHAT IF YOU COULD READ MINDS?", YELLOW],
     [7.5, "2 MINUTES LEFT.", RED],
     [10.3, "HE SAYS…", "#fff"],
     [12.6, "…HE THINKS:", RED],
