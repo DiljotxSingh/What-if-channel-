@@ -69,8 +69,8 @@ what if, what if you could hear thoughts, hear everyone's thoughts, read minds f
 
 ---
 
-# Short — `out/Short-Hear-Thoughts.mp4` (1080×1920, ~50 s)
-Hook line ("For twenty-four hours, you can hear every thought around you.") → the 11:58 handshake ("Nice to meet you" / "Please. Give it back.") → "24 HOURS EARLIER" → Biscuit → Grandpa speaks → the twist (41 years, forever at midnight, one handshake, "I won't let it get away") → A: keep it / B: give it back → "Vote A or B in the comments." Built from the recorded voiceover (no extra voice credits). Music: `public/music/ep04-short-trailer.mp3` (vidIQ AI music).
+# Short — `out/Short-Hear-Thoughts.mp4` (1080×1920, 52 s)
+Hook line → the 11:58 handshake ("Nice to meet you" / "Please. Give it back.") → "24 HOURS EARLIER" → Biscuit → Grandpa speaks → the twist (41 years, forever at midnight, one handshake, "I won't let it get away") → A: keep it / B: give it back → "Vote A or B in the comments." → end card "WATCH THE FULL VIDEO ON YOUTUBE" (spoken: "Who is he really? Watch the full video on YouTube."). Built from the recorded voiceover (no extra voice credits). Music: `public/music/ep04-short-trailer.mp3` (vidIQ AI music).
 
 **When:** publish the Short **Friday, December 11, ~11 AM Pacific**, then set its **Related video** to the long video as soon as the long video is uploaded/scheduled.
 

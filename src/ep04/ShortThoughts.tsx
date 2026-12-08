@@ -16,7 +16,7 @@ const C: ShortConfig = {
   musicLevel: 0.19,
   segs: [
     { kind: "clip", a: 0.0, b: 3.8, focus: [935, 600] }, // For twenty-four hours, you can hear every thought around you.
-    { kind: "clip", a: 7.5, b: 15.6, focus: [960, 520] }, // A stranger… "Nice to meet you"… "Please. Give it back."
+    { kind: "clip", a: 10.25, b: 15.6, focus: [960, 520] }, // "Nice to meet you"… "Please. Give it back."
     { kind: "card", text: "24 HOURS\nEARLIER", sec: 0.8, boxes: [{ label: "HOUR 0 · AM", value: "12:00" }, { label: "THOUGHTS HEARD", value: { from: 35880, to: 0 } }] },
     { kind: "clip", a: 22.45, b: 25.8, focus: [960, 480] }, // Biscuit: "Food. Food. Is that food? I love you. Food."
     { kind: "clip", a: 210.2, b: 215.35, focus: [1000, 600] }, // Grandpa: "There's my favorite."
@@ -25,6 +25,11 @@ const C: ShortConfig = {
     { kind: "clip", a: 403.35, b: 409.3, focus: [960, 420] }, // "…one last thought… I won't let it get away."
     { kind: "clip", a: 411.9, b: 421.4, focus: [960, 560], zoom: 0.72 }, // A. Keep it… B. Give it back…
     { kind: "clip", a: 424.6, b: 427.6, focus: [960, 560] }, // What would you do? Vote A or B in the comments.
+    {
+      kind: "cta", audio: "trailer/cta-ep04.mp3", sec: 4.9, thumb: "trailer/thumb-ep04.png",
+      title: "What If You Could Hear Everyone's Thoughts for 24 Hours?",
+      words: [["Who", 0.24, 0.48], ["is", 0.56, 0.72], ["he", 0.8, 1.04], ["really?", 1.2, 1.96], ["Watch", 2.3, 2.48], ["the", 2.56, 2.72], ["full", 2.8, 2.96], ["video", 3.04, 3.36], ["on", 3.44, 3.6], ["YouTube.", 3.68, 4.4]],
+    },
   ],
   counters: [
     [0, [{ label: "HOUR 23 · PM", value: "11:58", color: "#d43b3b" }, { label: "THOUGHTS HEARD", value: "35,880" }]],
@@ -35,8 +40,7 @@ const C: ShortConfig = {
   ],
   heads: [
     [0, "WHAT IF YOU COULD READ MINDS?", YELLOW],
-    [7.5, "2 MINUTES LEFT.", RED],
-    [10.3, "HE SAYS…", "#fff"],
+        [10.25, "11:58 PM. HE SAYS…", "#fff"],
     [12.6, "…HE THINKS:", RED],
     [22.45, "HOUR 0: THE DOG", YELLOW],
     [210.2, "GRANDPA HASN'T SPOKEN IN 2 YEARS", "#fff"],
