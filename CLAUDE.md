@@ -1,6 +1,6 @@
 # YouTube "What If" channel workspace
 
-**Read `CHANNEL-BIBLE.md` first.** It holds the voice, characters, visual style, script DNA,
+**Read `CHANNEL-BIBLE.md` first.** Thumbnails: ONE vidIQ generate call using the one-shot recipe in bible §7. Never waste vidIQ credits on refines, variants or re-scores. It holds the voice, characters, visual style, script DNA,
 thumbnail formula and the full production pipeline. Every new episode must reuse them.
 
 - Script rules: `script-rules.md`. Episode ideas: `ideas.md`.

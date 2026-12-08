@@ -95,8 +95,10 @@ Ep 1 files: `script.md` (clean), `script-directed.md` (voice tags), `ideas.md` (
 8  QA: render one still per scene into contact sheets, fix, then full render:
    npx remotion render <bundle> <CompositionId> out/<name>.mp4 --codec=h264 --crf=20 \
      --browser-executable=/opt/pw-browsers/chromium_headless_shell --concurrency=4
-9  Thumbnail: <Still> in src/full/Thumbnails.tsx → render --scale=0.6667 (1280×720)
-   → upload to vidIQ (vidiq_upload_image) → vidiq_score_thumbnail → iterate (Ep 1 winner: 94/100)
+9  Thumbnail: ONE vidiq_generate_thumbnail call (22 credits), written with the §7 one-shot
+   prompt. Its result already includes a score, so don't pay for a separate score.
+   Keep it and download it to out/thumbnails/thumbN-<Name>-vidiq.png.
+   NO refines, no "let's try" variants, no re-scores (see the §7 rule).
 10 Title: vidiq_keyword_research + vidiq_generate_titles + vidiq_score_title (Ep 1: 99/100)
 11 youtube-description.md: hook, A/B vote, chapters from cues (each ≥10 s), real-science list, tags (<500 chars)
 ```
@@ -104,6 +106,26 @@ Ep 1 files: `script.md` (clean), `script-directed.md` (voice tags), `ideas.md` (
 Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (remotion.media is blocked). Add new ones there.
 
 ## 7. Thumbnail formula (what scored best)
+
+### RULE (from the creator, after Ep 4): DO NOT WASTE vidIQ CREDITS. THE FIRST THUMBNAIL MUST BE THE BEST.
+Make one `vidiq_generate_thumbnail` call with the prompt below. Don't upload, score, refine or make variants afterwards.
+Spend more only if the creator asks. Ep 4 wasted 115 credits learning this; the winner was the one prompt that followed this recipe (score 71).
+
+**One-shot prompt recipe (fill every part):**
+1. **Show the PREMISE, not a story moment.** A stranger must understand the video's "what if" in one second.
+   Ep 4's "I HEARD THAT." (41–64) failed this rule; "24 HRS OF MIND READING" (71) passed it.
+2. **Text: 3–5 words, big bold yellow with a thick black outline, across the top.** Name the power or situation plus a number or stake where possible
+   ("24 HRS OF …", "8 BILLION → 1"). Add to the title; never repeat it word for word.
+3. **Left: our Kid, big and shocked** (brown spiky hair, yellow hoodie, flat cartoon, thick black outlines),
+   with the power shown on his body (Ep 4: hand cupped to a glowing ear with yellow sound waves).
+4. **Right: the twist, shown.** 3–4 simple cartoon people, or one big concept image, carrying the juicy contrast
+   (Ep 4: everyone smiling politely, but their thought clouds say GIVE IT BACK / I LIKE HER / SO BORING / LIAR).
+5. **A vibrant saturated two-tone background** (red/orange behind the Kid, blue behind the right side) and **one red arrow**
+   pointing at the key element.
+6. Pass `title`, and `referenceImageIds` set to the Ep 4 winner (vidIQ imageId `ea152700-7e3f-4260-b211-ce17caf6f86b`, our Kid's look),
+   and end the prompt with "The idea of <premise> must be clear in one second."
+
+**Original notes (Ep 1 Remotion stills):**
 
 - Huge shocked **face of our kid** on the left, filling ~40 % of the frame.
 - One **big concept image** on the right (Ep 1: Earth full of people-dots fading to one, circled in red).
@@ -124,7 +146,7 @@ Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (rem
 | 1 | What If You Were the Last Person on Earth… Or Were You? | 7:19 | ≈ 8,800 | NOT ALONE? (creator's pick; vidIQ 83) — A/B backup: 8 BILLION → 1 (94) | Ready to upload — Part 2 vote: A (help astronauts) vs B (find the light) |
 | 2 | What If the Internet Went Dark Around the World… On Purpose? | 9:16 | ≈ 9,700 | SWITCHED OFF? (backup: ONLY MY PHONE?) | Video rendered: out/WhatIf-Internet-Blackout.mp4 (src/ep02/, episodes/ep02-internet-blackout/). Part 2 vote: A (keep it off, with Rosa) vs B (answer the phone) |
 | 3 | What If You Stopped Aging at 25… Forever? | 5:49 | ≈ 6,000 | SAME FACE? (out/thumbnails/thumb3-SameFace.png) | Video rendered: out/WhatIf-Stopped-Aging.mp4 (src/ep03/, episodes/ep03-stopped-aging/). Scheduled Sat Dec 5, 2026, 11 AM Pacific. Part 2 vote: A (tell the world) vs B (keep the secret, leave with Elena) |
-| 4 | What If You Could Hear Everyone's Thoughts for 24 Hours? | 7:17 | ≈ 8,250 | I HEARD THAT. (out/thumbnails/thumb4-HeardThat.png) | Video rendered: out/WhatIf-Hear-Thoughts.mp4 (src/ep04/, episodes/ep04-hear-thoughts/), 7-part vidIQ score. Short: out/Short-Hear-Thoughts.mp4 (~50 s). Schedule Sat Dec 12, 2026, 11 AM Pacific. Part 2 vote: A (keep it, talk to Grandpa) vs B (give it back, find out what he meant) |
+| 4 | What If You Could Hear Everyone's Thoughts for 24 Hours? | 7:17 | ≈ 8,250 | 24 HRS OF MIND READING (out/thumbnails/thumb4-MindReading-vidiq.png, vidIQ 71) | Video rendered: out/WhatIf-Hear-Thoughts.mp4 (src/ep04/, episodes/ep04-hear-thoughts/), 7-part vidIQ score. Short: out/Short-Hear-Thoughts.mp4 (~50 s). Schedule Sat Dec 12, 2026, 11 AM Pacific. Part 2 vote: A (keep it, talk to Grandpa) vs B (give it back, find out what he meant) |
 
 ## 10. Channel branding
 
