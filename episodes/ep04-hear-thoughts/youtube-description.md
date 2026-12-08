@@ -8,7 +8,9 @@ Backups (to A/B test):
 - What If You Heard Every Thought Around You?
 
 ## Thumbnail
-- Main: `out/thumbnails/thumb4-HeardThat.png` (1280×720), with the text "I HEARD THAT.": the shocked kid on the left, the smiling grey-coat stranger on the right, a red thought cloud saying "GIVE IT BACK.", and a clock at 11:58.
+- **Main (vidIQ score 71):** `out/thumbnails/thumb4-MindReading-vidiq.png`, text "24 HRS OF MIND READING". The kid cups his glowing ear on the left; on the right, four smiling people have thought clouds: GIVE IT BACK / I LIKE HER / SO BORING / LIAR. The premise is clear in one second.
+- A/B test (score 59): `out/thumbnails/thumb4-HearYourThoughts-vidiq.png`, text "I CAN HEAR YOUR THOUGHTS". The kid is in the centre covering his ears, with the grey-coat man, a girl and a teacher around him.
+- Old (score 64 / 41): `thumb4-v2-HeardThat-vidiq.png` and `thumb4-HeardThat.png`, text "I HEARD THAT.". Retired: it does not say what the video is about.
 
 ## Description (paste everything between the lines)
 
