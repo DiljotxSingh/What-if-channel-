@@ -32,6 +32,18 @@ Silence. Then, very quietly... "I am not here."
 
 Scientists found the average dog responds to about eighty-nine words. Biscuit understands all of them. He just ignores most.
 
+Hour three. Breakfast with Mom.
+
+"Sleep okay, sweetheart?" she asks. She's smiling.
+
+Inside, she's not.
+
+"I can't do this anymore. He doesn't even know me. Does Dad even know I visit?"
+
+She's talking about Grandpa.
+
+You eat your cereal. You don't know what to say. So you say nothing.
+
 Hour seven. The bus.
 
 Forty people. Forty voices. All at once.
@@ -65,6 +77,18 @@ Your pen is right there. Nobody would ever know.
 Would you?
 
 You write your own answer. It's wrong. But it's yours.
+
+Hour ten. The hallway.
+
+Your crush walks toward you. Your heart is pounding. This is it. You're about to find out what they really think of you.
+
+You brace yourself.
+
+"...I wonder if the cafeteria has nuggets today."
+
+That's it. That's the whole thought.
+
+Honestly? Kind of a relief.
 
 Hour twelve. Lunch with your best friend, Maya.
 
@@ -106,9 +130,37 @@ And then: "Tell your mom I remember. I remember everything."
 
 You stay until the nurses make you leave.
 
+On the way out, you call Mom.
+
+"He remembers," you tell her. "He remembers everything."
+
+Over the phone, you can't hear what she's thinking. You don't need to.
+
+She's crying.
+
 Here's something real. In 2025, scientists at Stanford used tiny brain implants to turn people's inner speech into words. It was built for people who can't speak, and it worked up to seventy-four percent of the time. To protect their privacy, it only started listening after they thought a secret password: "Chitty chitty bang bang."
 
 Grandpa doesn't have a password. He has you.
+
+Hour eighteen. You need a birthday present for Maya, so you go to the mall.
+
+Big mistake.
+
+Two thousand people. Two thousand voices. Prices, worries, songs stuck in heads, someone screaming inside about a parking ticket.
+
+It's like standing inside a stadium where everyone is whispering at once.
+
+You hide in a changing room with your hands over your ears. It doesn't help. Thoughts don't go through ears.
+
+The only quiet mind you've found all day is Biscuit's. And right now, he's at home thinking about the couch.
+
+Hour twenty. You try to lose the man in the grey coat. You take three buses. You cut through a park. You hide behind a food truck.
+
+He's there every time. Always ten steps away. Never closer.
+
+So you walk straight up to him. "What do you want?"
+
+He doesn't answer. He doesn't think anything. He just smiles, and tips his hat, and walks away.
 
 Hour twenty-two. Maya's apartment. The lights are off.
 
@@ -133,6 +185,10 @@ And he's there. The man in the grey coat.
 For the first time... he lets you hear him.
 
 "Don't be scared. I had it for forty-one years. Last night, it jumped to you. It does that. It picks someone new."
+
+"Forty-one years. No concerts. No crowds. I heard every thought my wife ever had about me. The good ones... and the other ones."
+
+"I learned to keep my own mind quiet, so nobody could ever do the same to me. That's why you couldn't hear me."
 
 "At midnight, it stays with whoever has it. Forever."
 
