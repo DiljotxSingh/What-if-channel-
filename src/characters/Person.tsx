@@ -263,6 +263,17 @@ export const LOOKS = {
     feet: "#f4f1ea",
     headphones: "#ffd23f",
   },
+  noraBare: {
+    skin: "#e6b28f",
+    skinShade: "#cc9673",
+    hair: "side",
+    hairColor: "#1f1a2e",
+    top: "#5b6cc9",
+    topShade: "#4a59ad",
+    bottom: "#2b2d36",
+    bottomShade: "#22242c",
+    feet: "#f4f1ea",
+  },
   noraBrother: {
     skin: "#e6b28f",
     skinShade: "#cc9673",

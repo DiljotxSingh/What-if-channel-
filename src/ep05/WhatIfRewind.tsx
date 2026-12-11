@@ -1,6 +1,8 @@
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Sequence, Track, staticFile } from "remotion";
 import * as A from "./actA";
+import * as B from "./actB";
+import * as Cc from "./actC";
 import { CUE, VIDEO_FRAMES, type CueName } from "./cues";
 
 // Episode 5: "What If You Could Rewind Time by 10 Seconds?" — scenes on their cue frames.
@@ -17,6 +19,19 @@ export const SCENES: [string, CueName, React.FC][] = [
   ["07 Limit", "limit", A.F07Limit],
   ["08 Ringing", "oneSmall", A.F08Ringing],
   ["09 Ten seconds", "tenNot", A.F09TenSeconds],
+  ["10 Quiz", "firstPeriod", B.F10Quiz],
+  ["11 Lunch: Ava", "lunch", B.F11Lunch],
+  ["12 Rock paper scissors", "afterSchool", B.F12RPS],
+  ["13 Lottery night", "night", B.F13Lottery],
+  ["14 Bus stop: Nora", "dayTwo", B.F14BusStop],
+  ["15 Penalties", "final", B.F15Penalties],
+  ["16 Climax: the bus", "dayThree", Cc.F16Climax],
+  ["17 Try 47", "try47", Cc.F17Try47],
+  ["18 Reveal: Nora hears", "silence", Cc.F18Reveal],
+  ["19 Sketchbook: 1000", "opensBook", Cc.F19Book],
+  ["20 Frozen brother", "points2", Cc.F20Frozen],
+  ["21 Choice A/B", "whatDo", Cc.F21Choice],
+  ["22 Outro", "like", Cc.F22Outro],
 ];
 
 export const RewindScenes: React.FC = () => (
