@@ -1,5 +1,10 @@
 # Episode 5 cues: "name: phrase" (| marks the word the cue lands on).
 hook: you can rewind
+busHook: and the bus
+notStopHook: isn't stopping
+shoutHook: you shout
+rewHook: rewind and you've
+nowHook: and you've just
 fortySix: forty-six times in
 sameStreet: same street
 sameBus: same bus
