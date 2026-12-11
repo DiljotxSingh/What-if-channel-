@@ -27,6 +27,8 @@ export type PersonLook = {
   scale?: number; // children are smaller
   hat?: string; // fedora colour (Ep 4 grey-coat man)
   coat?: string; // long coat over the outfit (Ep 4)
+  headphones?: string; // over-ear headphones colour (Ep 5 Nora)
+  beanie?: string; // knit beanie colour (Ep 5)
 };
 
 export const LOOKS = {
@@ -248,6 +250,82 @@ export const LOOKS = {
     bottomShade: "#22324c",
     feet: "#f4f1ea",
   },
+  // Ep 5
+  nora: {
+    skin: "#e6b28f",
+    skinShade: "#cc9673",
+    hair: "side",
+    hairColor: "#1f1a2e",
+    top: "#5b6cc9",
+    topShade: "#4a59ad",
+    bottom: "#2b2d36",
+    bottomShade: "#22242c",
+    feet: "#f4f1ea",
+    headphones: "#ffd23f",
+  },
+  noraBrother: {
+    skin: "#e6b28f",
+    skinShade: "#cc9673",
+    hair: "short",
+    hairColor: "#1f1a2e",
+    top: "#6b7a8f",
+    topShade: "#5a687b",
+    bottom: "#2b2d36",
+    bottomShade: "#22242c",
+    feet: "#f4f1ea",
+    headphones: "#ffd23f",
+  },
+  leo: {
+    skin: "#8a5a3c",
+    skinShade: "#734a30",
+    hair: "short",
+    hairColor: "#1a120c",
+    top: "#e5533d",
+    topShade: "#c44330",
+    bottom: "#3b4a6b",
+    bottomShade: "#2f3c57",
+    feet: "#f4f1ea",
+    beanie: "#2f8f6f",
+  },
+  okafor: {
+    skin: "#6b4430",
+    skinShade: "#573626",
+    hair: "short",
+    hairColor: "#1a120c",
+    hairStreak: "#8a8580",
+    top: "#f4f1ea",
+    topShade: "#dcd8cf",
+    bottom: "#3a3f4b",
+    bottomShade: "#2e323c",
+    feet: "#3a2418",
+    cardigan: "#8a5a9c",
+    glasses: true,
+  },
+  oldMan: {
+    skin: "#e0b48f",
+    skinShade: "#c8987a",
+    hair: "short",
+    hairColor: "#d9d6d2",
+    top: "#7a6a52",
+    topShade: "#665842",
+    bottom: "#4a4f5c",
+    bottomShade: "#3c404b",
+    feet: "#3a2418",
+    glasses: true,
+    mustache: true,
+    wrinkles: true,
+  },
+  catLady: {
+    skin: "#c98d62",
+    skinShade: "#b07450",
+    hair: "bun",
+    hairColor: "#8a4a2a",
+    top: "#e07aa0",
+    topShade: "#c86a8c",
+    bottom: "#4a3f6b",
+    bottomShade: "#3c3357",
+    feet: "#3a2418",
+  },
 } satisfies Record<string, PersonLook>;
 
 export type PersonName = keyof typeof LOOKS;
@@ -345,7 +423,9 @@ export const Person: React.FC<{
   rightHand?: Pt;
   holding?: React.ReactNode;
   blinkSeed?: number;
-}> = ({ who, x, y, s = 1, flip = false, pose = "stand", expr = "neutral", look = [0, 0], turn = 0, headTilt = 0, leftHand, rightHand, holding, blinkSeed = 7 }) => {
+  /** animate the mouth as if speaking */
+  talk?: boolean;
+}> = ({ who, x, y, s = 1, flip = false, pose = "stand", expr = "neutral", look = [0, 0], turn = 0, headTilt = 0, leftHand, rightHand, holding, blinkSeed = 7, talk = false }) => {
   const L: PersonLook = LOOKS[who];
   const f = useCurrentFrame();
   const blink = (f + blinkSeed) % 103 >= 100;
@@ -462,8 +542,30 @@ export const Person: React.FC<{
           <ellipse cx={78} cy={headCy + 62} rx={18} ry={10} fill="#e07a6a" opacity={0.4} />
           <path d={`M -4 ${headCy + 40} Q 8 ${headCy + 52} -4 ${headCy + 58}`} stroke={L.skinShade} strokeWidth={6} fill="none" strokeLinecap="round" />
           {L.mustache && <path d={`M -44 ${headCy + 74} Q -20 ${headCy + 56} 0 ${headCy + 68} Q 20 ${headCy + 56} 44 ${headCy + 74} Q 20 ${headCy + 80} 0 ${headCy + 74} Q -20 ${headCy + 80} -44 ${headCy + 74} Z`} fill={L.hairColor} stroke={INK} strokeWidth={4} />}
-          <Mouth x={0} y={headCy + 84} expr={expr} />
+          {talk && (f >> 2) % 2 === 0 ? (
+            <ellipse cx={0} cy={headCy + 90} rx={16 + ((f >> 3) % 2) * 4} ry={10 + ((f >> 2) % 3) * 5} fill="#5a1f1a" stroke={INK} strokeWidth={6} />
+          ) : (
+            <Mouth x={0} y={headCy + 84} expr={expr} />
+          )}
         </g>
+        {L.beanie && (
+          <g>
+            <path d={`M -122 ${headCy - 50} Q -130 ${headCy - 175} 0 ${headCy - 180} Q 130 ${headCy - 175} 122 ${headCy - 50} Z`} fill={L.beanie} {...O} />
+            <rect x={-128} y={headCy - 74} width={256} height={40} rx={14} fill={L.beanie} {...O} />
+            <circle cx={0} cy={headCy - 190} r={22} fill={L.beanie} {...O} />
+          </g>
+        )}
+        {L.headphones && (
+          <g>
+            <path d={`M -128 ${headCy - 10} Q -136 ${headCy - 175} 0 ${headCy - 178} Q 136 ${headCy - 175} 128 ${headCy - 10}`} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" />
+            <path d={`M -128 ${headCy - 10} Q -136 ${headCy - 175} 0 ${headCy - 178} Q 136 ${headCy - 175} 128 ${headCy - 10}`} fill="none" stroke={L.headphones} strokeWidth={18} strokeLinecap="round" />
+            <rect x={-156} y={headCy - 30} width={50} height={84} rx={22} fill={L.headphones} {...O} />
+            <rect x={106} y={headCy - 30} width={50} height={84} rx={22} fill={L.headphones} {...O} />
+            {/* the unplugged cable, dangling */}
+            <path d={`M 131 ${headCy + 54} q 10 60 -8 110 q -12 30 6 46`} fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" />
+            <rect x={122} y={headCy + 200} width={14} height={24} rx={3} fill="#d9dde2" stroke={INK} strokeWidth={3} />
+          </g>
+        )}
       </g>
       {holding && <g transform={`translate(0 ${dy})`}>{holding}</g>}
       <circle cx={lh[0]} cy={lh[1]} r={24} fill={L.skin} {...O} />

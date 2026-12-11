@@ -13,7 +13,7 @@ const PANTS = "#6d7487";
 const PANTS_SHADE = "#5a6073";
 const SOCK = "#f4f1ea";
 
-export type KidExpression = "neutral" | "surprised" | "curious" | "sad" | "happy" | "soft";
+export type KidExpression = "neutral" | "surprised" | "curious" | "sad" | "happy" | "soft" | "squeeze";
 export type Pt = readonly [number, number];
 
 /** A thick outlined limb (sleeve or leg) through 2-3 points. */
@@ -58,6 +58,11 @@ const Eye: React.FC<{
   look: Pt;
   blink: boolean;
 }> = ({ cx, cy, expr, look, blink }) => {
+  if (expr === "squeeze") {
+    // eyes squeezed shut hard: chevrons pointing at the nose
+    const d = cx < 0 ? `M ${cx - 26} ${cy - 16} L ${cx + 18} ${cy} L ${cx - 26} ${cy + 16}` : `M ${cx + 26} ${cy - 16} L ${cx - 18} ${cy} L ${cx + 26} ${cy + 16}`;
+    return <path d={d} stroke={INK} strokeWidth={9} fill="none" strokeLinecap="round" strokeLinejoin="round" />;
+  }
   if (blink || expr === "happy") {
     // closed: a curved line (happy = upward arc)
     const d = expr === "happy" ? `M ${cx - 26} ${cy + 6} Q ${cx} ${cy - 22} ${cx + 26} ${cy + 6}` : `M ${cx - 26} ${cy} Q ${cx} ${cy + 10} ${cx + 26} ${cy}`;
@@ -77,8 +82,8 @@ const Eye: React.FC<{
 
 const Brow: React.FC<{ cx: number; cy: number; side: -1 | 1; expr: KidExpression }> = ({ cx, cy, side, expr }) => {
   // side: -1 = viewer-left eye, 1 = viewer-right eye. Inner end is toward the face centre.
-  const lift = { neutral: 0, surprised: -26, curious: side === 1 ? -22 : 0, sad: 0, happy: -6, soft: -4 }[expr];
-  const innerTilt = { neutral: 0, surprised: 0, curious: 0, sad: -16, happy: 0, soft: -4 }[expr];
+  const lift = { neutral: 0, surprised: -26, curious: side === 1 ? -22 : 0, sad: 0, happy: -6, soft: -4, squeeze: 6 }[expr];
+  const innerTilt = { neutral: 0, surprised: 0, curious: 0, sad: -16, happy: 0, soft: -4, squeeze: 14 }[expr];
   const y = cy - 58 + lift;
   const inner: Pt = [cx - side * 26, y + innerTilt];
   const outer: Pt = [cx + side * 26, y + (expr === "sad" ? 8 : 0)];
@@ -107,6 +112,9 @@ const Mouth: React.FC<{ x: number; y: number; expr: KidExpression }> = ({ x, y, 
       return <path d={`M ${x - 18} ${y + 4} Q ${x + 4} ${y + 10} ${x + 20} ${y - 2}`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />;
     case "soft":
       return <path d={`M ${x - 26} ${y} Q ${x} ${y + 20} ${x + 26} ${y}`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />;
+    case "squeeze":
+      // lips pressed, cheeks puffed (holding breath)
+      return <path d={`M ${x - 18} ${y + 6} L ${x + 18} ${y + 6}`} stroke={INK} strokeWidth={8} fill="none" strokeLinecap="round" />;
     default:
       return <path d={`M ${x - 20} ${y + 2} Q ${x} ${y + 12} ${x + 20} ${y + 2}`} stroke={INK} strokeWidth={7} fill="none" strokeLinecap="round" />;
   }
@@ -129,6 +137,10 @@ export const Kid: React.FC<{
   /** items drawn on top of the hands (can, spoon…) */
   holding?: React.ReactNode;
   blinkSeed?: number;
+  /** animate the mouth as if speaking */
+  talk?: boolean;
+  /** 0..1 red blush over the cheeks */
+  blush?: number;
 }> = ({
   x,
   y,
@@ -143,6 +155,8 @@ export const Kid: React.FC<{
   rightHand,
   holding,
   blinkSeed = 0,
+  talk = false,
+  blush = 0,
 }) => {
   const f = useCurrentFrame();
   const blink = useBlink(blinkSeed);
@@ -219,7 +233,23 @@ export const Kid: React.FC<{
           <ellipse cx={-80} cy={headCy + 62} rx={20} ry={11} fill="#e07a6a" opacity={0.45} />
           <ellipse cx={80} cy={headCy + 62} rx={20} ry={11} fill="#e07a6a" opacity={0.45} />
           <path d={`M -4 ${headCy + 40} Q 8 ${headCy + 52} -4 ${headCy + 58}`} stroke={SKIN_SHADE} strokeWidth={6} fill="none" strokeLinecap="round" />
-          <Mouth x={0} y={headCy + 80} expr={expr} />
+          {expr === "squeeze" && (
+            <g fill={SKIN_SHADE} opacity={0.5}>
+              <ellipse cx={-70} cy={headCy + 58} rx={30} ry={20} />
+              <ellipse cx={70} cy={headCy + 58} rx={30} ry={20} />
+            </g>
+          )}
+          {blush > 0 && (
+            <g fill="#ff4f4f" opacity={0.55 * blush}>
+              <ellipse cx={-78} cy={headCy + 60} rx={38} ry={22} />
+              <ellipse cx={78} cy={headCy + 60} rx={38} ry={22} />
+            </g>
+          )}
+          {talk && (f >> 2) % 2 === 0 ? (
+            <ellipse cx={0} cy={headCy + 88} rx={17 + ((f >> 3) % 2) * 5} ry={11 + ((f >> 2) % 3) * 5} fill="#5a1f1a" stroke={INK} strokeWidth={6} />
+          ) : (
+            <Mouth x={0} y={headCy + 80} expr={expr} />
+          )}
         </g>
       </g>
       {/* held items go between arms and hands */}
