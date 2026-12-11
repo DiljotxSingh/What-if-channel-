@@ -148,7 +148,7 @@ Music does its work in pauses, scene changes and twists. Sound effects (`make_sf
 
 **3. Twists:** a riser in the 2–4 s before the reveal → 0.5–1 s of total silence → impact + sub drop on the reveal word.
 
-**4. Source:** no more vidIQ AI music by default; it sounded cheap. **Ask the creator first** which source to use
+**4. Source:** (Ep 5: free music sites are blocked from the cloud container, so the score is synthesised in Python by `scripts/make_music5.py`: dark pads, sub pulse, clock, felt piano, risers, side-chain ducked.) No more vidIQ AI music by default; it sounded cheap. **Ask the creator first** which source to use
 (tracks they pick from the free YouTube Audio Library and drop into `public/music/`, or no music + SFX only).
 Never generate music without the creator's OK. No playful, ukulele, glockenspiel or kids-show sounds, ever.
 
@@ -170,6 +170,7 @@ Render the full video only after the creator says the mix is good.
 | 2 | What If the Internet Went Dark Around the World… On Purpose? | 9:16 | ≈ 9,700 | SWITCHED OFF? (backup: ONLY MY PHONE?) | Video rendered: out/WhatIf-Internet-Blackout.mp4 (src/ep02/, episodes/ep02-internet-blackout/). Part 2 vote: A (keep it off, with Rosa) vs B (answer the phone) |
 | 3 | What If You Stopped Aging at 25… Forever? | 5:49 | ≈ 6,000 | SAME FACE? (out/thumbnails/thumb3-SameFace.png) | Video rendered: out/WhatIf-Stopped-Aging.mp4 (src/ep03/, episodes/ep03-stopped-aging/). Scheduled Sat Dec 5, 2026, 11 AM Pacific. Part 2 vote: A (tell the world) vs B (keep the secret, leave with Elena) |
 | 4 | What If You Could Hear Everyone's Thoughts for 24 Hours? | 7:17 | ≈ 8,250 | 24 HRS OF MIND READING (out/thumbnails/thumb4-MindReading-vidiq.png, vidIQ 71) | UPLOADED. Video: out/WhatIf-Hear-Thoughts.mp4 (src/ep04/, episodes/ep04-hear-thoughts/), 7-part vidIQ score. Short: out/Short-Hear-Thoughts.mp4 (~50 s). Schedule Sat Dec 12, 2026, 11 AM Pacific. Part 2 vote: A (keep it, talk to Grandpa) vs B (give it back, find out what he meant) |
+| 5 | What If You Could Rewind Time by 10 Seconds? | 6:46 | ≈ 3,700 | REWIND 10 SECONDS (out/thumbnails/thumb5-Rewind10-vidiq.png, vidIQ 84, one call) | Built (src/ep05/, episodes/ep05-rewind/). Opens with a real rewind → black + smash → the climax as the hook. Score synthesised for free (scripts/make_music5.py), ducked ≥20 dB under the voice. Mix preview sent for approval; full render waits for the OK. Short: Short-Rewind-Time (~52 s). Part 2 vote: A (spend 688 rewinds to bring Nora's brother back) vs B (find who rewound) |
 
 ## 10. Channel branding
 

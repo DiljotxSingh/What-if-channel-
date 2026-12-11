@@ -12,3 +12,4 @@ __pycache__/
 
 # Local backup archives of this repo
 *.zip
+public/ep05/music-raw.wav

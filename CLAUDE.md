@@ -25,7 +25,9 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
   aligns the exact script text (every word kept), using whisper only as anchors; fix any leftover squeezed lines with silencedetect.
   Note: transcribe.py overwrites `public/voiceover.words.json` (Ep 1) — run `git checkout public/voiceover.words.json` after.
 - Cues: `python3 scripts/make_cues.py` turns the word timings into `src/full/cues.ts` (frame per named moment).
-- Sound effects: `scripts/make_sfx.py` → `public/sfx/`.
+- Sound effects: `scripts/make_sfx.py` (+ `make_sfx5.py` for Ep 5's set) → `public/sfx/`.
+- Free music: `scripts/make_music5.py` synthesises a score from the cue sheet and ducks it under the voice (needs `pip install scipy`).
+- QA: `node scripts/qa_stills.mjs <compId> <outDir> <f1,f2,...> [scale]` renders stills into one contact sheet.
 - ffmpeg is at `/usr/bin/ffmpeg`.
 
 ## Code map
