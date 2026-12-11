@@ -259,7 +259,7 @@ export const F17Try47: React.FC = () => {
       <Sfx name="thud" at={HIT} vol={0.55} />
       <Sfx name="page-flip" at={HIT + 4} vol={0.35} />
       <Sfx name="engine-rev" at={c("roars") - 40} vol={0.5} />
-      <Sfx name="bus-pass" at={c("roars") - 24} vol={0.95} />
+      <Sfx name="bus-pass" at={c("roars") - 24} vol={0.6} />
       <Sfx name="bus-horn" at={c("roars") - 6} vol={0.55} />
     </AbsoluteFill>
   );

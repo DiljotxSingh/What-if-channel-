@@ -54,5 +54,7 @@ export const WhatIfRewind: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
     <RewindScenes />
     <Audio name="Voiceover" src={staticFile("ep05/voiceover.mp3")} />
+    {/* score: synthesised by scripts/make_music5.py, already ducked under the voice; -6 dB keeps it >=20 dB below the voice (bible 7b) */}
+    <Audio name="Music" src={staticFile("ep05/music.wav")} volume={0.5} />
   </AbsoluteFill>
 );
