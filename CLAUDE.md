@@ -17,6 +17,11 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
 - YouTube skill pack (MIT, github.com/Jakeschincariol/youtube-agent-skill) also in `.agents/skills/yt-*`:
   /yt-script /yt-package /yt-retention /yt-audit /yt-seo /yt-chapters /yt-shorts /yt-comment /yt-plan /yt-viral /yt-edit.
   They read `voice.md` (copied to `~/.claude/youtube/voice.md` by setup.sh). Our own CHANNEL-BIBLE.md rules win if they conflict.
+- Second YouTube pack (MIT, github.com/pedrambuilds/youtube-agent-skill), also in `.agents/skills`:
+  /yt-hook /yt-human /yt-ideas /yt-reply /yt-stats /yt-thumb /yt-title, plus five whose names clashed with the pack above,
+  installed with a `-pb` suffix: /yt-script-pb /yt-seo-pb /yt-shorts-pb /yt-retention-pb /yt-plan-pb.
+  /yt-reply, /yt-stats, /yt-retention-pb, /yt-plan-pb and /yt-ideas need the Claude in Chrome connector (signed in to YouTube Studio).
+  /yt-thumb makes free frame-grab thumbnails for Studio's Test & compare; the main thumbnail still follows bible §7 (one vidIQ call).
 - **whisperX** lives in `.venv-whisperx` (Python 3.12):
   `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
   → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
