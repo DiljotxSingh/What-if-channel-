@@ -1,15 +1,15 @@
 # Ep 6 Short #1, v2 (DRAFT, awaiting approval). Its own story: none of these moments are in the episode.
 # Decision series, Part 1. Choice in the middle of the challenge (night 3), the winner decides night 4.
 
-It's three a.m. You haven't slept in sixty hours. And you're the only person awake in the whole house.
+It's three a.m. You haven't slept in sixty hours. And you're the only one awake in the house.
 
 Leo bet you ten dollars you can't stay awake for thirty days. One nap, and you lose.
 
-Everyone's asleep. Even your dog. The fridge hums so loud it sounds like a jet engine.
+Everyone's asleep. Even your dog. The fridge hums like a jet engine.
 
-You're freezing. In a hoodie. Under two blankets. When you skip sleep, your body temperature actually drops.
+You're freezing under two blankets. Skip sleep, and your body temperature drops.
 
-You eat cereal straight from the box. You're still starving. No sleep cranks up your hunger hormone.
+You eat cereal from the box. Still starving. No sleep cranks up your hunger hormone.
 
 You count the dots on the ceiling. Four hundred and twelve.
 
