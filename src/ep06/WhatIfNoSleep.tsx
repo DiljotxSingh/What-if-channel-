@@ -126,6 +126,8 @@ export const WhatIfNoSleep: React.FC = () => (
     <NoSleepScenes />
     <HudTrack />
     <Audio name="Voiceover" src={staticFile("ep06/voiceover.mp3")} />
+    {/* score: scripts/make_music6.py, ducked and calibrated ~22 dB under the voice (bible 7b) */}
+    <Audio name="Music" src={staticFile("ep06/music.wav")} />
   </AbsoluteFill>
 );
 
