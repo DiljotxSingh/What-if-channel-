@@ -133,3 +133,7 @@ Shorts are **not cut-downs of the long video any more.** Every Short gets its ow
 - **Built vertical-first** (1080×1920 scenes made for the phone, not 16:9 shots squeezed in). Live counter on screen. Same Kid, Dog and narrator voice.
 - **Voice:** its own single directed take (same voice, no test takes). Music follows bible §7b.
 - **Files:** `episodes/epNN-*/short-script.md` (clean words) and `short-script-directed.md` (voice tags); code in `src/epNN/Short*.tsx`.
+
+## Ep 6 formats (from the creator)
+- **Explainer episode (Ep 6):** no A/B vote at the end. Still a story with a hook, a cold open, twists (a main twist at 65–75 %, a heart twist near the end) and facts that happen to "you". Ends with a comment question ("how many days would you last?") and a pointer to the Shorts series.
+- **Decision-series Shorts (from Ep 6):** each Short is its own 45–60 s script that stops at a choice (A or B) in the middle of the story, not at its ending. The next Short continues from whichever option wins in the comments ("The winner decides day four"). Each Short must still work for a new viewer: line 1 restates the premise and where we are.
