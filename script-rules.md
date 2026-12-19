@@ -119,7 +119,7 @@ Retention curve for "Last Person on Earth" (7:20):
 6. **Show the audience's winning comment on screen in Part 2** ("TOP COMMENT: …"). Viewers see their vote steer the story, which makes them vote again.
 7. Spoken first words + on-screen text + visual must all say the same thing in the first 3 s.
 
-## Shorts have their own script (rule from the creator, after Ep 5)
+## Shorts have their own script (rule from the creator, from Ep 6 on)
 Shorts are **not cut-downs of the long video any more.** Every Short gets its own script, written for 45–60 seconds.
 - **Length:** 45–60 s, about 110–145 narrator words. Count them before recording.
 - **A complete mini-story, not a trailer.** Same world, characters and power as the episode, but its own beginning, middle and twist. A new viewer must understand it with no context.
