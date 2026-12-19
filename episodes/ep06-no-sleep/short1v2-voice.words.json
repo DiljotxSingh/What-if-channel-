@@ -1,0 +1,793 @@
+{
+ "text": "It's three a.m. You haven't slept in sixty hours. And you're the only one awake in the house. Leo bet you ten dollars you can't stay awake for thirty days. One nap, and you lose. Everyone's asleep. Even your dog. The fridge hums like a jet engine. You're freezing under two blankets. Skip sleep, and your body temperature drops. You eat cereal from the box. Still starving. No sleep cranks up your hunger hormone. You count the dots on the ceiling. Four hundred and twelve. Then you look at the microwave door. Your reflection blinks... a second after you do. And it whispers, \"Just lie down.\" A: Take a twenty-minute nap with three alarms. Sleep through them, and you lose the bet. B: Turn on every light and keep going... with that thing still in the microwave. Comment A or B. The winner decides night four.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.021,
+   "end": 6.386,
+   "text": "It's three a.m. You haven't slept in sixty hours. And you're the only one awake in the house."
+  },
+  {
+   "start": 6.526,
+   "end": 12.31,
+   "text": "Leo bet you ten dollars you can't stay awake for thirty days. One nap, and you lose."
+  },
+  {
+   "start": 12.51,
+   "end": 17.294,
+   "text": "Everyone's asleep. Even your dog. The fridge hums like a jet engine."
+  },
+  {
+   "start": 17.294,
+   "end": 22.397,
+   "text": "You're freezing under two blankets. Skip sleep, and your body temperature drops."
+  },
+  {
+   "start": 22.458,
+   "end": 28.462,
+   "text": "You eat cereal from the box. Still starving. No sleep cranks up your hunger hormone."
+  },
+  {
+   "start": 28.462,
+   "end": 32.015,
+   "text": "You count the dots on the ceiling. Four hundred and twelve."
+  },
+  {
+   "start": 32.015,
+   "end": 38.451,
+   "text": "Then you look at the microwave door. Your reflection blinks... a second after you do."
+  },
+  {
+   "start": 38.471,
+   "end": 41.013,
+   "text": "And it whispers, \"Just lie down.\""
+  },
+  {
+   "start": 41.274,
+   "end": 46.719,
+   "text": "A: Take a twenty-minute nap with three alarms. Sleep through them, and you lose the bet."
+  },
+  {
+   "start": 46.739,
+   "end": 52.384,
+   "text": "B: Turn on every light and keep going... with that thing still in the microwave."
+  },
+  {
+   "start": 52.384,
+   "end": 55.6,
+   "text": "Comment A or B. The winner decides night four."
+  }
+ ],
+ "words": [
+  {
+   "word": "It's",
+   "start": 0.181,
+   "end": 0.321
+  },
+  {
+   "word": "three",
+   "start": 0.421,
+   "end": 0.702
+  },
+  {
+   "word": "a.m.",
+   "start": 0.782,
+   "end": 1.182
+  },
+  {
+   "word": "You",
+   "start": 1.662,
+   "end": 1.802
+  },
+  {
+   "word": "haven't",
+   "start": 1.822,
+   "end": 2.083
+  },
+  {
+   "word": "slept",
+   "start": 2.163,
+   "end": 2.443
+  },
+  {
+   "word": "in",
+   "start": 2.503,
+   "end": 2.543
+  },
+  {
+   "word": "sixty",
+   "start": 2.723,
+   "end": 3.103
+  },
+  {
+   "word": "hours.",
+   "start": 3.163,
+   "end": 3.604
+  },
+  {
+   "word": "And",
+   "start": 4.124,
+   "end": 4.224
+  },
+  {
+   "word": "you're",
+   "start": 4.284,
+   "end": 4.505
+  },
+  {
+   "word": "the",
+   "start": 4.545,
+   "end": 4.645
+  },
+  {
+   "word": "only",
+   "start": 4.865,
+   "end": 5.065
+  },
+  {
+   "word": "one",
+   "start": 5.185,
+   "end": 5.265
+  },
+  {
+   "word": "awake",
+   "start": 5.325,
+   "end": 5.565
+  },
+  {
+   "word": "in",
+   "start": 5.605,
+   "end": 5.685
+  },
+  {
+   "word": "the",
+   "start": 5.705,
+   "end": 5.806
+  },
+  {
+   "word": "house.",
+   "start": 5.826,
+   "end": 6.146
+  },
+  {
+   "word": "Leo",
+   "start": 6.667,
+   "end": 6.988
+  },
+  {
+   "word": "bet",
+   "start": 7.028,
+   "end": 7.189
+  },
+  {
+   "word": "you",
+   "start": 7.209,
+   "end": 7.349
+  },
+  {
+   "word": "ten",
+   "start": 7.49,
+   "end": 7.791
+  },
+  {
+   "word": "dollars",
+   "start": 7.851,
+   "end": 8.253
+  },
+  {
+   "word": "you",
+   "start": 8.293,
+   "end": 8.394
+  },
+  {
+   "word": "can't",
+   "start": 8.414,
+   "end": 8.615
+  },
+  {
+   "word": "stay",
+   "start": 8.655,
+   "end": 8.836
+  },
+  {
+   "word": "awake",
+   "start": 8.896,
+   "end": 9.117
+  },
+  {
+   "word": "for",
+   "start": 9.137,
+   "end": 9.257
+  },
+  {
+   "word": "thirty",
+   "start": 9.398,
+   "end": 9.719
+  },
+  {
+   "word": "days.",
+   "start": 9.739,
+   "end": 10.081
+  },
+  {
+   "word": "One",
+   "start": 10.663,
+   "end": 10.784
+  },
+  {
+   "word": "nap,",
+   "start": 10.844,
+   "end": 11.105
+  },
+  {
+   "word": "and",
+   "start": 11.426,
+   "end": 11.527
+  },
+  {
+   "word": "you",
+   "start": 11.547,
+   "end": 11.707
+  },
+  {
+   "word": "lose.",
+   "start": 11.748,
+   "end": 12.069
+  },
+  {
+   "word": "Everyone's",
+   "start": 12.651,
+   "end": 13.053
+  },
+  {
+   "word": "asleep.",
+   "start": 13.093,
+   "end": 13.475
+  },
+  {
+   "word": "Even",
+   "start": 14.078,
+   "end": 14.259
+  },
+  {
+   "word": "your",
+   "start": 14.299,
+   "end": 14.44
+  },
+  {
+   "word": "dog.",
+   "start": 14.48,
+   "end": 14.862
+  },
+  {
+   "word": "The",
+   "start": 15.284,
+   "end": 15.384
+  },
+  {
+   "word": "fridge",
+   "start": 15.465,
+   "end": 15.726
+  },
+  {
+   "word": "hums",
+   "start": 15.786,
+   "end": 16.008
+  },
+  {
+   "word": "like",
+   "start": 16.028,
+   "end": 16.168
+  },
+  {
+   "word": "a",
+   "start": 16.209,
+   "end": 16.229
+  },
+  {
+   "word": "jet",
+   "start": 16.369,
+   "end": 16.611
+  },
+  {
+   "word": "engine.",
+   "start": 16.711,
+   "end": 17.013
+  },
+  {
+   "word": "You're",
+   "start": 17.374,
+   "end": 17.575
+  },
+  {
+   "word": "freezing",
+   "start": 17.716,
+   "end": 18.238
+  },
+  {
+   "word": "under",
+   "start": 18.299,
+   "end": 18.479
+  },
+  {
+   "word": "two",
+   "start": 18.58,
+   "end": 18.841
+  },
+  {
+   "word": "blankets.",
+   "start": 18.901,
+   "end": 19.424
+  },
+  {
+   "word": "Skip",
+   "start": 19.926,
+   "end": 20.207
+  },
+  {
+   "word": "sleep,",
+   "start": 20.247,
+   "end": 20.549
+  },
+  {
+   "word": "and",
+   "start": 20.75,
+   "end": 20.83
+  },
+  {
+   "word": "your",
+   "start": 20.85,
+   "end": 20.971
+  },
+  {
+   "word": "body",
+   "start": 21.011,
+   "end": 21.272
+  },
+  {
+   "word": "temperature",
+   "start": 21.292,
+   "end": 21.714
+  },
+  {
+   "word": "drops.",
+   "start": 21.774,
+   "end": 22.176
+  },
+  {
+   "word": "You",
+   "start": 22.578,
+   "end": 22.699
+  },
+  {
+   "word": "eat",
+   "start": 22.759,
+   "end": 22.9
+  },
+  {
+   "word": "cereal",
+   "start": 22.98,
+   "end": 23.382
+  },
+  {
+   "word": "from",
+   "start": 23.442,
+   "end": 23.582
+  },
+  {
+   "word": "the",
+   "start": 23.623,
+   "end": 23.723
+  },
+  {
+   "word": "box.",
+   "start": 23.763,
+   "end": 24.145
+  },
+  {
+   "word": "Still",
+   "start": 24.727,
+   "end": 25.008
+  },
+  {
+   "word": "starving.",
+   "start": 25.109,
+   "end": 25.631
+  },
+  {
+   "word": "No",
+   "start": 26.072,
+   "end": 26.233
+  },
+  {
+   "word": "sleep",
+   "start": 26.313,
+   "end": 26.615
+  },
+  {
+   "word": "cranks",
+   "start": 26.795,
+   "end": 27.117
+  },
+  {
+   "word": "up",
+   "start": 27.177,
+   "end": 27.257
+  },
+  {
+   "word": "your",
+   "start": 27.297,
+   "end": 27.418
+  },
+  {
+   "word": "hunger",
+   "start": 27.458,
+   "end": 27.739
+  },
+  {
+   "word": "hormone.",
+   "start": 27.779,
+   "end": 28.221
+  },
+  {
+   "word": "You",
+   "start": 28.562,
+   "end": 28.703
+  },
+  {
+   "word": "count",
+   "start": 28.763,
+   "end": 29.064
+  },
+  {
+   "word": "the",
+   "start": 29.124,
+   "end": 29.205
+  },
+  {
+   "word": "dots",
+   "start": 29.265,
+   "end": 29.626
+  },
+  {
+   "word": "on",
+   "start": 29.887,
+   "end": 29.968
+  },
+  {
+   "word": "the",
+   "start": 30.008,
+   "end": 30.108
+  },
+  {
+   "word": "ceiling.",
+   "start": 30.168,
+   "end": 30.61
+  },
+  {
+   "word": "Four",
+   "start": 31.172,
+   "end": 31.433
+  },
+  {
+   "word": "hundred",
+   "start": 31.493,
+   "end": 31.774
+  },
+  {
+   "word": "and",
+   "start": 31.794,
+   "end": 31.854
+  },
+  {
+   "word": "twelve.",
+   "start": 31.874,
+   "end": 32.015
+  },
+  {
+   "word": "Then",
+   "start": 32.937,
+   "end": 33.198
+  },
+  {
+   "word": "you",
+   "start": 33.479,
+   "end": 33.619
+  },
+  {
+   "word": "look",
+   "start": 33.639,
+   "end": 33.819
+  },
+  {
+   "word": "at",
+   "start": 33.84,
+   "end": 33.9
+  },
+  {
+   "word": "the",
+   "start": 33.94,
+   "end": 34.02
+  },
+  {
+   "word": "microwave",
+   "start": 34.06,
+   "end": 34.581
+  },
+  {
+   "word": "door.",
+   "start": 34.621,
+   "end": 34.922
+  },
+  {
+   "word": "Your",
+   "start": 35.323,
+   "end": 35.484
+  },
+  {
+   "word": "reflection",
+   "start": 35.504,
+   "end": 36.025
+  },
+  {
+   "word": "blinks...",
+   "start": 36.105,
+   "end": 36.466
+  },
+  {
+   "word": "a",
+   "start": 36.987,
+   "end": 37.007
+  },
+  {
+   "word": "second",
+   "start": 37.148,
+   "end": 37.509
+  },
+  {
+   "word": "after",
+   "start": 37.589,
+   "end": 37.789
+  },
+  {
+   "word": "you",
+   "start": 37.829,
+   "end": 37.99
+  },
+  {
+   "word": "do.",
+   "start": 38.03,
+   "end": 38.17
+  },
+  {
+   "word": "And",
+   "start": 38.632,
+   "end": 38.713
+  },
+  {
+   "word": "it",
+   "start": 38.774,
+   "end": 38.854
+  },
+  {
+   "word": "whispers,",
+   "start": 38.895,
+   "end": 39.419
+  },
+  {
+   "word": "\"Just",
+   "start": 39.439,
+   "end": 40.105
+  },
+  {
+   "word": "lie",
+   "start": 40.166,
+   "end": 40.388
+  },
+  {
+   "word": "down.\"",
+   "start": 40.428,
+   "end": 40.791
+  },
+  {
+   "word": "A:",
+   "start": 41.434,
+   "end": 41.574
+  },
+  {
+   "word": "Take",
+   "start": 41.995,
+   "end": 42.175
+  },
+  {
+   "word": "a",
+   "start": 42.215,
+   "end": 42.255
+  },
+  {
+   "word": "twenty-minute",
+   "start": 42.335,
+   "end": 42.835
+  },
+  {
+   "word": "nap",
+   "start": 42.895,
+   "end": 43.136
+  },
+  {
+   "word": "with",
+   "start": 43.196,
+   "end": 43.336
+  },
+  {
+   "word": "three",
+   "start": 43.416,
+   "end": 43.656
+  },
+  {
+   "word": "alarms.",
+   "start": 43.716,
+   "end": 44.137
+  },
+  {
+   "word": "Sleep",
+   "start": 44.557,
+   "end": 44.797
+  },
+  {
+   "word": "through",
+   "start": 44.837,
+   "end": 45.057
+  },
+  {
+   "word": "them,",
+   "start": 45.098,
+   "end": 45.238
+  },
+  {
+   "word": "and",
+   "start": 45.498,
+   "end": 45.578
+  },
+  {
+   "word": "you",
+   "start": 45.598,
+   "end": 45.758
+  },
+  {
+   "word": "lose",
+   "start": 45.798,
+   "end": 46.038
+  },
+  {
+   "word": "the",
+   "start": 46.078,
+   "end": 46.158
+  },
+  {
+   "word": "bet.",
+   "start": 46.199,
+   "end": 46.419
+  },
+  {
+   "word": "B:",
+   "start": 46.879,
+   "end": 47.139
+  },
+  {
+   "word": "Turn",
+   "start": 47.5,
+   "end": 47.74
+  },
+  {
+   "word": "on",
+   "start": 47.8,
+   "end": 47.88
+  },
+  {
+   "word": "every",
+   "start": 48.1,
+   "end": 48.34
+  },
+  {
+   "word": "light",
+   "start": 48.4,
+   "end": 48.641
+  },
+  {
+   "word": "and",
+   "start": 48.761,
+   "end": 48.861
+  },
+  {
+   "word": "keep",
+   "start": 48.981,
+   "end": 49.241
+  },
+  {
+   "word": "going...",
+   "start": 49.281,
+   "end": 49.662
+  },
+  {
+   "word": "with",
+   "start": 50.002,
+   "end": 50.142
+  },
+  {
+   "word": "that",
+   "start": 50.182,
+   "end": 50.362
+  },
+  {
+   "word": "thing",
+   "start": 50.482,
+   "end": 50.823
+  },
+  {
+   "word": "still",
+   "start": 51.003,
+   "end": 51.303
+  },
+  {
+   "word": "in",
+   "start": 51.363,
+   "end": 51.423
+  },
+  {
+   "word": "the",
+   "start": 51.443,
+   "end": 51.523
+  },
+  {
+   "word": "microwave.",
+   "start": 51.563,
+   "end": 52.124
+  },
+  {
+   "word": "Comment",
+   "start": 52.484,
+   "end": 52.826
+  },
+  {
+   "word": "A",
+   "start": 52.987,
+   "end": 53.087
+  },
+  {
+   "word": "or",
+   "start": 53.208,
+   "end": 53.288
+  },
+  {
+   "word": "B.",
+   "start": 53.329,
+   "end": 53.59
+  },
+  {
+   "word": "The",
+   "start": 53.871,
+   "end": 53.972
+  },
+  {
+   "word": "winner",
+   "start": 54.012,
+   "end": 54.273
+  },
+  {
+   "word": "decides",
+   "start": 54.314,
+   "end": 54.776
+  },
+  {
+   "word": "night",
+   "start": 54.856,
+   "end": 55.037
+  },
+  {
+   "word": "four.",
+   "start": 55.098,
+   "end": 55.339
+  }
+ ]
+}

@@ -63,21 +63,22 @@ what if, what if you didnt sleep, no sleep for 30 days, staying awake, sleep dep
 
 ---
 
-# Short #1 (decision series, Part 1)
+# Short #1 (decision series, Part 1), v2: its own story (night 3, 3 a.m.), not a cut-down
+Script: `short1-script-v2.md` (voice `short1v2-voice.mp3`). Vertical-first scenes, no camera zooms.
 
 ## Video file
-`out/Short-No-Sleep-1.mp4`: 1080×1920, 60 fps, about 52 s, −14 LUFS.
+`out/Short-No-Sleep-1.mp4`: 1080×1920, 60 fps, 57 s, −14 LUFS.
 
 ## Title
 What If You Didn't Sleep for 30 Days? (Part 1) #shorts
 
 ## Description
-Day 3. Hour 60. Your dog just told you to go to sleep, and the biggest math test of the year is tomorrow at 8.
-A: Sleep for one hour. Lose the bet. Pass the test.
-B: Stay awake. Win the bet. Walk into that test… seeing things.
-Comment A or B. The winner decides Day 4 (Part 2).
+3 a.m. Sixty hours awake. Everyone's asleep, the fridge sounds like a jet engine… and your reflection in the microwave just blinked a second after you did.
+A: Take a 20-minute nap with three alarms. Oversleep, and you lose the bet.
+B: Turn on every light and keep going… with that thing still in the microwave.
+Comment A or B. The winner decides Night 4 (Part 2).
 ⚠️ It's a cartoon. Don't try this.
 #whatif #shorts #youdecide
 
 ## Pinned comment
-🗳️ A or B? Reply below. The most-liked choice becomes Part 2 (Day 4).
+🗳️ A or B? Reply below. The most-liked choice becomes Part 2 (Night 4).

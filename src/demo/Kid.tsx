@@ -154,6 +154,8 @@ export const Kid: React.FC<{
   blush?: number;
   /** 0..1 sleep deprivation: heavy eyelids and dark circles (Ep 6). Default 0 = normal look. */
   tired?: number;
+  /** force the eyes shut (true) or open (false) instead of the automatic blink (Ep 6 Short). Default: automatic. */
+  eyesShut?: boolean;
 }> = ({
   x,
   y,
@@ -171,9 +173,11 @@ export const Kid: React.FC<{
   talk = false,
   blush = 0,
   tired = 0,
+  eyesShut,
 }) => {
   const f = useT();
-  const blink = useBlink(blinkSeed);
+  const autoBlink = useBlink(blinkSeed);
+  const blink = eyesShut ?? autoBlink;
   const walkPhase = pose === "walk" ? Math.sin(f * 0.45) : 0;
   const bob = pose === "walk" ? -Math.abs(Math.sin(f * 0.45)) * 12 : Math.sin(f / 18) * 2.5; // breathing when idle
   const sitDrop = pose === "sit" ? 175 : 0;

@@ -15,42 +15,42 @@ g = {"__file__": __file__}
 exec(helpers, g)  # SR, L, R, N (sized for the episode — plenty), add, pad, piano, pulse, clock, riser, sub, tom, chords, piano_line, drone, eerie, wobble, impact …
 SR, add, pad, piano, pulse, clock, riser, chords, piano_line = (g[k] for k in "SR add pad piano pulse clock riser chords piano_line".split())
 drone, eerie, wobble, impact, tick, string_ostinato, env = (g[k] for k in "drone eerie wobble impact tick string_ostinato env".split())
-TOTAL = 52.4
+TOTAL = 57.0
 
 Dm = ["D3", "A3", "F4"]; Bb = ["Bb2", "F3", "D4"]; F = ["F3", "C4", "A4"]; Cc = ["C3", "G3", "E4"]; A = ["A2", "E3", "C#4"]; Gm = ["G2", "D3", "Bb3"]
 
-# 0–5.2 cold: low drone, eerie sine, slow clock
-drone(["D1", "A1", "Eb2"], 0.0, 5.4, g=0.9, bright=350, a=0.3)
-eerie(0.3, 5.0, f=3900, g=0.025)
-clock(0.3, 5.0, bpm=60, g=0.35)
-impact(5.15, g=0.6)
-# 5.2–18.3 day one / two: moving low plucks
-chords([F, Cc, Dm, Bb, F, Cc, Dm, A], 5.2, 18.2, g=0.35, bright=700)
-pl = ["F3", "C4", "A3", "C4"]
-t, k = 5.3, 0
-while t < 18.0:
-    g["add"](piano(pl[k % 4], 0.5, vel=0.5), t, gain=0.22, pan=0.2)
-    t += 60 / 116; k += 1
-pulse("D1", 9.5, 18.0, 116, g=0.25)
-# 18.3–30.9 day three: throb, then the bending pad (hallucinations)
-pulse("D1", 18.3, 20.6, 76, g=0.45, div=1)
-drone(["D2", "A2", "F3"], 18.3, 21.0, g=0.6, bright=400)
-wobble(["D3", "F3", "A3"], 20.6, 26.8, g=0.9, depth=0.6)
-wobble(["D3", "Ab3", "C4"], 26.6, 31.0, g=0.9, depth=0.45)
-eerie(26.6, 30.8, f=4400, g=0.022)
-# 30.9–37.7 the test + the bet: tension builds
-pulse("D1", 30.9, 37.4, 120, g=0.4)
-chords([Dm, Bb, Gm, A], 30.9, 37.5, g=0.42, bright=900)
-add(riser(2.4, 300, 5000) * 0.2, 35.0)
-# 37.7 "So what do you do?" — 0.3 s gap then the hit
-impact(37.7, g=0.9)
-# 38.9–48 the choice: a ticking clock + pulse
-clock(38.9, 48.0, bpm=100, g=0.45)
-pulse("D1", 38.9, 48.0, 100, g=0.35)
-chords([Dm, Bb, Gm, A, Dm, Bb, Gm, A], 38.9, 48.0, g=0.38, bright=800)
-# 48.1 comment A or B → open, unresolved end (to be continued)
-add(pad(["D2", "A2", "D3", "E3", "A3"], TOTAL - 48.1, bright=1000, a=0.3, r=1.5) * 0.9, 48.1, width=0.015)
-impact(49.6, g=0.5)
+# 0–6.6 3 a.m.: low drone, eerie sine, slow clock
+drone(["D1", "A1", "Eb2"], 0.0, 6.8, g=0.9, bright=350, a=0.2)
+eerie(0.4, 6.4, f=3900, g=0.022)
+clock(0.0, 6.5, bpm=60, g=0.35)
+# 6.6–12.5 the bet: dry low plucks, small hit on "you lose"
+pl = ["D3", "A3", "F3", "A3"]
+t, k = 6.7, 0
+while t < 11.5:
+    add(piano(pl[k % 4], 0.6, vel=0.5), t, gain=0.22, pan=-0.2)
+    t += 60 / 112; k += 1
+chords([Dm, Bb, Dm, A], 6.6, 11.6, g=0.32, bright=600)
+impact(11.65, g=0.6)
+# 12.5–17.3 everyone asleep: almost nothing (the fridge hum is a sound effect)
+drone(["D2", "A2"], 12.4, 17.3, g=0.45, bright=300)
+# 17.3–28.5 freezing, starving: soft moving pulse
+chords([Dm, Gm, Dm, A, F, Cc, Dm, A], 17.3, 28.4, g=0.35, bright=650)
+pulse("D1", 17.3, 28.3, 92, g=0.25)
+# 28.5–32.8 counting dots: just the ticks (sfx) and a thin pad
+drone(["A2", "D3", "E3"], 28.5, 32.8, g=0.4, bright=500)
+# 32.8–38.5 the microwave: dark drone, eerie, riser → silence → hit on "Just"
+drone(["D1", "A1", "Eb2"], 32.8, 38.3, g=0.9, bright=380)
+eerie(33.0, 38.2, f=4400, g=0.025)
+add(riser(2.4, 300, 5000) * 0.2, 35.9)
+impact(39.35, g=0.9)
+add(pad(["D1", "A1", "Eb2"], 2.0, bright=500, a=0.02, r=1.2) * 0.8, 39.35, width=0.012)
+# 41.3–52.4 the choice: ticking clock + pulse
+clock(41.3, 52.3, bpm=100, g=0.45)
+pulse("D1", 41.3, 52.3, 100, g=0.35)
+chords([Dm, Bb, Gm, A, Dm, Bb, Gm, A], 41.3, 52.3, g=0.38, bright=800)
+# 52.4 comment A or B → open, unresolved end (to be continued)
+add(pad(["D2", "A2", "D3", "E3", "A3"], TOTAL - 52.4, bright=1000, a=0.3, r=1.5) * 0.9, 52.4, width=0.015)
+impact(53.85, g=0.5)
 
 L, R = g["L"], g["R"]
 n = int(TOTAL * SR)
@@ -61,7 +61,7 @@ mix *= 0.7
 
 tmp = "/tmp/claude-0/ep6s1_voice_tmp.wav"
 subprocess.run(["mkdir", "-p", "/tmp/claude-0"])
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{ROOT}/public/ep06/short1-voice.mp3", "-ac", "1", "-ar", str(SR), tmp], check=True)
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{ROOT}/public/ep06/short1v2-voice.mp3", "-ac", "1", "-ar", str(SR), tmp], check=True)
 _, v = wavfile.read(tmp)
 v = v.astype(np.float64) / 32768
 v = np.pad(v, (0, max(0, n - len(v))))[:n]
