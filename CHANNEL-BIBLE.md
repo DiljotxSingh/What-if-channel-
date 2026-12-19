@@ -73,6 +73,7 @@ Ep 3 props: `src/ep03/props3.tsx` (LemonCake, Ramp, Vial, Jellyfish, Shark, OldP
 Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, written in our own words). Short version:
 1. Open mid-moment (no intro); 2–3 quick "proof" beats; title question at ~0:30–0:50.
    Since Ep 4: cold open on the climax (5–10 s) → "X YEARS EARLIER" card; a live on-screen counter (age, money, timer); Part 2s show the winning comment ("TOP COMMENT: …"). Shorts: cut every 1.5–2.5 s. See script-rules.md, "Hook lessons from a viral reel".
+   **Since Ep 5: every Short has its OWN 45–60 s script (a complete mini-story, not a cut-down of the episode).** See script-rules.md, "Shorts have their own script".
 2. Rules of the world + one limit → escalation ladder (each rung = real fact + payoff) → the cost → heart (a lovable side character) → **main twist at 65–75 %** → payoff → **second hook at 90–95 %** → A/B vote + "Part 2".
 3. Second person, present tense, mostly <10-word sentences, dry warm humour.
 4. Every real fact gets checked against a source before recording (list them in the description).
@@ -101,6 +102,7 @@ Ep 1 files: `script.md` (clean), `script-directed.md` (voice tags), `ideas.md` (
    NO refines, no "let's try" variants, no re-scores (see the §7 rule).
 10 Title: vidiq_keyword_research + vidiq_generate_titles + vidiq_score_title (Ep 1: 99/100)
 11 youtube-description.md: hook, A/B vote, chapters from cues (each ≥10 s), real-science list, tags (<500 chars)
+12 Short: write its own script (script-rules.md, "Shorts have their own script"), record one directed take, build vertical scenes
 ```
 
 Sound effects are synthesized: `scripts/make_sfx.py` → `public/sfx/*.wav` (remotion.media is blocked). Add new ones there.

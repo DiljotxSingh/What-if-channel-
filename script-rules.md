@@ -118,3 +118,18 @@ Retention curve for "Last Person on Earth" (7:20):
 5. **One last twist right before the vote** ("something knocks from the inside… 'He's early.'") so both choices feel risky.
 6. **Show the audience's winning comment on screen in Part 2** ("TOP COMMENT: …"). Viewers see their vote steer the story, which makes them vote again.
 7. Spoken first words + on-screen text + visual must all say the same thing in the first 3 s.
+
+## Shorts have their own script (rule from the creator, after Ep 5)
+Shorts are **not cut-downs of the long video any more.** Every Short gets its own script, written for 45–60 seconds.
+- **Length:** 45–60 s, about 110–145 narrator words. Count them before recording.
+- **A complete mini-story, not a trailer.** Same world, characters and power as the episode, but its own beginning, middle and twist. A new viewer must understand it with no context.
+- **Shape:**
+  - 0–2 s: line 1 states the power plus the stake ("You can rewind time by ten seconds. And you just made a mistake eleven seconds ago."). On-screen text and picture say the same thing.
+  - 2–10 s: the one rule or limit that matters.
+  - 10–40 s: 3–4 quick escalating beats, one new picture every 1.5–2.5 s.
+  - 40–52 s: the twist.
+  - 52–60 s: an open question for the comments, then point to the full episode. Ideally the last line loops back into the first.
+- **Don't spoil the long video's main twist.** Tease it, or tell a side story that leads into it.
+- **Built vertical-first** (1080×1920 scenes made for the phone, not 16:9 shots squeezed in). Live counter on screen. Same Kid, Dog and narrator voice.
+- **Voice:** its own single directed take (same voice, no test takes). Music follows bible §7b.
+- **Files:** `episodes/epNN-*/short-script.md` (clean words) and `short-script-directed.md` (voice tags); code in `src/epNN/Short*.tsx`.
