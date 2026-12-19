@@ -1,4 +1,5 @@
-import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
+import { useT } from "./time";
+import { AbsoluteFill, Easing, interpolate } from "remotion";
 import { INK } from "../demo/Kid";
 
 export { INK };
@@ -30,7 +31,7 @@ export const BigText: React.FC<{
   rot?: number;
   shake?: boolean;
 }> = ({ text, x, y, appear, exit, size = 140, color = "#ffffff", rot = 0, shake = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < appear || (exit !== undefined && f >= exit)) return null;
   const p = interpolate(f, [appear, appear + 9], [0.2, 1], { ...clamp, easing: Easing.bezier(0.34, 1.7, 0.64, 1) });
   const jx = shake ? Math.sin(f * 2.7) * 4 : 0;
@@ -81,7 +82,7 @@ export const Vignette: React.FC<{ strength?: number; color?: string }> = ({ stre
 );
 
 export const Heart: React.FC<{ x: number; y: number; start: number; s?: number }> = ({ x, y, start, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < start || f > start + 45) return null;
   const t = f - start;
   return (
@@ -124,7 +125,7 @@ export const Bubble: React.FC<{ x: number; y: number; w: number; h: number; text
   size = 44,
   thought = false,
 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < start) return null;
   const s = pop(f, start);
   const tx = tail === "left" ? x - w / 2 + 60 : x + w / 2 - 60;

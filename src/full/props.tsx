@@ -1,11 +1,12 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "./time";
+
 import { INK } from "./kit";
 
 // Outlined cartoon props. Each is drawn around its own origin (usually bottom-centre).
 const O = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const };
 
 export const AlarmClock: React.FC<{ x: number; y: number; s?: number; ringing?: boolean; dim?: boolean }> = ({ x, y, s = 1, ringing = false, dim = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const r = ringing ? (Math.floor(f / 2) % 2 ? -8 : 8) : 0;
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(${r} 0 -110)`}>
@@ -52,7 +53,7 @@ export const Bed: React.FC<{ x: number; y: number; s?: number; color?: string; l
 );
 
 export const Mug: React.FC<{ x: number; y: number; s?: number; steam?: boolean }> = ({ x, y, s = 1, steam = true }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <path d="M 55 -90 Q 105 -90 105 -55 Q 105 -20 55 -20" fill="none" stroke={INK} strokeWidth={24} />
@@ -69,7 +70,7 @@ export const Mug: React.FC<{ x: number; y: number; s?: number; steam?: boolean }
 };
 
 export const Bus: React.FC<{ x: number; y: number; s?: number; doorsOpen?: number }> = ({ x, y, s = 1, doorsOpen = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const idle = Math.sin(f * 1.3) * 2;
   return (
     <g transform={`translate(${x} ${y + idle}) scale(${s})`}>
@@ -97,7 +98,7 @@ export const Bus: React.FC<{ x: number; y: number; s?: number; doorsOpen?: numbe
 };
 
 export const Cart: React.FC<{ x: number; y: number; s?: number; full?: boolean }> = ({ x, y, s = 1, full = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       {full &&
@@ -122,7 +123,7 @@ export const Cart: React.FC<{ x: number; y: number; s?: number; full?: boolean }
 };
 
 export const TVSet: React.FC<{ x: number; y: number; s?: number; on?: boolean }> = ({ x, y, s = 1, on = true }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const hue = (f * 7) % 360;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -140,7 +141,7 @@ export const TVSet: React.FC<{ x: number; y: number; s?: number; on?: boolean }>
 };
 
 export const EggPlate: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <ellipse cx={0} cy={0} rx={130} ry={34} fill="#f4f1ea" {...O} />
@@ -221,7 +222,7 @@ export const Bulb: React.FC<{ x: number; y: number; s?: number; on?: boolean }> 
 );
 
 export const SportsCar: React.FC<{ x: number; y: number; s?: number; driver?: React.ReactNode; color?: string }> = ({ x, y, s = 1, driver, color = "#e5533d" }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <defs>
@@ -314,7 +315,7 @@ export const GasPump: React.FC<{ x: number; y: number; s?: number; gauge?: numbe
 );
 
 export const Lion: React.FC<{ x: number; y: number; s?: number; roar?: number }> = ({ x, y, s = 1, roar = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const tail = Math.sin(f / 8) * 12;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -336,7 +337,7 @@ export const Lion: React.FC<{ x: number; y: number; s?: number; roar?: number }>
 };
 
 export const Giraffe: React.FC<{ x: number; y: number; s?: number; neck?: number; chew?: boolean }> = ({ x, y, s = 1, neck = 0, chew = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const jaw = chew ? Math.abs(Math.sin(f * 0.6)) * 8 : 0;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -385,7 +386,7 @@ export const ISS: React.FC<{ x: number; y: number; s?: number; r?: number }> = (
 );
 
 export const Radio: React.FC<{ x: number; y: number; s?: number; display?: string; waves?: number; glow?: boolean }> = ({ x, y, s = 1, display = "", waves = 0, glow = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <rect x={30} y={-420} width={22} height={170} rx={10} fill="#2b2d36" {...O} />
@@ -408,7 +409,7 @@ export const Radio: React.FC<{ x: number; y: number; s?: number; display?: strin
 };
 
 export const Astronaut: React.FC<{ x: number; y: number; s?: number; r?: number; wave?: boolean; visor?: string }> = ({ x, y, s = 1, r = 0, wave = false, visor = "#2b3f5f" }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const arm = wave ? Math.sin(f * 0.35) * 25 : 0;
   return (
     <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
@@ -452,7 +453,7 @@ export const Boat: React.FC<{ x: number; y: number; s?: number; crossed?: boolea
 );
 
 export const Helicopter: React.FC<{ x: number; y: number; s?: number; crossed?: boolean }> = ({ x, y, s = 1, crossed = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <path d={`M ${-120 + (f % 4) * 10} -110 H ${120 - (f % 4) * 10}`} stroke={INK} strokeWidth={10} strokeLinecap="round" />
@@ -481,7 +482,7 @@ export const Doctor: React.FC<{ x: number; y: number; s?: number; crossed?: bool
 
 /** Night sky with stars and an optional Milky Way band. */
 export const StarSky: React.FC<{ milky?: number; twinkle?: boolean; w?: number; h?: number }> = ({ milky = 0, twinkle = true, w = 1920, h = 1080 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const stars = Array.from({ length: 180 }, (_, i) => {
     const a = Math.sin(i * 12.9898) * 43758.5453;
     const b = Math.sin(i * 78.233) * 12345.6789;

@@ -1,0 +1,773 @@
+{
+ "text": "You're trying to stay awake for thirty days. And you've only made it to day three. Day one is easy. Games. Chips. Your dog asleep on your feet. Day two, your eyes feel like sandpaper. In science class, you answer a question with \"Pancake.\" Nobody asked about pancakes. Day three. Hour sixty. The carpet starts crawling. And your dog just told you to go to sleep. Dogs can't talk. After about three days awake, the brain starts seeing things that aren't there. And tomorrow at eight, you have the biggest math test of the year. Your best friend Leo bet you ten dollars you'd quit. So what do you do? A: Sleep for one hour. Lose the bet. Pass the test. B: Stay awake. Win the bet. Walk into that test... seeing things. Comment A or B. The winner decides day four.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.865,
+   "text": "You're trying to stay awake for thirty days. And you've only made it to day three."
+  },
+  {
+   "start": 5.046,
+   "end": 9.349,
+   "text": "Day one is easy. Games. Chips. Your dog asleep on your feet."
+  },
+  {
+   "start": 9.37,
+   "end": 17.977,
+   "text": "Day two, your eyes feel like sandpaper. In science class, you answer a question with \"Pancake.\" Nobody asked about pancakes."
+  },
+  {
+   "start": 18.138,
+   "end": 26.305,
+   "text": "Day three. Hour sixty. The carpet starts crawling. And your dog just told you to go to sleep. Dogs can't talk."
+  },
+  {
+   "start": 26.427,
+   "end": 30.714,
+   "text": "After about three days awake, the brain starts seeing things that aren't there."
+  },
+  {
+   "start": 30.714,
+   "end": 34.52,
+   "text": "And tomorrow at eight, you have the biggest math test of the year."
+  },
+  {
+   "start": 34.52,
+   "end": 37.525,
+   "text": "Your best friend Leo bet you ten dollars you'd quit."
+  },
+  {
+   "start": 37.525,
+   "end": 38.606,
+   "text": "So what do you do?"
+  },
+  {
+   "start": 38.787,
+   "end": 42.853,
+   "text": "A: Sleep for one hour. Lose the bet. Pass the test."
+  },
+  {
+   "start": 42.914,
+   "end": 47.962,
+   "text": "B: Stay awake. Win the bet. Walk into that test... seeing things."
+  },
+  {
+   "start": 47.962,
+   "end": 50.947,
+   "text": "Comment A or B. The winner decides day four."
+  }
+ ],
+ "words": [
+  {
+   "word": "You're",
+   "start": 0.12,
+   "end": 0.32
+  },
+  {
+   "word": "trying",
+   "start": 0.36,
+   "end": 0.681
+  },
+  {
+   "word": "to",
+   "start": 0.701,
+   "end": 0.781
+  },
+  {
+   "word": "stay",
+   "start": 0.841,
+   "end": 1.021
+  },
+  {
+   "word": "awake",
+   "start": 1.081,
+   "end": 1.341
+  },
+  {
+   "word": "for",
+   "start": 1.381,
+   "end": 1.522
+  },
+  {
+   "word": "thirty",
+   "start": 1.622,
+   "end": 1.942
+  },
+  {
+   "word": "days.",
+   "start": 1.982,
+   "end": 2.342
+  },
+  {
+   "word": "And",
+   "start": 3.063,
+   "end": 3.143
+  },
+  {
+   "word": "you've",
+   "start": 3.163,
+   "end": 3.343
+  },
+  {
+   "word": "only",
+   "start": 3.383,
+   "end": 3.584
+  },
+  {
+   "word": "made",
+   "start": 3.624,
+   "end": 3.804
+  },
+  {
+   "word": "it",
+   "start": 3.824,
+   "end": 3.864
+  },
+  {
+   "word": "to",
+   "start": 3.924,
+   "end": 3.984
+  },
+  {
+   "word": "day",
+   "start": 4.024,
+   "end": 4.224
+  },
+  {
+   "word": "three.",
+   "start": 4.304,
+   "end": 4.565
+  },
+  {
+   "word": "Day",
+   "start": 5.207,
+   "end": 5.388
+  },
+  {
+   "word": "one",
+   "start": 5.508,
+   "end": 5.589
+  },
+  {
+   "word": "is",
+   "start": 5.629,
+   "end": 5.71
+  },
+  {
+   "word": "easy.",
+   "start": 5.911,
+   "end": 6.273
+  },
+  {
+   "word": "Games.",
+   "start": 6.574,
+   "end": 6.976
+  },
+  {
+   "word": "Chips.",
+   "start": 7.258,
+   "end": 7.559
+  },
+  {
+   "word": "Your",
+   "start": 7.821,
+   "end": 7.962
+  },
+  {
+   "word": "dog",
+   "start": 8.002,
+   "end": 8.263
+  },
+  {
+   "word": "asleep",
+   "start": 8.283,
+   "end": 8.585
+  },
+  {
+   "word": "on",
+   "start": 8.645,
+   "end": 8.685
+  },
+  {
+   "word": "your",
+   "start": 8.726,
+   "end": 8.846
+  },
+  {
+   "word": "feet.",
+   "start": 8.866,
+   "end": 9.108
+  },
+  {
+   "word": "Day",
+   "start": 9.51,
+   "end": 9.73
+  },
+  {
+   "word": "two,",
+   "start": 9.77,
+   "end": 10.151
+  },
+  {
+   "word": "your",
+   "start": 10.551,
+   "end": 10.711
+  },
+  {
+   "word": "eyes",
+   "start": 10.871,
+   "end": 11.011
+  },
+  {
+   "word": "feel",
+   "start": 11.071,
+   "end": 11.252
+  },
+  {
+   "word": "like",
+   "start": 11.272,
+   "end": 11.432
+  },
+  {
+   "word": "sandpaper.",
+   "start": 11.552,
+   "end": 12.252
+  },
+  {
+   "word": "In",
+   "start": 12.693,
+   "end": 12.773
+  },
+  {
+   "word": "science",
+   "start": 12.833,
+   "end": 13.153
+  },
+  {
+   "word": "class,",
+   "start": 13.193,
+   "end": 13.533
+  },
+  {
+   "word": "you",
+   "start": 13.653,
+   "end": 13.774
+  },
+  {
+   "word": "answer",
+   "start": 13.834,
+   "end": 14.074
+  },
+  {
+   "word": "a",
+   "start": 14.114,
+   "end": 14.134
+  },
+  {
+   "word": "question",
+   "start": 14.194,
+   "end": 14.614
+  },
+  {
+   "word": "with",
+   "start": 14.674,
+   "end": 14.854
+  },
+  {
+   "word": "\"Pancake.\"",
+   "start": 14.874,
+   "end": 15.535
+  },
+  {
+   "word": "Nobody",
+   "start": 15.915,
+   "end": 16.276
+  },
+  {
+   "word": "asked",
+   "start": 16.476,
+   "end": 16.736
+  },
+  {
+   "word": "about",
+   "start": 16.776,
+   "end": 17.016
+  },
+  {
+   "word": "pancakes.",
+   "start": 17.076,
+   "end": 17.697
+  },
+  {
+   "word": "Day",
+   "start": 18.278,
+   "end": 18.478
+  },
+  {
+   "word": "three.",
+   "start": 18.558,
+   "end": 18.859
+  },
+  {
+   "word": "Hour",
+   "start": 18.879,
+   "end": 19.639
+  },
+  {
+   "word": "sixty.",
+   "start": 19.739,
+   "end": 20.16
+  },
+  {
+   "word": "The",
+   "start": 20.6,
+   "end": 20.7
+  },
+  {
+   "word": "carpet",
+   "start": 20.76,
+   "end": 21.181
+  },
+  {
+   "word": "starts",
+   "start": 21.241,
+   "end": 21.521
+  },
+  {
+   "word": "crawling.",
+   "start": 21.661,
+   "end": 22.161
+  },
+  {
+   "word": "And",
+   "start": 22.582,
+   "end": 22.682
+  },
+  {
+   "word": "your",
+   "start": 22.722,
+   "end": 22.862
+  },
+  {
+   "word": "dog",
+   "start": 22.902,
+   "end": 23.182
+  },
+  {
+   "word": "just",
+   "start": 23.222,
+   "end": 23.403
+  },
+  {
+   "word": "told",
+   "start": 23.443,
+   "end": 23.643
+  },
+  {
+   "word": "you",
+   "start": 23.663,
+   "end": 23.783
+  },
+  {
+   "word": "to",
+   "start": 23.803,
+   "end": 23.863
+  },
+  {
+   "word": "go",
+   "start": 23.903,
+   "end": 24.023
+  },
+  {
+   "word": "to",
+   "start": 24.063,
+   "end": 24.123
+  },
+  {
+   "word": "sleep.",
+   "start": 24.203,
+   "end": 24.523
+  },
+  {
+   "word": "Dogs",
+   "start": 25.024,
+   "end": 25.324
+  },
+  {
+   "word": "can't",
+   "start": 25.364,
+   "end": 25.604
+  },
+  {
+   "word": "talk.",
+   "start": 25.704,
+   "end": 26.045
+  },
+  {
+   "word": "After",
+   "start": 26.587,
+   "end": 26.808
+  },
+  {
+   "word": "about",
+   "start": 26.868,
+   "end": 27.048
+  },
+  {
+   "word": "three",
+   "start": 27.168,
+   "end": 27.389
+  },
+  {
+   "word": "days",
+   "start": 27.429,
+   "end": 27.629
+  },
+  {
+   "word": "awake,",
+   "start": 27.669,
+   "end": 28.03
+  },
+  {
+   "word": "the",
+   "start": 28.31,
+   "end": 28.41
+  },
+  {
+   "word": "brain",
+   "start": 28.45,
+   "end": 28.711
+  },
+  {
+   "word": "starts",
+   "start": 28.751,
+   "end": 29.031
+  },
+  {
+   "word": "seeing",
+   "start": 29.111,
+   "end": 29.412
+  },
+  {
+   "word": "things",
+   "start": 29.472,
+   "end": 29.692
+  },
+  {
+   "word": "that",
+   "start": 29.752,
+   "end": 29.893
+  },
+  {
+   "word": "aren't",
+   "start": 29.973,
+   "end": 30.133
+  },
+  {
+   "word": "there.",
+   "start": 30.193,
+   "end": 30.434
+  },
+  {
+   "word": "And",
+   "start": 30.854,
+   "end": 30.954
+  },
+  {
+   "word": "tomorrow",
+   "start": 30.994,
+   "end": 31.415
+  },
+  {
+   "word": "at",
+   "start": 31.475,
+   "end": 31.535
+  },
+  {
+   "word": "eight,",
+   "start": 31.655,
+   "end": 31.856
+  },
+  {
+   "word": "you",
+   "start": 32.096,
+   "end": 32.236
+  },
+  {
+   "word": "have",
+   "start": 32.256,
+   "end": 32.417
+  },
+  {
+   "word": "the",
+   "start": 32.457,
+   "end": 32.537
+  },
+  {
+   "word": "biggest",
+   "start": 32.737,
+   "end": 33.098
+  },
+  {
+   "word": "math",
+   "start": 33.198,
+   "end": 33.418
+  },
+  {
+   "word": "test",
+   "start": 33.458,
+   "end": 33.719
+  },
+  {
+   "word": "of",
+   "start": 33.739,
+   "end": 33.799
+  },
+  {
+   "word": "the",
+   "start": 33.839,
+   "end": 33.939
+  },
+  {
+   "word": "year.",
+   "start": 33.979,
+   "end": 34.199
+  },
+  {
+   "word": "Your",
+   "start": 34.64,
+   "end": 34.78
+  },
+  {
+   "word": "best",
+   "start": 34.821,
+   "end": 34.981
+  },
+  {
+   "word": "friend",
+   "start": 35.021,
+   "end": 35.241
+  },
+  {
+   "word": "Leo",
+   "start": 35.281,
+   "end": 35.582
+  },
+  {
+   "word": "bet",
+   "start": 35.622,
+   "end": 35.742
+  },
+  {
+   "word": "you",
+   "start": 35.762,
+   "end": 35.922
+  },
+  {
+   "word": "ten",
+   "start": 36.023,
+   "end": 36.283
+  },
+  {
+   "word": "dollars",
+   "start": 36.343,
+   "end": 36.684
+  },
+  {
+   "word": "you'd",
+   "start": 36.724,
+   "end": 36.904
+  },
+  {
+   "word": "quit.",
+   "start": 36.984,
+   "end": 37.245
+  },
+  {
+   "word": "So",
+   "start": 37.668,
+   "end": 37.79
+  },
+  {
+   "word": "what",
+   "start": 37.811,
+   "end": 37.913
+  },
+  {
+   "word": "do",
+   "start": 37.933,
+   "end": 38.015
+  },
+  {
+   "word": "you",
+   "start": 38.035,
+   "end": 38.137
+  },
+  {
+   "word": "do?",
+   "start": 38.157,
+   "end": 38.32
+  },
+  {
+   "word": "A:",
+   "start": 38.927,
+   "end": 39.087
+  },
+  {
+   "word": "Sleep",
+   "start": 39.508,
+   "end": 39.768
+  },
+  {
+   "word": "for",
+   "start": 39.809,
+   "end": 39.949
+  },
+  {
+   "word": "one",
+   "start": 40.089,
+   "end": 40.189
+  },
+  {
+   "word": "hour.",
+   "start": 40.229,
+   "end": 40.51
+  },
+  {
+   "word": "Lose",
+   "start": 40.89,
+   "end": 41.11
+  },
+  {
+   "word": "the",
+   "start": 41.15,
+   "end": 41.231
+  },
+  {
+   "word": "bet.",
+   "start": 41.251,
+   "end": 41.511
+  },
+  {
+   "word": "Pass",
+   "start": 41.811,
+   "end": 42.072
+  },
+  {
+   "word": "the",
+   "start": 42.112,
+   "end": 42.192
+  },
+  {
+   "word": "test.",
+   "start": 42.232,
+   "end": 42.533
+  },
+  {
+   "word": "B:",
+   "start": 43.034,
+   "end": 43.315
+  },
+  {
+   "word": "Stay",
+   "start": 43.715,
+   "end": 43.956
+  },
+  {
+   "word": "awake.",
+   "start": 44.036,
+   "end": 44.336
+  },
+  {
+   "word": "Win",
+   "start": 44.717,
+   "end": 44.917
+  },
+  {
+   "word": "the",
+   "start": 44.957,
+   "end": 45.037
+  },
+  {
+   "word": "bet.",
+   "start": 45.077,
+   "end": 45.318
+  },
+  {
+   "word": "Walk",
+   "start": 45.578,
+   "end": 45.819
+  },
+  {
+   "word": "into",
+   "start": 45.859,
+   "end": 46.039
+  },
+  {
+   "word": "that",
+   "start": 46.079,
+   "end": 46.239
+  },
+  {
+   "word": "test...",
+   "start": 46.279,
+   "end": 46.64
+  },
+  {
+   "word": "seeing",
+   "start": 46.98,
+   "end": 47.321
+  },
+  {
+   "word": "things.",
+   "start": 47.381,
+   "end": 47.682
+  },
+  {
+   "word": "Comment",
+   "start": 48.082,
+   "end": 48.423
+  },
+  {
+   "word": "A",
+   "start": 48.543,
+   "end": 48.623
+  },
+  {
+   "word": "or",
+   "start": 48.683,
+   "end": 48.763
+  },
+  {
+   "word": "B.",
+   "start": 48.803,
+   "end": 49.064
+  },
+  {
+   "word": "The",
+   "start": 49.324,
+   "end": 49.424
+  },
+  {
+   "word": "winner",
+   "start": 49.465,
+   "end": 49.705
+  },
+  {
+   "word": "decides",
+   "start": 49.725,
+   "end": 50.146
+  },
+  {
+   "word": "day",
+   "start": 50.206,
+   "end": 50.386
+  },
+  {
+   "word": "four.",
+   "start": 50.446,
+   "end": 50.646
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+
 import { INK } from "../demo/Kid";
 import { YELLOW } from "../full/kit";
 
@@ -7,7 +8,7 @@ const O = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const };
 
 /** Lemon cake on a plate. `candles` lit candles; `flat` 0..1 squashes it (posted cakes). */
 export const LemonCake: React.FC<{ x: number; y: number; s?: number; candles?: number; lit?: boolean; label?: string; flat?: number }> = ({ x, y, s = 1, candles = 0, lit = true, label, flat = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const h = 120 * (1 - flat * 0.6);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -63,7 +64,7 @@ export const Vial: React.FC<{ x: number; y: number; s?: number; r?: number; labe
 
 /** Turritopsis: a jellyfish that shrinks back (t=1) into a little polyp. */
 export const Jellyfish: React.FC<{ x: number; y: number; s?: number; t?: number }> = ({ x, y, s = 1, t = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const bob = Math.sin(f / 10) * 10;
   const k = 1 - t * 0.65;
   return (
@@ -92,7 +93,7 @@ export const Jellyfish: React.FC<{ x: number; y: number; s?: number; t?: number 
 
 /** A slow, ancient Greenland shark. */
 export const Shark: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const sw = Math.sin(f / 14) * 8;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>

@@ -1,4 +1,5 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+
 import { INK, Limb, type KidExpression, type Pt } from "../demo/Kid";
 
 // Supporting cast puppet, drawn in exactly the same style as Kid ("you"): same proportions,
@@ -438,7 +439,7 @@ export const Person: React.FC<{
   talk?: boolean;
 }> = ({ who, x, y, s = 1, flip = false, pose = "stand", expr = "neutral", look = [0, 0], turn = 0, headTilt = 0, leftHand, rightHand, holding, blinkSeed = 7, talk = false }) => {
   const L: PersonLook = LOOKS[who];
-  const f = useCurrentFrame();
+  const f = useT();
   const blink = (f + blinkSeed) % 103 >= 100;
   const walkPhase = pose === "walk" ? Math.sin(f * 0.45) : 0;
   const bob = pose === "walk" ? -Math.abs(Math.sin(f * 0.45)) * 12 : Math.sin((f + blinkSeed) / 18) * 2.5;
@@ -587,7 +588,7 @@ export const Person: React.FC<{
 
 /** Gerald: Rosa's big vintage ham radio. Origin = bottom centre. */
 export const Gerald: React.FC<{ x: number; y: number; s?: number; on?: boolean; signal?: number }> = ({ x, y, s = 1, on = true, signal = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const O = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const };
   const needle = -40 + 80 * (0.5 + 0.5 * Math.sin(f / 23)) * (on ? 1 : 0);
   return (

@@ -1,0 +1,180 @@
+# Episode 6 cues: "name: phrase" (| marks the word the cue lands on).
+hook: you haven't slept
+hours: four hundred and fifty-six
+desk: you're at your desk
+twoWords: two words
+still1: still awake you turn
+turnPage: you turn the page
+still2: page still awake
+turnAgain: you turn it again
+still3: again still awake
+fortyPages: forty pages
+dontRemember: and you don't remember
+earlier: nineteen days earlier
+bet: leo bets you
+thirtyDays: thirty days seven
+seven20: seven hundred and twenty
+noNaps: no naps
+noBlinks: no long blinks
+shake: you shake his
+easyMoney: easy money
+dontKnow: here's what you
+noHuman: no human has
+lastRecord: the last record
+nineteenDays: just under nineteen
+stopped: then guinness stopped
+tooDangerous: it was too
+title: so what if
+warning: quick warning
+dontTry: don't try this
+realPerson: you're a real
+cartoon: you're watching a
+dayOne: day one hour
+fine1: totally fine
+games: games chips
+chips: chips leo's
+memes: memes
+biscuitAsleep: biscuit falls asleep
+lightweight: lightweight
+hour18: hour eighteen
+midnight: it's past midnight
+sandpaper: your eyes feel
+sentence: you read the same
+after18: after about eighteen
+drinking: been drinking
+reach: you reach for
+miss: you miss it
+glares: biscuit wakes up
+hour24: hour twenty-four
+sunUp: the sun comes up and
+weird: and something weird
+great: you feel great
+bodyClock: that's your body
+skipped: doesn't care
+switchesOn: when the sun comes up it
+dayTwo: day two hour
+science: science class
+openMouth: you open your
+pancake: and say pancake
+nobodyAsked: nobody asked
+leoLeans: leo leans over
+tenBuddy: ten dollars buddy
+dayThree: day three hour
+pounding: your head is
+momTouch: mom touches
+goBed: you look awful
+imFine: i'm fine you
+fridge: you're talking to the
+momBehind: mom is behind
+wiggle: then the room
+carpet: the carpet pattern
+biscuitLooks: biscuit looks up
+goSleep: and says very
+dogsCant: dogs can't talk
+biscuitKnows: biscuit knows that
+after3: after three or
+in1964: in 1964 || in nineteen
+eleven: for eleven days
+dayFour: on day four
+football: famous football
+notFootball: you don't think
+toaster: you think the toaster
+dayFive: day five
+losingTime: losing time
+brushing: you're brushing
+kitchen: then you're in
+sock: holding a sock
+noIdea: you have no idea
+microsleep: that's a microsleep
+switchOff: where your brain switches
+eyesOpen: while your eyes
+dontFeel: you don't feel
+stealing: your brain is stealing
+fewSec: a few seconds at a time
+daySeven: day seven
+endBed: he sits at the end
+cards: plays cards
+jokes: he cracks
+only23: only twenty-three
+onlyReason: he's the only
+dayNine: day nine
+shakeHands: your hands shake
+colds: you catch every
+defences: sleep is when
+repairs: you've skipped nine
+worse: and there's something
+washes: while you sleep your brain
+fluid: fluid flows
+mice: scientists have watched
+notWashed: you haven't washed
+dayEleven: day eleven
+matched: you just matched
+newspapers: newspapers wrote
+shower: you're standing in the shower
+dressed: fully dressed
+spoon: crying about
+dayTwelve: day twelve
+momHears: mom hears
+who: who are you
+leoComes: leo he comes
+playCards: we play cards
+quiet: mom goes very
+sweetheart: sweetheart leo
+country: he's in another
+lookEnd: you look at the end
+twoHands: two hands of
+bothDealt: both dealt
+neverHere: leo was never
+stare: you stare at
+climbs: then biscuit climbs
+rightThere: and lies down
+everyNight: from then on
+dayFifteen: day fifteen
+countBreath: you count biscuit's
+inOut: in out in out
+in1989: in 1989 || in nineteen eighty-nine
+rats: scientists kept rats
+mostRats: most of them
+none32: none made it
+dayNineteen: day nineteen the
+reached: you've reached
+nobodyAllowed: nobody is allowed
+blur: days twenty to
+literally: literally
+dayThirty: day thirty hour
+didIt: you did it
+leoCalls: leo video-calls
+holdsTen: he holds up
+noWay: no way nobody
+momLaptop: mom sits next
+needSee: there's something you need
+putCamera: on day twelve she
+fastForward: she hits fast-forward
+thereYou: there you are
+frozen: frozen
+moveAgain: then you move
+freezeAgain: then you freeze again
+hundreds: hundreds of times
+didntStay: you didn't stay
+nobodyCan: nobody can your
+permission: your brain just stopped
+eyesNever: your eyes never
+sleptAnyway: but you slept anyway
+neverWin: your brain never
+lieDown: then you lie
+youSleep: and you sleep after
+randy15: after his eleven
+eighteen: you sleep for eighteen
+wake: when you wake
+feetCold: your feet are cold
+notOnThem: for the first time
+ownBed: he's in his own
+snoring: snoring like
+momSmiles: mom smiles
+stayedUp: he stayed up
+phone: your phone buzzes
+rematch: rematch this
+howMany: so how many
+comment: comment your
+shorts: and in our shorts
+everyDay: every single day

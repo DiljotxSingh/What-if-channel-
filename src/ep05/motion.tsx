@@ -1,4 +1,5 @@
-import { Easing, interpolate, spring, useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+import { Easing, interpolate, spring } from "remotion";
 import type { Pt } from "../demo/Kid";
 
 // Episode 5 motion kit: everything moves. Keyframes with easing, springs, walk/jump/squash,
@@ -78,7 +79,7 @@ export const Act: React.FC<{
   seed?: number;
   children: React.ReactNode;
 }> = ({ x, y, rot = 0, sx = 1, sy = 1, sway = 1, seed = 0, children }) => {
-  const f = useCurrentFrame() + seed * 17;
+  const f = useT() + seed * 17;
   const r = rot + Math.sin(f / 23) * 0.8 * sway;
   return <g transform={`translate(${x} ${y}) rotate(${r}) scale(${sx} ${sy})`}>{children}</g>;
 };
@@ -94,7 +95,7 @@ export const Cam: React.FC<{
   drift?: number;
   children: React.ReactNode;
 }> = ({ keys, shakeAt = [], shakeAmp = 16, drift = 1, children }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const s = kf(f, keys.map((k) => [k[0], k[1]]));
   const cx = kf(f, keys.map((k) => [k[0], k[2]]));
   const cy = kf(f, keys.map((k) => [k[0], k[3]]));

@@ -1,19 +1,24 @@
+import { BASE_FPS, useT } from "./time";
 import { Audio } from "@remotion/media";
-import { staticFile, useCurrentFrame } from "remotion";
+import { staticFile, useVideoConfig } from "remotion";
 import { CUE, type CueName } from "./cues";
 import { INK } from "./kit";
 
 /** Inside a scene: local frame + local cue helper (cue frame relative to the scene start cue). */
 export const useScene = (start: CueName) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const c = (k: CueName) => CUE[k] - CUE[start];
   return { f, c };
 };
 
 /** One sound effect from public/sfx, positioned in the scene's local timeline. */
-export const Sfx: React.FC<{ name: string; at: number; vol?: number; dur?: number; rate?: number; loop?: boolean }> = ({ name, at, vol = 0.6, dur, rate, loop }) => (
-  <Audio name={`SFX ${name}`} src={staticFile(`sfx/${name}.wav`)} from={Math.max(0, Math.round(at))} volume={vol} durationInFrames={dur} playbackRate={rate} loop={loop} />
-);
+export const Sfx: React.FC<{ name: string; at: number; vol?: number; dur?: number; rate?: number; loop?: boolean }> = ({ name, at, vol = 0.6, dur, rate, loop }) => {
+  // `at` and `dur` are in 30 fps frames (like all animation code); convert to real frames.
+  const k = useVideoConfig().fps / BASE_FPS;
+  return (
+    <Audio name={`SFX ${name}`} src={staticFile(`sfx/${name}.wav`)} from={Math.max(0, Math.round(at * k))} volume={vol} durationInFrames={dur === undefined ? undefined : Math.round(dur * k)} playbackRate={rate} loop={loop} />
+  );
+};
 
 /** Interior: wall + optional wainscot + baseboard + floor. */
 export const Room: React.FC<{ wall: string; floor: string; floorY?: number; wainscot?: string; w?: number; x0?: number }> = ({ wall, floor, floorY = 820, wainscot, w = 2400, x0 = -240 }) => (

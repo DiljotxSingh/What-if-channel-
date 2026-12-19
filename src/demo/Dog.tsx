@@ -1,4 +1,5 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+
 import { INK, Limb, type Pt } from "./Kid";
 
 // Biscuit — small scruffy caramel mutt. Left ear (viewer-right) stands up, right ear flops.
@@ -30,6 +31,8 @@ export const Dog: React.FC<{
   tagScale?: number;
   tagSwing?: number;
   blinkSeed?: number;
+  /** eyes shut, asleep (Ep 6). Default false. */
+  asleep?: boolean;
   /** 0..1 grey muzzle and brows for an old dog (Ep 3). Default 0 = Biscuit's normal look. */
   grey?: number;
 }> = ({
@@ -47,13 +50,14 @@ export const Dog: React.FC<{
   tagScale = 1,
   tagSwing = 0,
   blinkSeed = 0,
+  asleep = false,
   grey = 0,
 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const tailA = wag > 0 ? Math.sin((f / 30) * Math.PI * 2 * wag) * 28 : 0;
   const breathe = Math.sin(f / 15) * 2;
   const blinkCycle = (f + blinkSeed) % 83;
-  const blink = blinkCycle >= 80 && expr !== "happy";
+  const blink = asleep || (blinkCycle >= 80 && expr !== "happy");
   const headDx = headDown * 70;
   const headDy = headDown * 120;
   const headRot = headTilt + headDown * 25;

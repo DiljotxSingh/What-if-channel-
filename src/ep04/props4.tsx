@@ -1,4 +1,5 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+
 import { INK } from "../demo/Kid";
 import { YELLOW } from "../full/kit";
 
@@ -7,7 +8,7 @@ const O = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const };
 
 /** Wall clock showing a given time; `tick` makes the second hand move. */
 export const WallClock: React.FC<{ x: number; y: number; s?: number; h: number; m: number; red?: boolean; tick?: boolean }> = ({ x, y, s = 1, h, m, red = false, tick = true }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const sec = tick ? (f / 30) * 6 : 0;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -25,7 +26,7 @@ export const WallClock: React.FC<{ x: number; y: number; s?: number; h: number; 
 
 /** Big digital clock panel, e.g. "11:58 PM". */
 export const Digital: React.FC<{ x: number; y: number; s?: number; text: string; red?: boolean }> = ({ x, y, s = 1, text, red = true }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const blink = Math.floor(f / 15) % 2 === 0;
   const [hh, rest] = text.split(":");
   return (
@@ -60,7 +61,7 @@ export const CerealBowl: React.FC<{ x: number; y: number; s?: number }> = ({ x, 
 
 /** Bus interior backdrop: windows with a moving city outside, rails, seats. */
 export const BusInside: React.FC<{ speed?: number; dark?: boolean }> = ({ speed = 6, dark = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const off = (f * speed) % 600;
   return (
     <g>
@@ -122,7 +123,7 @@ export const CafeCounter: React.FC<{ y?: number }> = ({ y = 700 }) => (
 );
 
 export const Cup: React.FC<{ x: number; y: number; s?: number; star?: boolean }> = ({ x, y, s = 1, star = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       {[0, 1].map((k) => (
@@ -283,7 +284,7 @@ export const Door: React.FC<{ x: number; y: number; s?: number; open?: number; g
 );
 
 export const Balloon: React.FC<{ x: number; y: number; color: string; s?: number }> = ({ x, y, color, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const b = Math.sin(f / 15 + x) * 8;
   return (
     <g transform={`translate(${x} ${y + b}) scale(${s})`}>

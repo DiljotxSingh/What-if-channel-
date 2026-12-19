@@ -7,6 +7,7 @@ import { WhatIfBlackout } from "./ep02/WhatIfBlackout";
 import { WhatIfAging } from "./ep03/WhatIfAging";
 import { WhatIfHearThoughts } from "./ep04/WhatIfHearThoughts";
 import { WhatIfRewind } from "./ep05/WhatIfRewind";
+import { WhatIfNoSleep, EP6_FRAMES, FPS6 } from "./ep06/WhatIfNoSleep";
 import { SHORT5_FRAMES, ShortRewind } from "./ep05/ShortRewind";
 import { VIDEO_FRAMES as EP5_FRAMES } from "./ep05/cues";
 import { VIDEO_FRAMES as EP4_FRAMES } from "./ep04/cues";
@@ -41,6 +42,7 @@ export const RemotionRoot: React.FC = () => {
       width={1920}
       height={1080}
     />
+    <Composition id="WhatIf-No-Sleep" component={WhatIfNoSleep} durationInFrames={EP6_FRAMES} fps={FPS6} width={1920} height={1080} />
     <Composition id="WhatIf-Rewind-Time" component={WhatIfRewind} durationInFrames={EP5_FRAMES} fps={30} width={1920} height={1080} />
     <Composition id="WhatIf-Hear-Thoughts" component={WhatIfHearThoughts} durationInFrames={EP4_FRAMES} fps={30} width={1920} height={1080} />
     <Composition

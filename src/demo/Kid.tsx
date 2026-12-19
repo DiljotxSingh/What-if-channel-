@@ -1,4 +1,5 @@
-import { useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+
 
 // "You" — the viewer character. Original design: big round head, messy dark hair,
 // mustard hoodie, grey sweatpants, socks. Drawn as an SVG puppet, origin = between the feet.
@@ -46,7 +47,7 @@ const elbow = (shoulder: Pt, hand: Pt, side: -1 | 1): Pt => [
 ];
 
 const useBlink = (seed: number) => {
-  const f = useCurrentFrame() + seed;
+  const f = useT() + seed;
   const cycle = f % 97;
   return cycle >= 94 && cycle <= 96;
 };
@@ -57,7 +58,8 @@ const Eye: React.FC<{
   expr: KidExpression;
   look: Pt;
   blink: boolean;
-}> = ({ cx, cy, expr, look, blink }) => {
+  tired?: number;
+}> = ({ cx, cy, expr, look, blink, tired = 0 }) => {
   if (expr === "squeeze") {
     // eyes squeezed shut hard: chevrons pointing at the nose
     const d = cx < 0 ? `M ${cx - 26} ${cy - 16} L ${cx + 18} ${cy} L ${cx - 26} ${cy + 16}` : `M ${cx + 26} ${cy - 16} L ${cx - 18} ${cy} L ${cx + 26} ${cy + 16}`;
@@ -76,6 +78,15 @@ const Eye: React.FC<{
       <circle cx={cx + look[0] * 11} cy={cy + look[1] * 12} r={pr} fill={INK} />
       <circle cx={cx + look[0] * 11 - 6} cy={cy + look[1] * 12 - 7} r={5.5} fill="#fff" />
       {expr === "sad" && <path d={`M ${cx - 34} ${cy - 38} L ${cx + 34} ${cy - 22} L ${cx + 34} ${cy - 44} L ${cx - 34} ${cy - 44} Z`} fill={SKIN} />}
+      {tired > 0 && (
+        // sleep-deprived: heavy upper lid (skin cap) closing over the eye + dark bags underneath
+        <g>
+          <path d={`M ${cx - 36} ${cy - ry - 6} H ${cx + 36} V ${cy - ry + 2 * ry * 0.62 * tired} Q ${cx} ${cy - ry + 2 * ry * 0.62 * tired + 8} ${cx - 36} ${cy - ry + 2 * ry * 0.62 * tired} Z`} fill={SKIN} />
+          <path d={`M ${cx - 31} ${cy - ry + 2 * ry * 0.62 * tired} Q ${cx} ${cy - ry + 2 * ry * 0.62 * tired + 8} ${cx + 31} ${cy - ry + 2 * ry * 0.62 * tired}`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round" />
+          <path d={`M ${cx - 24} ${cy + ry + 8} Q ${cx} ${cy + ry + 20} ${cx + 24} ${cy + ry + 8}`} stroke="#6b4a7a" strokeWidth={7} fill="none" strokeLinecap="round" opacity={Math.min(1, tired * 1.4)} />
+          <path d={`M ${cx - 16} ${cy + ry + 20} Q ${cx} ${cy + ry + 28} ${cx + 16} ${cy + ry + 20}`} stroke="#6b4a7a" strokeWidth={5} fill="none" strokeLinecap="round" opacity={Math.max(0, tired * 1.4 - 0.5)} />
+        </g>
+      )}
     </g>
   );
 };
@@ -141,6 +152,8 @@ export const Kid: React.FC<{
   talk?: boolean;
   /** 0..1 red blush over the cheeks */
   blush?: number;
+  /** 0..1 sleep deprivation: heavy eyelids and dark circles (Ep 6). Default 0 = normal look. */
+  tired?: number;
 }> = ({
   x,
   y,
@@ -157,8 +170,9 @@ export const Kid: React.FC<{
   blinkSeed = 0,
   talk = false,
   blush = 0,
+  tired = 0,
 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const blink = useBlink(blinkSeed);
   const walkPhase = pose === "walk" ? Math.sin(f * 0.45) : 0;
   const bob = pose === "walk" ? -Math.abs(Math.sin(f * 0.45)) * 12 : Math.sin(f / 18) * 2.5; // breathing when idle
@@ -226,8 +240,8 @@ export const Kid: React.FC<{
           strokeLinejoin="round"
         />
         <g transform={`translate(${faceX} 0)`}>
-          <Eye cx={-46} cy={headCy + 8} expr={expr} look={look} blink={blink} />
-          <Eye cx={46} cy={headCy + 8} expr={expr} look={look} blink={blink} />
+          <Eye cx={-46} cy={headCy + 8} expr={expr} look={look} blink={blink} tired={tired} />
+          <Eye cx={46} cy={headCy + 8} expr={expr} look={look} blink={blink} tired={tired} />
           <Brow cx={-46} cy={headCy + 8} side={-1} expr={expr} />
           <Brow cx={46} cy={headCy + 8} side={1} expr={expr} />
           <ellipse cx={-80} cy={headCy + 62} rx={20} ry={11} fill="#e07a6a" opacity={0.45} />

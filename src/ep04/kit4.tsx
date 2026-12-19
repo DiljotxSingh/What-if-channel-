@@ -1,4 +1,5 @@
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+import { AbsoluteFill, interpolate } from "remotion";
 import { INK } from "../demo/Kid";
 import { YELLOW, clamp, pop } from "../full/kit";
 import { CUE, type CueName } from "./cues";
@@ -7,7 +8,7 @@ import { CUE, type CueName } from "./cues";
 // whisper ripples, and the HOUR / THOUGHTS HEARD overlay.
 
 export const useScene4 = (start: CueName) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const c = (k: CueName) => CUE[k] - CUE[start];
   return { f, c };
 };
@@ -41,7 +42,7 @@ export const Thought: React.FC<{
   type?: boolean; // typewriter reveal
   shake?: boolean;
 }> = ({ x, y, w, h, text, start, end, from, tone = "kind", size = 46, type = true, shake = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < start || (end !== undefined && f >= end + 8)) return null;
   const T = TONES[tone];
   const s = pop(f, start, 10) * (end !== undefined ? interpolate(f, [end, end + 8], [1, 0], clamp) : 1);
@@ -85,7 +86,7 @@ export const Thought: React.FC<{
 
 /** Whisper ripples coming off a head (sound-wave arcs) — shows "you hear it". */
 export const Ripples: React.FC<{ x: number; y: number; start: number; color?: string; n?: number; s?: number }> = ({ x, y, start, color = "#b79cff", n = 3, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < start) return null;
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
@@ -110,7 +111,7 @@ export const Chatter: React.FC<{ words: string[]; start: number; seed?: number; 
   rate = 6,
   color = "#3b2a6b",
 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < start) return null;
   const items = [];
   const count = Math.min(60, Math.floor((f - start) / rate) + 1);

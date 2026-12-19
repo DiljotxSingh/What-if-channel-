@@ -1,4 +1,5 @@
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { useT } from "../full/time";
+import { AbsoluteFill, interpolate } from "remotion";
 import { INK } from "../demo/Kid";
 import { CUE, type CueName } from "./cues";
 import { BACK, C, EASE, OUT, kf, sp } from "./motion";
@@ -11,7 +12,7 @@ export const RED = "#ff4f4f";
 export const O = { stroke: INK, strokeWidth: 6, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
 
 export const useScene5 = (start: CueName) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const c = (k: CueName) => CUE[k] - CUE[start];
   return { f, c };
 };
@@ -30,7 +31,7 @@ export const tmap = (f: number, keys: [number, number][]) => {
 
 /** Fade/zoom a scene in over its first frames so cuts feel smooth (the previous scene runs underneath). */
 export const SceneIn: React.FC<{ children: React.ReactNode; d?: number; from?: "zoom" | "left" | "right" | "fade" }> = ({ children, d = 10, from = "zoom" }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const t = interpolate(f, [0, d], [0, 1], { ...C, easing: OUT });
   const tr = from === "zoom" ? `scale(${1.06 - 0.06 * t})` : from === "left" ? `translateX(${(1 - t) * -140}px)` : from === "right" ? `translateX(${(1 - t) * 140}px)` : "none";
   return <AbsoluteFill style={{ opacity: t, transform: tr, filter: t < 1 ? `blur(${(1 - t) * 6}px)` : undefined }}>{children}</AbsoluteFill>;
@@ -50,7 +51,7 @@ export const Txt: React.FC<{
   wob?: boolean;
   italic?: boolean;
 }> = ({ text, x, y, at, out, size = 90, color = "#fff", rot = 0, anchor = "middle", wob = false, italic = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < at || (out !== undefined && f > out + 8)) return null;
   const pIn = interpolate(f, [at, at + 9], [0.2, 1], { ...C, easing: BACK });
   const pOut = out !== undefined ? interpolate(f, [out, out + 8], [1, 0], C) : 1;
@@ -82,7 +83,7 @@ export const Txt: React.FC<{
 
 /** Speech bubble (rounded, with a tail) — spoken lines. */
 export const Say: React.FC<{ text: string; x: number; y: number; at: number; out?: number; size?: number; tail?: [number, number]; w?: number }> = ({ text, x, y, at, out, size = 50, tail, w }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (f < at || (out !== undefined && f > out + 8)) return null;
   const p = interpolate(f, [at, at + 8], [0.3, 1], { ...C, easing: BACK }) * (out !== undefined ? interpolate(f, [out, out + 8], [1, 0], C) : 1);
   const lines = text.split("\n");
@@ -105,7 +106,7 @@ export const Say: React.FC<{ text: string; x: number; y: number; at: number; out
 
 /** Concentric "ringing" arcs coming off a point (an ear, the air). k = intensity 0..2. */
 export const Rings: React.FC<{ x: number; y: number; k?: number; color?: string; dir?: 1 | -1; full?: boolean }> = ({ x, y, k = 1, color = "#9fe8ff", dir = 1, full = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   if (k <= 0) return null;
   return (
     <g>
@@ -128,7 +129,7 @@ export const Rings: React.FC<{ x: number; y: number; k?: number; color?: string;
  * spans: [[startFrame, endFrame], ...] in the scene's local frames.
  */
 export const RewindFX: React.FC<{ spans: [number, number][]; label?: string }> = ({ spans, label = "-10s" }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const span = spans.find(([a, b]) => f >= a - 3 && f <= b + 6);
   if (!span) return null;
   const [a, b] = span;
@@ -159,7 +160,7 @@ export const RewindFX: React.FC<{ spans: [number, number][]; label?: string }> =
 
 /** Rewind counter in the top-right corner. keys: [[frame, value], ...]; it rolls between keys. */
 export const Counter: React.FC<{ keys: [number, number][]; showMax?: number; red?: number; label?: string }> = ({ keys, showMax, red = 0, label = "REWINDS" }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   let v = keys[0][1];
   for (let i = 1; i < keys.length; i++) {
     const [f1, v1] = keys[i];
@@ -189,7 +190,7 @@ export const Counter: React.FC<{ keys: [number, number][]; showMax?: number; red
 
 /** Time card: "3 DAYS EARLIER" with a clock spinning backwards. */
 export const TimeCard: React.FC<{ text: string; at?: number }> = ({ text, at = 0 }) => {
-  const f = useCurrentFrame() - at;
+  const f = useT() - at;
   const p = sp(f, 0, 11);
   return (
     <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 45%, #2b3a66 0%, #0d1020 75%)" }}>
@@ -215,7 +216,7 @@ export const TimeCard: React.FC<{ text: string; at?: number }> = ({ text, at = 0
 
 /** Red city bus, side view, facing right. Wheels spin with distance travelled (pass x). */
 export const CityBus: React.FC<{ x: number; y: number; s?: number; lights?: boolean; flip?: boolean }> = ({ x, y, s = 1, lights = true, flip = false }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const wheel = (x / (2 * Math.PI * 62)) * 360;
   return (
     <g transform={`translate(${x} ${y + Math.sin(f * 1.1) * 1.5}) scale(${flip ? -s : s} ${s})`}>
@@ -400,7 +401,7 @@ export const Classroom: React.FC<{ board?: string }> = ({ board = "CAPITALS 🌏
 
 /** Small student seen from behind/side at a desk row (simple head + shoulders), bobbing when laughing. */
 export const Student: React.FC<{ x: number; y: number; hair: string; shirt: string; laugh?: number; s?: number }> = ({ x, y, hair, shirt, laugh = 0, s = 1 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const b = laugh * Math.abs(Math.sin(f * 0.9 + x)) * -16;
   return (
     <g transform={`translate(${x} ${y + b}) scale(${s})`}>
@@ -449,7 +450,7 @@ export const Goal: React.FC<{ x: number; y: number; w?: number; h?: number; bulg
 
 /** Pitch background with crowd. */
 export const Pitch: React.FC<{ chant?: number }> = ({ chant = 0 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   return (
     <g>
       <rect x={-400} y={-400} width={2720} height={800} fill="#8fd0f0" />
@@ -490,7 +491,7 @@ export const Panel: React.FC<{ x: number; y: number; w: number; h: number; p: nu
 
 /** Heart icon that beats. */
 export const BeatHeart: React.FC<{ x: number; y: number; s?: number; bpm?: number }> = ({ x, y, s = 1, bpm = 72 }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const ph = ((f / 30) * (bpm / 60)) % 1;
   const k = 1 + 0.18 * Math.exp(-ph * 9);
   return (
@@ -503,7 +504,7 @@ export const BeatHeart: React.FC<{ x: number; y: number; s?: number; bpm?: numbe
 
 /** Earth with a light beam orbiting it `laps` times over [a,b]. */
 export const EarthLight: React.FC<{ x: number; y: number; r?: number; a: number; b: number }> = ({ x, y, r = 170, a, b }) => {
-  const f = useCurrentFrame();
+  const f = useT();
   const ang = interpolate(f, [a, b], [0, 75 * 360], C) / 25; // visual: fast whirl (not literal)
   const pts = Array.from({ length: 14 }).map((_, i) => {
     const t = ((ang - i * 9) * Math.PI) / 180;
