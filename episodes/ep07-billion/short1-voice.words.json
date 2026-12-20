@@ -1,0 +1,788 @@
+{
+ "text": "You just got one billion dollars. The catch? Spend every cent in thirty days. One dollar left, and you lose it all. Easy, right? That's thirty-three million dollars. Every single day. Day one, you buy a whole toy store. Two million. Your bank account barely moves. Spend a dollar every second, and a billion takes thirty-one years. So you go big. A seventy-five million dollar jet. A mansion with a water slide from your bedroom. Day five, you read the small print. Anything you still own on day thirty counts as money left. So on paper, you still have a billion dollars. A: Rocket seats to space for your whole class. Gone in one day... if the launch isn't delayed. B: Throw the most expensive party in history. Every night. For twenty-five nights. Comment A or B. Because one dollar left... and you lose it all.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 9.83,
+   "text": "You just got one billion dollars. The catch? Spend every cent in thirty days. One dollar left, and you lose it all."
+  },
+  {
+   "start": 9.99,
+   "end": 15.415,
+   "text": "Easy, right? That's thirty-three million dollars. Every single day."
+  },
+  {
+   "start": 15.435,
+   "end": 21.06,
+   "text": "Day one, you buy a whole toy store. Two million. Your bank account barely moves."
+  },
+  {
+   "start": 21.141,
+   "end": 25.545,
+   "text": "Spend a dollar every second, and a billion takes thirty-one years."
+  },
+  {
+   "start": 25.565,
+   "end": 32.091,
+   "text": "So you go big. A seventy-five million dollar jet. A mansion with a water slide from your bedroom."
+  },
+  {
+   "start": 32.091,
+   "end": 38.257,
+   "text": "Day five, you read the small print. Anything you still own on day thirty counts as money left."
+  },
+  {
+   "start": 38.318,
+   "end": 41.641,
+   "text": "So on paper, you still have a billion dollars."
+  },
+  {
+   "start": 41.874,
+   "end": 47.75,
+   "text": "A: Rocket seats to space for your whole class. Gone in one day... if the launch isn't delayed."
+  },
+  {
+   "start": 47.751,
+   "end": 53.547,
+   "text": "B: Throw the most expensive party in history. Every night. For twenty-five nights."
+  },
+  {
+   "start": 53.547,
+   "end": 58.32,
+   "text": "Comment A or B. Because one dollar left... and you lose it all."
+  }
+ ],
+ "words": [
+  {
+   "word": "You",
+   "start": 0.14,
+   "end": 0.36
+  },
+  {
+   "word": "just",
+   "start": 0.38,
+   "end": 0.581
+  },
+  {
+   "word": "got",
+   "start": 0.621,
+   "end": 0.921
+  },
+  {
+   "word": "one",
+   "start": 1.461,
+   "end": 1.622
+  },
+  {
+   "word": "billion",
+   "start": 1.882,
+   "end": 2.342
+  },
+  {
+   "word": "dollars.",
+   "start": 2.483,
+   "end": 2.963
+  },
+  {
+   "word": "The",
+   "start": 3.604,
+   "end": 3.704
+  },
+  {
+   "word": "catch?",
+   "start": 3.724,
+   "end": 4.064
+  },
+  {
+   "word": "Spend",
+   "start": 4.505,
+   "end": 4.785
+  },
+  {
+   "word": "every",
+   "start": 4.985,
+   "end": 5.225
+  },
+  {
+   "word": "cent",
+   "start": 5.285,
+   "end": 5.566
+  },
+  {
+   "word": "in",
+   "start": 5.846,
+   "end": 5.946
+  },
+  {
+   "word": "thirty",
+   "start": 6.066,
+   "end": 6.366
+  },
+  {
+   "word": "days.",
+   "start": 6.407,
+   "end": 6.707
+  },
+  {
+   "word": "One",
+   "start": 7.367,
+   "end": 7.488
+  },
+  {
+   "word": "dollar",
+   "start": 7.548,
+   "end": 7.848
+  },
+  {
+   "word": "left,",
+   "start": 7.908,
+   "end": 8.208
+  },
+  {
+   "word": "and",
+   "start": 8.649,
+   "end": 8.729
+  },
+  {
+   "word": "you",
+   "start": 8.769,
+   "end": 8.949
+  },
+  {
+   "word": "lose",
+   "start": 8.989,
+   "end": 9.249
+  },
+  {
+   "word": "it",
+   "start": 9.289,
+   "end": 9.329
+  },
+  {
+   "word": "all.",
+   "start": 9.43,
+   "end": 9.55
+  },
+  {
+   "word": "Easy,",
+   "start": 10.13,
+   "end": 10.43
+  },
+  {
+   "word": "right?",
+   "start": 10.49,
+   "end": 10.731
+  },
+  {
+   "word": "That's",
+   "start": 11.051,
+   "end": 11.271
+  },
+  {
+   "word": "thirty-three",
+   "start": 11.391,
+   "end": 12.032
+  },
+  {
+   "word": "million",
+   "start": 12.212,
+   "end": 12.632
+  },
+  {
+   "word": "dollars.",
+   "start": 12.692,
+   "end": 13.153
+  },
+  {
+   "word": "Every",
+   "start": 13.613,
+   "end": 13.934
+  },
+  {
+   "word": "single",
+   "start": 14.194,
+   "end": 14.614
+  },
+  {
+   "word": "day.",
+   "start": 14.854,
+   "end": 15.135
+  },
+  {
+   "word": "Day",
+   "start": 15.575,
+   "end": 15.735
+  },
+  {
+   "word": "one,",
+   "start": 15.895,
+   "end": 16.036
+  },
+  {
+   "word": "you",
+   "start": 16.236,
+   "end": 16.376
+  },
+  {
+   "word": "buy",
+   "start": 16.416,
+   "end": 16.596
+  },
+  {
+   "word": "a",
+   "start": 16.656,
+   "end": 16.696
+  },
+  {
+   "word": "whole",
+   "start": 16.836,
+   "end": 17.056
+  },
+  {
+   "word": "toy",
+   "start": 17.116,
+   "end": 17.337
+  },
+  {
+   "word": "store.",
+   "start": 17.377,
+   "end": 17.657
+  },
+  {
+   "word": "Two",
+   "start": 17.917,
+   "end": 18.077
+  },
+  {
+   "word": "million.",
+   "start": 18.117,
+   "end": 18.478
+  },
+  {
+   "word": "Your",
+   "start": 18.798,
+   "end": 18.938
+  },
+  {
+   "word": "bank",
+   "start": 18.978,
+   "end": 19.178
+  },
+  {
+   "word": "account",
+   "start": 19.218,
+   "end": 19.599
+  },
+  {
+   "word": "barely",
+   "start": 19.999,
+   "end": 20.359
+  },
+  {
+   "word": "moves.",
+   "start": 20.419,
+   "end": 20.78
+  },
+  {
+   "word": "Spend",
+   "start": 21.282,
+   "end": 21.563
+  },
+  {
+   "word": "a",
+   "start": 21.604,
+   "end": 21.644
+  },
+  {
+   "word": "dollar",
+   "start": 21.684,
+   "end": 22.006
+  },
+  {
+   "word": "every",
+   "start": 22.187,
+   "end": 22.428
+  },
+  {
+   "word": "second,",
+   "start": 22.549,
+   "end": 22.951
+  },
+  {
+   "word": "and",
+   "start": 23.152,
+   "end": 23.253
+  },
+  {
+   "word": "a",
+   "start": 23.313,
+   "end": 23.333
+  },
+  {
+   "word": "billion",
+   "start": 23.454,
+   "end": 23.896
+  },
+  {
+   "word": "takes",
+   "start": 23.936,
+   "end": 24.178
+  },
+  {
+   "word": "thirty-one",
+   "start": 24.278,
+   "end": 24.841
+  },
+  {
+   "word": "years.",
+   "start": 24.901,
+   "end": 25.263
+  },
+  {
+   "word": "So",
+   "start": 25.705,
+   "end": 25.845
+  },
+  {
+   "word": "you",
+   "start": 25.885,
+   "end": 26.025
+  },
+  {
+   "word": "go",
+   "start": 26.065,
+   "end": 26.206
+  },
+  {
+   "word": "big.",
+   "start": 26.326,
+   "end": 26.646
+  },
+  {
+   "word": "A",
+   "start": 26.866,
+   "end": 26.906
+  },
+  {
+   "word": "seventy-five",
+   "start": 27.026,
+   "end": 27.707
+  },
+  {
+   "word": "million",
+   "start": 27.867,
+   "end": 28.227
+  },
+  {
+   "word": "dollar",
+   "start": 28.247,
+   "end": 28.548
+  },
+  {
+   "word": "jet.",
+   "start": 28.588,
+   "end": 28.888
+  },
+  {
+   "word": "A",
+   "start": 29.529,
+   "end": 29.569
+  },
+  {
+   "word": "mansion",
+   "start": 29.649,
+   "end": 30.069
+  },
+  {
+   "word": "with",
+   "start": 30.109,
+   "end": 30.249
+  },
+  {
+   "word": "a",
+   "start": 30.289,
+   "end": 30.329
+  },
+  {
+   "word": "water",
+   "start": 30.409,
+   "end": 30.71
+  },
+  {
+   "word": "slide",
+   "start": 30.75,
+   "end": 30.99
+  },
+  {
+   "word": "from",
+   "start": 31.03,
+   "end": 31.15
+  },
+  {
+   "word": "your",
+   "start": 31.17,
+   "end": 31.31
+  },
+  {
+   "word": "bedroom.",
+   "start": 31.37,
+   "end": 31.811
+  },
+  {
+   "word": "Day",
+   "start": 32.151,
+   "end": 32.351
+  },
+  {
+   "word": "five,",
+   "start": 32.411,
+   "end": 32.812
+  },
+  {
+   "word": "you",
+   "start": 33.132,
+   "end": 33.252
+  },
+  {
+   "word": "read",
+   "start": 33.292,
+   "end": 33.472
+  },
+  {
+   "word": "the",
+   "start": 33.512,
+   "end": 33.592
+  },
+  {
+   "word": "small",
+   "start": 33.653,
+   "end": 33.913
+  },
+  {
+   "word": "print.",
+   "start": 33.973,
+   "end": 34.253
+  },
+  {
+   "word": "Anything",
+   "start": 34.754,
+   "end": 35.094
+  },
+  {
+   "word": "you",
+   "start": 35.134,
+   "end": 35.274
+  },
+  {
+   "word": "still",
+   "start": 35.314,
+   "end": 35.594
+  },
+  {
+   "word": "own",
+   "start": 35.695,
+   "end": 35.855
+  },
+  {
+   "word": "on",
+   "start": 35.935,
+   "end": 35.995
+  },
+  {
+   "word": "day",
+   "start": 36.035,
+   "end": 36.215
+  },
+  {
+   "word": "thirty",
+   "start": 36.275,
+   "end": 36.635
+  },
+  {
+   "word": "counts",
+   "start": 36.956,
+   "end": 37.216
+  },
+  {
+   "word": "as",
+   "start": 37.276,
+   "end": 37.356
+  },
+  {
+   "word": "money",
+   "start": 37.416,
+   "end": 37.616
+  },
+  {
+   "word": "left.",
+   "start": 37.696,
+   "end": 38.017
+  },
+  {
+   "word": "So",
+   "start": 38.459,
+   "end": 38.6
+  },
+  {
+   "word": "on",
+   "start": 38.681,
+   "end": 38.761
+  },
+  {
+   "word": "paper,",
+   "start": 38.821,
+   "end": 39.244
+  },
+  {
+   "word": "you",
+   "start": 39.667,
+   "end": 39.849
+  },
+  {
+   "word": "still",
+   "start": 39.909,
+   "end": 40.171
+  },
+  {
+   "word": "have",
+   "start": 40.211,
+   "end": 40.372
+  },
+  {
+   "word": "a",
+   "start": 40.412,
+   "end": 40.433
+  },
+  {
+   "word": "billion",
+   "start": 40.533,
+   "end": 40.916
+  },
+  {
+   "word": "dollars.",
+   "start": 40.956,
+   "end": 41.399
+  },
+  {
+   "word": "A:",
+   "start": 42.014,
+   "end": 42.175
+  },
+  {
+   "word": "Rocket",
+   "start": 42.556,
+   "end": 42.877
+  },
+  {
+   "word": "seats",
+   "start": 42.897,
+   "end": 43.117
+  },
+  {
+   "word": "to",
+   "start": 43.157,
+   "end": 43.238
+  },
+  {
+   "word": "space",
+   "start": 43.278,
+   "end": 43.579
+  },
+  {
+   "word": "for",
+   "start": 43.639,
+   "end": 43.759
+  },
+  {
+   "word": "your",
+   "start": 43.779,
+   "end": 43.92
+  },
+  {
+   "word": "whole",
+   "start": 44.04,
+   "end": 44.281
+  },
+  {
+   "word": "class.",
+   "start": 44.321,
+   "end": 44.682
+  },
+  {
+   "word": "Gone",
+   "start": 45.023,
+   "end": 45.243
+  },
+  {
+   "word": "in",
+   "start": 45.263,
+   "end": 45.343
+  },
+  {
+   "word": "one",
+   "start": 45.444,
+   "end": 45.564
+  },
+  {
+   "word": "day...",
+   "start": 45.584,
+   "end": 45.865
+  },
+  {
+   "word": "if",
+   "start": 46.246,
+   "end": 46.346
+  },
+  {
+   "word": "the",
+   "start": 46.467,
+   "end": 46.567
+  },
+  {
+   "word": "launch",
+   "start": 46.607,
+   "end": 46.827
+  },
+  {
+   "word": "isn't",
+   "start": 46.868,
+   "end": 47.088
+  },
+  {
+   "word": "delayed.",
+   "start": 47.108,
+   "end": 47.469
+  },
+  {
+   "word": "B:",
+   "start": 47.891,
+   "end": 48.172
+  },
+  {
+   "word": "Throw",
+   "start": 48.453,
+   "end": 48.694
+  },
+  {
+   "word": "the",
+   "start": 48.734,
+   "end": 48.814
+  },
+  {
+   "word": "most",
+   "start": 48.854,
+   "end": 49.055
+  },
+  {
+   "word": "expensive",
+   "start": 49.175,
+   "end": 49.897
+  },
+  {
+   "word": "party",
+   "start": 49.957,
+   "end": 50.258
+  },
+  {
+   "word": "in",
+   "start": 50.338,
+   "end": 50.438
+  },
+  {
+   "word": "history.",
+   "start": 50.559,
+   "end": 51.04
+  },
+  {
+   "word": "Every",
+   "start": 51.401,
+   "end": 51.622
+  },
+  {
+   "word": "night.",
+   "start": 51.662,
+   "end": 51.902
+  },
+  {
+   "word": "For",
+   "start": 52.083,
+   "end": 52.223
+  },
+  {
+   "word": "twenty-five",
+   "start": 52.324,
+   "end": 52.925
+  },
+  {
+   "word": "nights.",
+   "start": 53.006,
+   "end": 53.266
+  },
+  {
+   "word": "Comment",
+   "start": 53.627,
+   "end": 54.008
+  },
+  {
+   "word": "A",
+   "start": 54.209,
+   "end": 54.349
+  },
+  {
+   "word": "or",
+   "start": 54.57,
+   "end": 54.67
+  },
+  {
+   "word": "B.",
+   "start": 54.75,
+   "end": 54.991
+  },
+  {
+   "word": "Because",
+   "start": 55.372,
+   "end": 55.653
+  },
+  {
+   "word": "one",
+   "start": 55.873,
+   "end": 55.974
+  },
+  {
+   "word": "dollar",
+   "start": 56.014,
+   "end": 56.315
+  },
+  {
+   "word": "left...",
+   "start": 56.355,
+   "end": 56.696
+  },
+  {
+   "word": "and",
+   "start": 57.117,
+   "end": 57.217
+  },
+  {
+   "word": "you",
+   "start": 57.257,
+   "end": 57.418
+  },
+  {
+   "word": "lose",
+   "start": 57.458,
+   "end": 57.698
+  },
+  {
+   "word": "it",
+   "start": 57.738,
+   "end": 57.779
+  },
+  {
+   "word": "all.",
+   "start": 57.899,
+   "end": 58.019
+  }
+ ]
+}
