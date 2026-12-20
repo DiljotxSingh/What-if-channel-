@@ -14,3 +14,5 @@ __pycache__/
 *.zip
 public/ep05/music-raw.wav
 out/*.log
+.venv-tools/
+.agents/skills/video-shotcraft/

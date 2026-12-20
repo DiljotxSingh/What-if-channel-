@@ -9,12 +9,17 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/rapier": "^2.2.0",
     "@remotion/captions": "4.0.548",
     "@remotion/cli": "4.0.548",
     "@remotion/media": "4.0.548",
+    "@remotion/three": "^4.0.548",
+    "@types/three": "^0.187.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.548"
+    "remotion": "4.0.548",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.548",

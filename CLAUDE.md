@@ -22,6 +22,12 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
   installed with a `-pb` suffix: /yt-script-pb /yt-seo-pb /yt-shorts-pb /yt-retention-pb /yt-plan-pb.
   /yt-reply, /yt-stats, /yt-retention-pb, /yt-plan-pb and /yt-ideas need the Claude in Chrome connector (signed in to YouTube Studio).
   /yt-thumb makes free frame-grab thumbnails for Studio's Test & compare; the main thumbnail still follows bible §7 (one vidIQ call).
+- Extra skills (Dec 2026, from the "7 free GitHub repos" video): /lemo-opuscar (99 film styles made in code; its setup
+  clones the library to ~/lemo-opuscar), /video-shotcraft (124 Remotion shot recipes + SFX; cloned by setup.sh, not in Git),
+  /pixelfx (244 pixel-art effects; clones github.com/patch-gg/pixelfx when used).
+- Extra libraries: `.venv-tools` has librosa (beat detection) and ManimGL (`xvfb-run -a .venv-tools/bin/manimgl file.py Scene -w`;
+  no LaTeX installed, so use Text not Tex). npm has @remotion/three + @react-three/fiber + @react-three/rapier (3D physics).
+  Blender MCP is NOT installed: it needs the Blender desktop app running on the user's own computer.
 - **whisperX** lives in `.venv-whisperx` (Python 3.12):
   `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
   → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
