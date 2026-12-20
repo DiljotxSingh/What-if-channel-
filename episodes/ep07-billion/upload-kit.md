@@ -5,6 +5,9 @@ with a render of frames 2514–4687 (the bridge + new A/B) of `Short-Billion-1`.
 
 ## YouTube Shorts
 
+**Thumbnail (cover):** `out/thumbnails/thumb7-Billion-Short-vidiq.png` (9:16, one vidIQ call, score 80). Upload it as the Short's
+thumbnail in the YouTube app (Edit → Thumbnail) or Studio; Instagram: set it as the Reel cover.
+
 **Title**
 What If You Got $1 Billion but Had to Spend It in 30 Days? #shorts
 
