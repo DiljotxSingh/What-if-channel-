@@ -726,7 +726,7 @@ const SCENES: [number, React.FC<{ T: number }>][] = [
 
 const SFX: [string, number, number, number?][] = [
   ["heartbeat", 0.0, 0.5, 45],
-  ["jackpot", 1.35, 0.5, 66],
+  ["slot-machine-earshot", 0.05, 0.55],
   ["smash-hit", 1.85, 0.4],
   ["sparkle", 1.9, 0.45],
   ["stamp", 3.65, 0.5],
