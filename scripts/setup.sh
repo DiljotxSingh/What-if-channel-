@@ -33,4 +33,13 @@ if [ ! -d .agents/skills/video-shotcraft ]; then
   git -C .agents/skills/video-shotcraft checkout -q 94b1378
 fi
 
+# Sound skills (Dec 2026): earshot (makes + listens to sounds), real-sfx, real-sound, efectos-de-sonido (Openverse).
+# Base earshot makes sounds; listening needs torch (CPU wheel host download-r2.pytorch.org must be allowed).
+if [ ! -x .venv-tools/bin/earshot ]; then
+  VIRTUAL_ENV="$PWD/.venv-tools" uv pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot@613c867"
+fi
+VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q torch --index-url https://download.pytorch.org/whl/cpu 2>/dev/null \
+  && VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@613c867" \
+  || echo "earshot listening not installed (torch host blocked); making sounds still works"
+
 echo "Setup done. Models for whisperX download on first transcription."

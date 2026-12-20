@@ -28,6 +28,11 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
 - Extra libraries: `.venv-tools` has librosa (beat detection) and ManimGL (`xvfb-run -a .venv-tools/bin/manimgl file.py Scene -w`;
   no LaTeX installed, so use Text not Tex). npm has @remotion/three + @react-three/fiber + @react-three/rapier (3D physics).
   Blender MCP is NOT installed: it needs the Blender desktop app running on the user's own computer.
+- Sound skills (Dec 2026): /earshot (renders a sound from words: `.venv-tools/bin/earshot make "slot machine jackpot"`;
+  listening/judging needs torch, not installed yet), /real-sfx (Clipwing; places real recorded SFX on exact frames;
+  no library configured yet, only its CC0 UI pack), /real-sound (earshot's real-recordings soundtrack workflow),
+  /efectos-de-sonido (Spanish; Openverse API search + Earshot + Real SFX; written for a Mac, so adapt its ~/ paths).
+  Openverse (api.openverse.org) and Freesound (cdn.freesound.org) must be allowed in the environment's network.
 - **whisperX** lives in `.venv-whisperx` (Python 3.12):
   `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
   → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
