@@ -42,4 +42,7 @@ VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q torch --index-url https://downl
   && VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@613c867" \
   || echo "earshot listening not installed (torch host blocked); making sounds still works"
 
+# yt-dlp (video downloader) + graphify (codebase knowledge graph, /graphify skill) in .venv-tools
+VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q yt-dlp "graphifyy==0.9.131"
+
 echo "Setup done. Models for whisperX download on first transcription."

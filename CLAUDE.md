@@ -33,6 +33,11 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
   no library configured yet, only its CC0 UI pack), /real-sound (earshot's real-recordings soundtrack workflow),
   /efectos-de-sonido (Spanish; Openverse API search + Earshot + Real SFX; written for a Mac, so adapt its ~/ paths).
   Openverse (api.openverse.org) and Freesound (cdn.freesound.org) must be allowed in the environment's network.
+- /ffmpeg-skill (kajisho5/ffmpeg-skill 4.40.43, MIT): 41 local FFmpeg tools, `python3 .agents/skills/ffmpeg-skill/scripts/<tool>.py`
+  (probe, cut, join, caption, loudness, export, check, verify...). Stdlib only.
+- /graphify (Graphify-Labs, Apache-2.0): CLI at `.venv-tools/bin/graphify` (turns this repo into a queryable knowledge graph in graphify-out/).
+- yt-dlp: `.venv-tools/bin/yt-dlp`. YouTube needs www.youtube.com allowed; the video streams themselves come from
+  *.googlevideo.com, which an exact-host allowlist can't cover, so full YouTube downloads need unrestricted network.
 - **whisperX** lives in `.venv-whisperx` (Python 3.12):
   `.venv-whisperx/bin/python scripts/transcribe.py <audio> [--model small|medium|large-v3]`
   → `<audio>.words.json` (word start/end in seconds), copied into `public/`.
