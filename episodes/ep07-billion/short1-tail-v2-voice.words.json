@@ -1,0 +1,470 @@
+{
+"source": "ElevenLabs word timings",
+"words": [
+{
+"word": "So",
+"start": 0.596,
+"end": 0.64
+},
+{
+"word": "what",
+"start": 0.88,
+"end": 1.04
+},
+{
+"word": "can",
+"start": 1.12,
+"end": 1.28
+},
+{
+"word": "you",
+"start": 1.4,
+"end": 1.52
+},
+{
+"word": "buy...",
+"start": 1.76,
+"end": 2.2
+},
+{
+"word": "that",
+"start": 2.4,
+"end": 2.48
+},
+{
+"word": "you",
+"start": 2.56,
+"end": 2.72
+},
+{
+"word": "can't",
+"start": 2.8,
+"end": 3.12
+},
+{
+"word": "own?",
+"start": 3.2,
+"end": 3.76
+},
+{
+"word": "You",
+"start": 4.08,
+"end": 4.16
+},
+{
+"word": "look",
+"start": 4.24,
+"end": 4.32
+},
+{
+"word": "at",
+"start": 4.36,
+"end": 4.4
+},
+{
+"word": "the",
+"start": 4.48,
+"end": 4.56
+},
+{
+"word": "calendar",
+"start": 4.8,
+"end": 5.04
+},
+{
+"word": "on",
+"start": 5.12,
+"end": 5.2
+},
+{
+"word": "your",
+"start": 5.28,
+"end": 5.36
+},
+{
+"word": "wall.",
+"start": 5.52,
+"end": 5.96
+},
+{
+"word": "Your",
+"start": 6.45,
+"end": 6.48
+},
+{
+"word": "birthday...",
+"start": 6.96,
+"end": 7.493
+},
+{
+"word": "is",
+"start": 7.547,
+"end": 7.6
+},
+{
+"word": "in",
+"start": 7.72,
+"end": 7.84
+},
+{
+"word": "three",
+"start": 7.92,
+"end": 8.24
+},
+{
+"word": "days.",
+"start": 8.32,
+"end": 9.0
+},
+{
+"word": "Wait.",
+"start": 9.28,
+"end": 9.76
+},
+{
+"word": "The",
+"start": 10.062,
+"end": 10.08
+},
+{
+"word": "most",
+"start": 10.2,
+"end": 10.32
+},
+{
+"word": "expensive",
+"start": 10.4,
+"end": 11.12
+},
+{
+"word": "party",
+"start": 11.28,
+"end": 11.44
+},
+{
+"word": "in",
+"start": 11.52,
+"end": 11.6
+},
+{
+"word": "history.",
+"start": 12.0,
+"end": 12.453
+},
+{
+"word": "And",
+"start": 12.507,
+"end": 12.56
+},
+{
+"word": "then",
+"start": 12.6,
+"end": 12.64
+},
+{
+"word": "again.",
+"start": 12.72,
+"end": 13.211
+},
+{
+"word": "Every",
+"start": 13.28,
+"end": 13.68
+},
+{
+"word": "night.",
+"start": 13.76,
+"end": 14.28
+},
+{
+"word": "Then",
+"start": 14.56,
+"end": 14.72
+},
+{
+"word": "you",
+"start": 14.8,
+"end": 14.88
+},
+{
+"word": "see",
+"start": 14.96,
+"end": 15.04
+},
+{
+"word": "the",
+"start": 15.12,
+"end": 15.2
+},
+{
+"word": "rocket",
+"start": 15.4,
+"end": 15.6
+},
+{
+"word": "you",
+"start": 15.68,
+"end": 15.76
+},
+{
+"word": "drew",
+"start": 15.813,
+"end": 15.92
+},
+{
+"word": "on",
+"start": 15.96,
+"end": 16.0
+},
+{
+"word": "the",
+"start": 16.08,
+"end": 16.16
+},
+{
+"word": "calendar.",
+"start": 16.6,
+"end": 17.067
+},
+{
+"word": "Wait...",
+"start": 17.52,
+"end": 18.16
+},
+{
+"word": "rocket",
+"start": 18.24,
+"end": 18.64
+},
+{
+"word": "seats.",
+"start": 18.72,
+"end": 19.24
+},
+{
+"word": "For",
+"start": 19.497,
+"end": 19.52
+},
+{
+"word": "your",
+"start": 19.64,
+"end": 19.76
+},
+{
+"word": "whole",
+"start": 19.92,
+"end": 20.08
+},
+{
+"word": "class.",
+"start": 20.16,
+"end": 21.053
+},
+{
+"word": "So",
+"start": 21.12,
+"end": 21.28
+},
+{
+"word": "what",
+"start": 21.32,
+"end": 21.36
+},
+{
+"word": "do",
+"start": 21.4,
+"end": 21.44
+},
+{
+"word": "you",
+"start": 21.52,
+"end": 21.6
+},
+{
+"word": "do?",
+"start": 21.68,
+"end": 22.04
+},
+{
+"word": "A:",
+"start": 22.32,
+"end": 22.8
+},
+{
+"word": "Party",
+"start": 23.04,
+"end": 23.28
+},
+{
+"word": "every",
+"start": 23.44,
+"end": 23.6
+},
+{
+"word": "night",
+"start": 23.68,
+"end": 23.92
+},
+{
+"word": "until",
+"start": 24.08,
+"end": 24.24
+},
+{
+"word": "day",
+"start": 24.32,
+"end": 24.56
+},
+{
+"word": "thirty.",
+"start": 24.64,
+"end": 25.2
+},
+{
+"word": "B:",
+"start": 25.48,
+"end": 25.84
+},
+{
+"word": "Rocket",
+"start": 26.0,
+"end": 26.16
+},
+{
+"word": "seats",
+"start": 26.24,
+"end": 26.48
+},
+{
+"word": "for",
+"start": 26.56,
+"end": 26.64
+},
+{
+"word": "your",
+"start": 26.76,
+"end": 26.88
+},
+{
+"word": "whole",
+"start": 26.96,
+"end": 27.2
+},
+{
+"word": "class.",
+"start": 27.28,
+"end": 27.92
+},
+{
+"word": "Gone",
+"start": 27.973,
+"end": 28.08
+},
+{
+"word": "in",
+"start": 28.16,
+"end": 28.32
+},
+{
+"word": "one",
+"start": 28.4,
+"end": 28.56
+},
+{
+"word": "day...",
+"start": 28.64,
+"end": 29.2
+},
+{
+"word": "if",
+"start": 29.333,
+"end": 29.36
+},
+{
+"word": "the",
+"start": 29.44,
+"end": 29.52
+},
+{
+"word": "launch",
+"start": 29.64,
+"end": 29.76
+},
+{
+"word": "isn't",
+"start": 29.84,
+"end": 30.08
+},
+{
+"word": "delayed.",
+"start": 30.24,
+"end": 30.8
+},
+{
+"word": "Comment",
+"start": 31.133,
+"end": 31.2
+},
+{
+"word": "A",
+"start": 31.36,
+"end": 31.6
+},
+{
+"word": "or",
+"start": 31.68,
+"end": 31.76
+},
+{
+"word": "B.",
+"start": 31.92,
+"end": 32.4
+},
+{
+"word": "Because",
+"start": 32.48,
+"end": 32.8
+},
+{
+"word": "one",
+"start": 32.88,
+"end": 32.96
+},
+{
+"word": "dollar",
+"start": 33.12,
+"end": 33.36
+},
+{
+"word": "left...",
+"start": 33.44,
+"end": 34.16
+},
+{
+"word": "and",
+"start": 34.24,
+"end": 34.32
+},
+{
+"word": "you",
+"start": 34.4,
+"end": 34.48
+},
+{
+"word": "lose",
+"start": 34.56,
+"end": 34.72
+},
+{
+"word": "it",
+"start": 34.8,
+"end": 34.88
+},
+{
+"word": "all.",
+"start": 35.0,
+"end": 35.44
+}
+]
+}

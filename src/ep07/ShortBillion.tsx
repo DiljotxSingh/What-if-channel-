@@ -483,48 +483,218 @@ const S10Paper: React.FC<{ T: number }> = ({ T }) => {
   );
 };
 
-/** 41.9 → end: A (top) / B (bottom), then COMMENT A OR B and the loop line. */
+/** 41.9–45.75: "So what can you buy... that you can't own?" — BUY yes, OWN no. */
+const S11Own: React.FC<{ T: number }> = ({ T }) => {
+  const xOwn = interpolate(T, [45.0, 45.25], [0, 1], C);
+  return (
+    <g>
+      <rect width={W} height={H} fill="#1b1233" />
+      <Spot cy={820} r={640} o={0.28} color="190,140,255" />
+      {/* BUY: shopping bag */}
+      <g transform={`translate(300 760) scale(${pop(T, 43.5)})`}>
+        <rect x={-130} y={-110} width={260} height={240} rx={22} fill={GREEN} {...O} strokeWidth={9} />
+        <path d="M -60 -110 Q -60 -200 0 -200 Q 60 -200 60 -110" fill="none" stroke={INK} strokeWidth={14} />
+        <text y={45} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#fff" stroke={INK} strokeWidth={10} paintOrder="stroke">
+          BUY
+        </text>
+      </g>
+      {/* OWN: house with a red X */}
+      <g transform={`translate(780 760) scale(${pop(T, 44.6)})`}>
+        <rect x={-120} y={-80} width={240} height={200} fill="#fff4dc" {...O} strokeWidth={9} />
+        <path d="M -150 -70 L 0 -200 L 150 -70 Z" fill="#c9584a" {...O} strokeWidth={9} />
+        <text y={70} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={60} fill={INK}>
+          OWN
+        </text>
+        {xOwn > 0 && (
+          <g stroke={RED} strokeWidth={30} strokeLinecap="round">
+            <path d={`M -150 -200 L ${-150 + 300 * xOwn} ${-200 + 330 * xOwn}`} />
+            {xOwn > 0.5 && <path d={`M 150 -200 L ${150 - 300 * (xOwn - 0.5) * 2} ${-200 + 330 * (xOwn - 0.5) * 2}`} />}
+          </g>
+        )}
+      </g>
+      <Label x={540} y={470} T={T} at={42.4} text="WHAT CAN YOU BUY..." size={74} color="#fff" />
+      <Label x={540} y={1150} T={T} at={45.0} text="...BUT NOT OWN?" size={92} color={GOLD} hit />
+      <g transform="translate(540 1700)">
+        <Kid x={0} y={0} s={0.78} expr="curious" look={[0, -1]} headTilt={Math.sin(T * 2) * 4} />
+      </g>
+    </g>
+  );
+};
+
+/** wall calendar: days 1–5 crossed, optional birthday circle on day 8 and the crayon rocket on day 22 */
+const WallCal: React.FC<{ T: number; x: number; y: number; s?: number; bday?: number; rocketGlow?: number }> = ({ T, x, y, s = 1, bday = 0, rocketGlow = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <rect x={-400} y={-330} width={800} height={700} rx={24} fill="#fffaf0" {...O} strokeWidth={10} />
+    <rect x={-400} y={-330} width={800} height={120} rx={24} fill={RED} {...O} strokeWidth={10} />
+    <text y={-245} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={66} fill="#fff">
+      30 DAYS
+    </text>
+    {Array.from({ length: 30 }).map((_, i) => {
+      const cx = -342 + (i % 7) * 114;
+      const cy = -150 + Math.floor(i / 7) * 112;
+      const d = i + 1;
+      return (
+        <g key={i}>
+          <rect x={cx - 52} y={cy - 50} width={104} height={100} rx={10} fill={d === 8 && bday > 0 ? "#ffe8a3" : "#fff"} stroke="#d9cbb0" strokeWidth={4} />
+          <text x={cx - 40} y={cy - 18} fontFamily={font} fontWeight={800} fontSize={28} fill="#7a6a55">
+            {d}
+          </text>
+          {d <= 5 && <path d={`M ${cx - 36} ${cy - 34} L ${cx + 36} ${cy + 38} M ${cx + 36} ${cy - 34} L ${cx - 36} ${cy + 38}`} stroke={RED} strokeWidth={9} strokeLinecap="round" opacity={0.8} />}
+        </g>
+      );
+    })}
+    {/* birthday: cake + red circle drawn on day 8 */}
+    {bday > 0 && (
+      <g transform="translate(-342 -38)">
+        <g transform={`scale(${Math.min(1, bday * 1.6)})`}>
+          <rect x={-30} y={-6} width={60} height={34} rx={6} fill="#ff9ac8" {...O} strokeWidth={4} />
+          <path d="M 0 -6 V -26" stroke={INK} strokeWidth={4} />
+          <circle cy={-32} r={7} fill="#ffb020" />
+        </g>
+        <path d="M 62 0 A 62 56 0 1 1 61 -8" fill="none" stroke={RED} strokeWidth={9} strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - bday} />
+      </g>
+    )}
+    {/* kid's crayon rocket on day 22 */}
+    <g transform={`translate(0 298) scale(${1 + rocketGlow * 0.25})`}>
+      {rocketGlow > 0 && <circle r={70} fill={GOLD} opacity={0.35 * rocketGlow + 0.1 * Math.sin(T * 10) * rocketGlow} />}
+      <path d="M -14 26 V -24 Q 0 -54 14 -24 V 26 Z M -14 10 L -28 30 L -14 26 Z M 14 10 L 28 30 L 14 26 Z" fill="none" stroke="#3b6fd8" strokeWidth={6} strokeLinejoin="round" />
+      <path d="M -8 30 L 0 46 L 8 30" fill="none" stroke="#ff7a1a" strokeWidth={6} />
+    </g>
+  </g>
+);
+
+/** 45.75–51.0: the calendar on your wall — birthday in three days. */
+const S12Calendar: React.FC<{ T: number }> = ({ T }) => (
+  <g>
+    <rect width={W} height={H} fill="#f3d9b1" />
+    <rect y={1480} width={W} height={440} fill="#b9825a" />
+    <WallCal T={T} x={540} y={800} bday={interpolate(T, [48.7, 49.4], [0, 1], C)} />
+    <Label x={540} y={1260} T={T} at={49.7} text="IN 3 DAYS!" size={100} color={GOLD} hit />
+    <g transform="translate(910 1530)">
+      <Kid x={0} y={0} s={0.55} expr={T > 48.7 ? "surprised" : "curious"} look={[-0.6, -1]} />
+    </g>
+  </g>
+);
+
+/** 51.0–56.2: the most expensive party in history... and again... every night. */
+const S13Party: React.FC<{ T: number }> = ({ T }) => {
+  const nights = Math.max(0, Math.min(23, Math.floor(interpolate(T, [54.4, 55.9], [0, 23], C))));
+  return (
+    <g>
+      <rect width={W} height={H} fill="#170a26" />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <path key={i} d={`M 540 520 L ${100 + i * 220 + Math.sin(T * 2.4 + i) * 120} 1920 L ${200 + i * 220 + Math.sin(T * 2.4 + i) * 120} 1920 Z`} fill={["#ff5aa0", "#5ad1ff", "#ffe15a", "#9dff5a", "#c47bff"][i]} opacity={0.2} />
+      ))}
+      <g transform={`translate(540 520) rotate(${T * 50}) scale(${pop(T, 51.1)})`}>
+        <circle r={110} fill="#cfd6e4" {...O} strokeWidth={8} />
+        {Array.from({ length: 12 }).map((_, i) => (
+          <rect key={i} x={-90 + (i % 4) * 46} y={-70 + Math.floor(i / 4) * 50} width={38} height={38} fill="#fff" opacity={0.4 + 0.6 * Math.abs(Math.sin(T * 9 + i))} />
+        ))}
+      </g>
+      <Burst x={540} y={560} at={51.9 * 30} n={40} spread={700} life={70} />
+      <Label x={540} y={840} T={T} at={51.0} out={51.85} text="WAIT." size={150} color={RED} hit />
+      <Label x={540} y={800} T={T} at={51.9} text="THE MOST EXPENSIVE" size={74} color="#fff" />
+      <Label x={540} y={910} T={T} at={53.1} text="PARTY IN HISTORY" size={92} color="#ff9ad5" hit />
+      {/* calendar strip: party stamps on nights 8–30 */}
+      {T >= 54.4 && (
+        <g transform="translate(540 1060)">
+          <rect x={-500} y={-60} width={1000} height={170} rx={20} fill="#2a1240" stroke="#c47bff" strokeWidth={6} />
+          {Array.from({ length: 23 }).map((_, i) => (
+            <g key={i} transform={`translate(${-470 + (i % 12) * 85} ${-18 + Math.floor(i / 12) * 80}) scale(${i < nights ? 1 : 0.6})`}>
+              <rect x={-34} y={-30} width={68} height={62} rx={8} fill={i < nights ? "#ff5aa0" : "#3a2356"} />
+              <text y={12} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={30} fill="#fff">
+                {i < nights ? "★" : i + 8}
+              </text>
+            </g>
+          ))}
+        </g>
+      )}
+      <Label x={540} y={1300} T={T} at={54.4} text="AND AGAIN..." size={70} color={YEL} />
+      <Label x={540} y={1410} T={T} at={55.1} text="EVERY NIGHT!" size={100} color={GOLD} hit />
+      <g transform={`translate(540 ${1880 - Math.abs(Math.sin(T * 6)) * 40})`}>
+        <Kid x={0} y={0} s={0.62} expr="happy" leftHand={[-130, -360]} rightHand={[130, -360]} />
+      </g>
+    </g>
+  );
+};
+
+/** 56.2–62.85: the rocket you drew on the calendar → rocket seats for your whole class. */
+const S14Rocket: React.FC<{ T: number }> = ({ T }) => {
+  const live = interpolate(T, [59.9, 60.6], [0, 1], C);
+  const flame = 0.7 + 0.3 * Math.sin(T * 40);
+  return (
+    <g>
+      <rect width={W} height={H} fill={live > 0 ? "#0d1430" : "#f3d9b1"} />
+      {live > 0 &&
+        Array.from({ length: 40 }).map((_, i) => <circle key={i} cx={rnd(i) * W} cy={rnd(i + 11) * 1500} r={2 + rnd(i + 4) * 4} fill="#fff" opacity={0.7 * live} />)}
+      {live < 1 && (
+        <g opacity={1 - live}>
+          <WallCal T={T} x={540} y={760} bday={1} rocketGlow={interpolate(T, [57.1, 57.6], [0, 1], C)} />
+          <Label x={540} y={1250} T={T} at={57.2} text="YOUR ROCKET DRAWING" size={64} color="#3b6fd8" />
+        </g>
+      )}
+      {live > 0 && (
+        <g transform={`translate(540 ${1080 - (T > 61.3 ? 0 : 0)}) scale(${live * 1.6})`}>
+          <path d={`M -30 40 L 0 ${40 + 120 * flame} L 30 40 Z`} fill="#ffb020" {...O} strokeWidth={5} />
+          <path d="M -60 40 V -250 Q 0 -390 60 -250 V 40 Z" fill="#eef2fa" {...O} strokeWidth={8} />
+          <circle cy={-180} r={32} fill="#7fd8ff" {...O} strokeWidth={6} />
+          <path d="M -60 -30 L -120 50 L -60 40 Z M 60 -30 L 120 50 L 60 40 Z" fill={RED} {...O} strokeWidth={6} />
+        </g>
+      )}
+      <Label x={540} y={430} T={T} at={59.3} text="WAIT..." size={110} color={GOLD} hit />
+      <Label x={540} y={560} T={T} at={60.0} text="ROCKET SEATS!" size={96} color="#fff" hit />
+      {T >= 61.3 && (
+        <g>
+          {Array.from({ length: 10 }).map((_, i) => (
+            <g key={i} transform={`translate(${110 + i * 96} 1600) scale(${pop(T, 61.3 + i * 0.05, 0.25)})`}>
+              <rect x={-38} y={-20} width={76} height={90} rx={14} fill="#4f7fbf" {...O} strokeWidth={5} />
+              <circle cy={-46} r={30} fill={["#f2c9a0", "#c98d62", "#8a5a3c", "#f6d5b5"][i % 4]} {...O} strokeWidth={5} />
+            </g>
+          ))}
+          <Label x={540} y={1800} T={T} at={61.6} text="YOUR WHOLE CLASS" size={80} color={GOLD} hit />
+        </g>
+      )}
+    </g>
+  );
+};
+
+/** 62.85 → 74.2: "So what do you do?" A = party (top) / B = rocket (bottom), then COMMENT A OR B. */
 const Choice: React.FC<{ T: number }> = ({ T }) => {
-  const pa = pop(T, 41.95, 0.35);
-  const pb = pop(T, 47.85, 0.35);
-  const focusA = T < 47.85;
-  const focusB = T >= 47.85 && T < 53.55;
-  const both = T >= 53.55;
+  const pa = pop(T, 64.1, 0.35);
+  const pb = pop(T, 67.25, 0.35);
+  const focusA = T >= 64.1 && T < 67.25;
+  const focusB = T >= 67.25 && T < 72.9;
+  const both = T >= 72.9;
   const pulse = both ? 1 + 0.025 * Math.sin(T * 8) : 1;
   const flame = 0.7 + 0.3 * Math.sin(T * 40);
-  const delayed = T > 46.6;
   return (
     <g>
       <rect width={W} height={H} fill="#0d0b1e" />
-      {/* A — rocket */}
+      {T < 64.1 && <Label x={540} y={960} T={T} at={62.92} text="SO WHAT DO YOU DO?" size={84} color="#fff" hit />}
+      {/* A — party */}
       <g transform={`translate(540 640) scale(${pa * pulse}) translate(-540 -640)`} opacity={focusB ? 0.4 : 1}>
-        <rect x={30} y={330} width={1020} height={600} rx={40} fill="#14204a" {...O} strokeWidth={10} />
-        {Array.from({ length: 30 }).map((_, i) => (
-          <circle key={i} cx={60 + rnd(i) * 960} cy={350 + rnd(i + 8) * 560} r={2 + rnd(i + 3) * 3} fill="#fff" opacity={0.6} />
+        <rect x={30} y={330} width={1020} height={600} rx={40} fill="#2a0f3a" {...O} strokeWidth={10} />
+        {[0, 1, 2, 3].map((i) => (
+          <path key={i} d={`M 300 450 L ${120 + i * 120 + Math.sin(T * 3 + i) * 60} 930 L ${200 + i * 120 + Math.sin(T * 3 + i) * 60} 930 Z`} fill={["#ff5aa0", "#5ad1ff", "#ffe15a", "#9dff5a"][i]} opacity={0.25} />
         ))}
-        <rect x={30} y={330} width={1020} height={110} rx={40} fill="#4f7fbf" {...O} strokeWidth={10} />
+        <rect x={30} y={330} width={1020} height={110} rx={40} fill="#c040c0" {...O} strokeWidth={10} />
         <text x={540} y={412} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={70} fill="#fff" stroke={INK} strokeWidth={12} paintOrder="stroke">
-          A · SPACE TRIP
+          A · MEGA PARTY
         </text>
-        {/* rocket */}
-        <g transform={`translate(270 ${860 - (T > 44.9 && T < 46.5 ? (T - 44.9) * 60 : 0)})`}>
-          {T > 44.9 && <path d={`M -40 30 L 0 ${30 + 140 * flame} L 40 30 Z`} fill="#ffb020" {...O} strokeWidth={5} />}
-          <path d="M -60 30 V -260 Q 0 -400 60 -260 V 30 Z" fill="#eef2fa" {...O} strokeWidth={8} />
-          <circle cy={-190} r={34} fill="#7fd8ff" {...O} strokeWidth={6} />
-          <path d="M -60 -40 L -120 40 L -60 30 Z M 60 -40 L 120 40 L 60 30 Z" fill={RED} {...O} strokeWidth={6} />
+        <g transform={`translate(300 540) rotate(${T * 40})`}>
+          <circle r={70} fill="#cfd6e4" {...O} strokeWidth={6} />
+          {Array.from({ length: 8 }).map((_, i) => (
+            <rect key={i} x={-60 + (i % 4) * 30} y={-40 + Math.floor(i / 4) * 40} width={24} height={24} fill="#fff" opacity={0.5 + 0.5 * Math.sin(T * 10 + i)} />
+          ))}
         </g>
-        {delayed && (
-          <g transform={`translate(270 640) rotate(-10) scale(${slam(T, 46.6)})`}>
-            <rect x={-190} y={-50} width={380} height={100} rx={12} fill="rgba(255,255,255,0.9)" stroke={RED} strokeWidth={10} />
-            <text y={22} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={60} fill={RED}>
-              DELAYED?
-            </text>
-          </g>
-        )}
+        <g transform={`translate(300 ${900 - Math.abs(Math.sin(T * 6)) * 30})`}>
+          <Kid x={0} y={0} s={0.42} expr="happy" leftHand={[-120, -330]} rightHand={[120, -330]} />
+        </g>
+        {T > 64.1 && <Burst x={300} y={560} at={64.15 * 30} n={30} spread={500} life={60} />}
         {[
-          [42.5, "WHOLE CLASS", "#cfe2ff"],
-          [44.9, "GONE IN 1 DAY", "#9ef0a0"],
-          [46.2, "IF IT LAUNCHES", "#ff8a7a"],
+          [64.84, "EVERY NIGHT", "#ffd0f0"],
+          [66.12, "UNTIL DAY 30", "#ffe15a"],
+          [66.6, "23 PARTIES", "#9ef0a0"],
         ].map(([at, txt, col], i) =>
           T >= (at as number) ? (
             <g key={i} transform={`translate(500 ${600 + i * 90}) scale(${pop(T, at as number, 0.25)})`}>
@@ -535,32 +705,34 @@ const Choice: React.FC<{ T: number }> = ({ T }) => {
           ) : null,
         )}
       </g>
-      {/* B — party */}
-      <g transform={`translate(540 1270) scale(${pb * pulse}) translate(-540 -1270)`} opacity={focusA && T >= 41.95 ? 0.4 : 1}>
-        <rect x={30} y={970} width={1020} height={600} rx={40} fill="#2a0f3a" {...O} strokeWidth={10} />
-        {T > 47.85 &&
-          [0, 1, 2, 3].map((i) => (
-            <path key={i} d={`M 300 1090 L ${120 + i * 120 + Math.sin(T * 3 + i) * 60} 1570 L ${200 + i * 120 + Math.sin(T * 3 + i) * 60} 1570 Z`} fill={["#ff5aa0", "#5ad1ff", "#ffe15a", "#9dff5a"][i]} opacity={0.25} />
-          ))}
-        <rect x={30} y={970} width={1020} height={110} rx={40} fill="#c040c0" {...O} strokeWidth={10} />
+      {/* B — rocket */}
+      <g transform={`translate(540 1270) scale(${pb * pulse}) translate(-540 -1270)`} opacity={focusA ? 0.4 : 1}>
+        <rect x={30} y={970} width={1020} height={600} rx={40} fill="#14204a" {...O} strokeWidth={10} />
+        {Array.from({ length: 30 }).map((_, i) => (
+          <circle key={i} cx={60 + rnd(i) * 960} cy={990 + rnd(i + 8) * 560} r={2 + rnd(i + 3) * 3} fill="#fff" opacity={0.6} />
+        ))}
+        <rect x={30} y={970} width={1020} height={110} rx={40} fill="#4f7fbf" {...O} strokeWidth={10} />
         <text x={540} y={1052} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={70} fill="#fff" stroke={INK} strokeWidth={12} paintOrder="stroke">
-          B · MEGA PARTY
+          B · SPACE TRIP
         </text>
-        {/* disco ball */}
-        <g transform={`translate(300 1180) rotate(${T * 40})`}>
-          <circle r={70} fill="#cfd6e4" {...O} strokeWidth={6} />
-          {Array.from({ length: 8 }).map((_, i) => (
-            <rect key={i} x={-60 + (i % 4) * 30} y={-40 + Math.floor(i / 4) * 40} width={24} height={24} fill="#fff" opacity={0.5 + 0.5 * Math.sin(T * 10 + i)} />
-          ))}
+        <g transform={`translate(270 ${1500 - (T > 69.8 && T < 71.6 ? (T - 69.8) * 60 : T >= 71.6 ? 108 : 0)})`}>
+          {T > 69.8 && T < 71.6 && <path d={`M -40 30 L 0 ${30 + 140 * flame} L 40 30 Z`} fill="#ffb020" {...O} strokeWidth={5} />}
+          <path d="M -60 30 V -260 Q 0 -400 60 -260 V 30 Z" fill="#eef2fa" {...O} strokeWidth={8} />
+          <circle cy={-190} r={34} fill="#7fd8ff" {...O} strokeWidth={6} />
+          <path d="M -60 -40 L -120 40 L -60 30 Z M 60 -40 L 120 40 L 60 30 Z" fill={RED} {...O} strokeWidth={6} />
         </g>
-        <g transform={`translate(300 ${1540 - Math.abs(Math.sin(T * 6)) * 30})`}>
-          <Kid x={0} y={0} s={0.42} expr="happy" leftHand={[-120, -330]} rightHand={[120, -330]} />
-        </g>
-        {T > 47.85 && <Burst x={300} y={1200} at={47.9 * 30} n={30} spread={500} life={60} />}
+        {T > 72.0 && (
+          <g transform={`translate(270 1280) rotate(-10) scale(${slam(T, 72.0)})`}>
+            <rect x={-190} y={-50} width={380} height={100} rx={12} fill="rgba(255,255,255,0.9)" stroke={RED} strokeWidth={10} />
+            <text y={22} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={60} fill={RED}>
+              DELAYED?
+            </text>
+          </g>
+        )}
         {[
-          [48.4, "EVERY NIGHT", "#ffd0f0"],
-          [52.0, "25 NIGHTS", "#ffe15a"],
-          [52.5, "NO SLEEP", "#ff8a7a"],
+          [68.76, "WHOLE CLASS", "#cfe2ff"],
+          [69.78, "GONE IN 1 DAY", "#9ef0a0"],
+          [71.14, "IF IT LAUNCHES", "#ff8a7a"],
         ].map(([at, txt, col], i) =>
           T >= (at as number) ? (
             <g key={i} transform={`translate(500 ${1240 + i * 90}) scale(${pop(T, at as number, 0.25)})`}>
@@ -572,7 +744,7 @@ const Choice: React.FC<{ T: number }> = ({ T }) => {
         )}
       </g>
       {both && (
-        <g transform={`translate(540 1690) scale(${pop(T, 53.55) * pulse})`}>
+        <g transform={`translate(540 1690) scale(${pop(T, 72.94) * pulse})`}>
           <rect x={-450} y={-70} width={900} height={140} rx={70} fill={YEL} {...O} strokeWidth={10} />
           <text y={26} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={76} fill={INK}>
             COMMENT A OR B
@@ -583,18 +755,18 @@ const Choice: React.FC<{ T: number }> = ({ T }) => {
   );
 };
 
-/** 55.3 → end: the loop line goes back to black + the $1 bill, like the opening. */
+/** 74.2 → end: the loop line goes back to black + the $1 bill, like the opening. */
 const S12Loop: React.FC<{ T: number }> = ({ T }) => (
   <g>
     <rect width={W} height={H} fill="#040409" />
     <Spot cy={960} r={500} o={0.25} />
-    <g transform={`translate(540 ${960 + Math.sin(T * 2.5) * 16}) rotate(${Math.sin(T * 1.7) * 6}) scale(${pop(T, 55.4, 0.4)})`}>
+    <g transform={`translate(540 ${960 + Math.sin(T * 2.5) * 16}) rotate(${Math.sin(T * 1.7) * 6}) scale(${pop(T, 74.3, 0.4)})`}>
       <rect x={-200} y={-90} width={400} height={180} rx={14} fill="#9ed39a" {...O} strokeWidth={9} />
       <text y={32} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={100} fill="#2e6a3a">
         $1
       </text>
     </g>
-    <Label x={540} y={1260} T={T} at={57.4} text="YOU LOSE IT ALL" size={100} color={RED} hit />
+    <Label x={540} y={1260} T={T} at={76.36} text="YOU LOSE IT ALL" size={100} color={RED} hit />
   </g>
 );
 
@@ -626,7 +798,7 @@ const Header: React.FC<{ T: number }> = ({ T }) => {
   }
   let d = 0;
   for (const [t, v] of DAY_KEYS) if (T >= t) d = v;
-  const show = T >= 1.85 && T < 55.3;
+  const show = T >= 1.85 && T < 74.2;
   const red = T >= 39.6 && T < 41.9;
   return (
     <g>
@@ -663,7 +835,7 @@ const Header: React.FC<{ T: number }> = ({ T }) => {
 };
 
 const Captions: React.FC<{ T: number }> = ({ T }) => {
-  if (T >= 41.9 && T < 55.3) return null; // the A/B cards carry their own words
+  if (T >= 41.9 && T < 74.2 && !(T >= 45.75 && T < 51.0)) return null; // bridge labels + A/B cards carry their own words // the A/B cards carry their own words
   const groups: number[][] = [];
   let g: number[] = [];
   WORDS7.forEach(([w], i) => {
@@ -720,8 +892,12 @@ const SCENES: [number, React.FC<{ T: number }>][] = [
   [29.45, S8Mansion],
   [32.1, S9Print],
   [38.4, S10Paper],
-  [41.9, Choice],
-  [55.3, S12Loop],
+  [41.9, S11Own],
+  [45.75, S12Calendar],
+  [51.0, S13Party],
+  [56.2, S14Rocket],
+  [62.85, Choice],
+  [74.2, S12Loop],
 ];
 
 const SFX: [string, number, number, number?][] = [
@@ -752,14 +928,31 @@ const SFX: [string, number, number, number?][] = [
   ["low-boom", 34.7, 0.6],
   ["reverse-suck", 38.6, 0.5],
   ["smash-hit", 40.6, 0.45],
-  ["text-pop", 41.95, 0.6],
-  ["engine-rev", 44.9, 0.35, 45],
-  ["buzz-wrong", 46.6, 0.35],
-  ["text-pop", 47.85, 0.6],
-  ["crowd-cheer", 48.0, 0.3, 120],
-  ["ding", 53.55, 0.5],
-  ["heartbeat", 55.3, 0.5, 60],
-  ["sub-drop", 57.4, 0.55],
+  ["text-pop", 42.4, 0.4],
+  ["ding", 43.5, 0.35],
+  ["buzz-wrong", 45.0, 0.35],
+  ["whoosh", 45.75, 0.3],
+  ["pen-scratch", 48.7, 0.5],
+  ["stamp", 49.7, 0.45],
+  ["smash-hit", 51.0, 0.5],
+  ["crowd-cheer", 51.9, 0.3, 150],
+  ["sparkle", 53.1, 0.4],
+  ["stamp", 54.4, 0.35],
+  ["stamp", 55.1, 0.45],
+  ["whoosh", 56.2, 0.3],
+  ["shimmer", 57.2, 0.4],
+  ["tension-riser", 59.3, 0.3, 40],
+  ["engine-rev", 59.95, 0.4, 50],
+  ["text-pop", 61.3, 0.4],
+  ["low-boom", 62.92, 0.5],
+  ["text-pop", 64.1, 0.6],
+  ["crowd-cheer", 64.3, 0.25, 110],
+  ["text-pop", 67.25, 0.6],
+  ["engine-rev", 69.8, 0.35, 45],
+  ["buzz-wrong", 72.0, 0.35],
+  ["ding", 72.94, 0.5],
+  ["heartbeat", 74.2, 0.5, 60],
+  ["sub-drop", 76.36, 0.55],
 ];
 
 export const ShortBillion: React.FC = () => {
@@ -782,8 +975,8 @@ export const ShortBillion: React.FC = () => {
       {SFX.map(([n, at, v, d], i) => (
         <Sfx key={i} name={n} at={at * 30} vol={v} dur={d} />
       ))}
-      <Audio name="Voice" src={staticFile("ep07/short1-voice.mp3")} />
-      <Audio name="Music" src={staticFile("ep07/short1-music.wav")} />
+      <Audio name="Voice" src={staticFile("ep07/short1v2-voice.mp3")} />
+      <Audio name="Music" src={staticFile("ep07/short1v2-music.wav")} />
     </AbsoluteFill>
   );
 };
