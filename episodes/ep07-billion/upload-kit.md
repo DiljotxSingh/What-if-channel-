@@ -1,6 +1,7 @@
 # Ep 7 Short: upload kit
 
-File: `out/Short-Billion-1.mp4` (59 s, 1080×1920, 60 fps, −14.1 LUFS). Re-render: `Short-Billion-1`.
+File: `out/Short-Billion-1-v2.mp4` (78 s, 1080×1920, 60 fps, −14.3 LUFS), made by joining v1's first 41.9 s (frames 0–2513)
+with a render of frames 2514–4687 (the bridge + new A/B) of `Short-Billion-1`. v1 (59 s, no bridge): `out/Short-Billion-1.mp4`.
 
 ## YouTube Shorts
 
@@ -11,21 +12,21 @@ What If You Got $1 Billion but Had to Spend It in 30 Days? #shorts
 You get one billion dollars. The catch: spend every cent in 30 days. One dollar left and you lose it all.
 That's $33 million a day... and then you read the small print.
 
-A: Rocket seats to space for your whole class
-B: The most expensive party in history, 25 nights in a row
+A: Throw the most expensive party in history, every night until day 30
+B: Rocket seats to space for your whole class
 
 Which one saves the billion? Comment A or B 👇
 
 #whatif #shorts #billionaire #money #wouldyourather
 
 **Pinned comment**
-A rocket can get delayed... a party can't. But 25 nights of partying is a LOT of money to burn. A or B? 👇
+A party every night until day 30... or one rocket launch that might get delayed? A or B? 👇
 
 ## Instagram Reel caption
 
 $1,000,000,000. 30 days. One dollar left and you lose it all 💸
-A: rocket seats to space for your whole class 🚀
-B: the most expensive party in history, every night for 25 nights 🪩
+A: the most expensive party in history, every night until day 30 🪩
+B: rocket seats to space for your whole class 🚀
 Comment A or B 👇
 
 #whatif #billionaire #money #wouldyourather #reels
