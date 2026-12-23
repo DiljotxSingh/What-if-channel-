@@ -1,4 +1,4 @@
-[loud, deep, suspenseful, slow] It's the launch day. [slow, loud, tense] Sixteen kids... in silver suits. [loud, ominous, building suspense] The countdown hits ten... [long pause] [low, loud, dramatic] and stops. [loud, deep, heavy] Delayed.
+[epic movie trailer narrator, full voice, mysterious, calm] It's the launch day. [awestruck, slow] Sixteen kids... in silver suits. [rising tension, holding breath] The countdown hits ten... [long pause] [stunned, disbelief] and stops. [suspenseful, ominous, full voice] Delayed.
 
 [casual, warm, a little playful] Okay. Back up. [grinning] You voted B.
 [excited, fast] A billion dollars. Thirty days. And you just bought rocket seats for your whole class.
