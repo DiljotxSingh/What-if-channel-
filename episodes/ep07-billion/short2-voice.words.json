@@ -1,857 +1,857 @@
 [
 {
 "word": "It's",
-"start": 0.153,
-"end": 0.24
+"start": 0.16,
+"end": 0.48
 },
 {
 "word": "the",
-"start": 0.32,
-"end": 0.4
+"start": 0.56,
+"end": 0.64
 },
 {
 "word": "launch",
-"start": 0.48,
-"end": 0.8
+"start": 0.8,
+"end": 1.2
 },
 {
 "word": "day.",
-"start": 0.88,
-"end": 1.44
+"start": 1.28,
+"end": 1.72
 },
 {
 "word": "Sixteen",
-"start": 1.76,
-"end": 2.16
+"start": 2.48,
+"end": 3.12
 },
 {
 "word": "kids",
-"start": 2.32,
-"end": 2.48
+"start": 3.2,
+"end": 3.88
 },
 {
 "word": "in",
-"start": 2.56,
-"end": 2.72
+"start": 4.08,
+"end": 4.32
 },
 {
 "word": "silver",
-"start": 2.8,
-"end": 3.04
-},
-{
-"word": "suits.",
-"start": 3.2,
-"end": 3.76
-},
-{
-"word": "The",
-"start": 3.993,
-"end": 4.0
-},
-{
-"word": "countdown",
-"start": 4.08,
-"end": 4.48
-},
-{
-"word": "hits",
-"start": 4.6,
+"start": 4.4,
 "end": 4.72
 },
 {
+"word": "suits.",
+"start": 4.88,
+"end": 5.6
+},
+{
+"word": "The",
+"start": 5.99,
+"end": 6.0
+},
+{
+"word": "countdown",
+"start": 6.08,
+"end": 6.56
+},
+{
+"word": "hits",
+"start": 6.64,
+"end": 6.88
+},
+{
 "word": "ten...",
-"start": 4.8,
-"end": 5.36
+"start": 6.96,
+"end": 7.52
 },
 {
 "word": "and",
-"start": 5.818,
-"end": 5.84
+"start": 8.507,
+"end": 8.56
 },
 {
 "word": "stops.",
-"start": 5.92,
-"end": 6.68
+"start": 8.72,
+"end": 9.56
 },
 {
 "word": "Delayed.",
-"start": 7.384,
-"end": 7.76
+"start": 9.92,
+"end": 11.04
 },
 {
 "word": "Okay.",
-"start": 8.573,
-"end": 8.974
+"start": 11.743,
+"end": 12.144
 },
 {
 "word": "Back",
-"start": 9.454,
-"end": 9.714
+"start": 12.624,
+"end": 12.884
 },
 {
 "word": "up.",
-"start": 9.794,
-"end": 9.914
+"start": 12.964,
+"end": 13.084
 },
 {
 "word": "You",
-"start": 10.274,
-"end": 10.494
+"start": 13.444,
+"end": 13.664
 },
 {
 "word": "voted",
-"start": 10.534,
-"end": 10.854
+"start": 13.704,
+"end": 14.024
 },
 {
 "word": "B.",
-"start": 10.994,
-"end": 11.314
+"start": 14.164,
+"end": 14.484
 },
 {
 "word": "A",
-"start": 11.734,
-"end": 11.794
+"start": 14.904,
+"end": 14.964
 },
 {
 "word": "billion",
-"start": 11.914,
-"end": 12.334
+"start": 15.084,
+"end": 15.504
 },
 {
 "word": "dollars.",
-"start": 12.375,
-"end": 12.775
+"start": 15.545,
+"end": 15.945
 },
 {
 "word": "Thirty",
-"start": 13.015,
-"end": 13.295
+"start": 16.185,
+"end": 16.465
 },
 {
 "word": "days.",
-"start": 13.335,
-"end": 13.635
+"start": 16.505,
+"end": 16.805
 },
 {
 "word": "And",
-"start": 13.915,
-"end": 14.015
+"start": 17.085,
+"end": 17.185
 },
 {
 "word": "you",
-"start": 14.055,
-"end": 14.195
+"start": 17.225,
+"end": 17.365
 },
 {
 "word": "just",
-"start": 14.215,
-"end": 14.355
+"start": 17.385,
+"end": 17.525
 },
 {
 "word": "bought",
-"start": 14.395,
-"end": 14.575
+"start": 17.565,
+"end": 17.745
 },
 {
 "word": "rocket",
-"start": 14.655,
-"end": 14.975
+"start": 17.825,
+"end": 18.145
 },
 {
 "word": "seats",
-"start": 14.995,
-"end": 15.215
+"start": 18.165,
+"end": 18.385
 },
 {
 "word": "for",
-"start": 15.255,
-"end": 15.375
+"start": 18.425,
+"end": 18.545
 },
 {
 "word": "your",
-"start": 15.415,
-"end": 15.555
+"start": 18.585,
+"end": 18.725
 },
 {
 "word": "whole",
-"start": 15.655,
-"end": 15.896
+"start": 18.825,
+"end": 19.066
 },
 {
 "word": "class.",
-"start": 15.976,
-"end": 16.376
+"start": 19.146,
+"end": 19.546
 },
 {
 "word": "Fifty-five",
-"start": 16.856,
-"end": 17.716
+"start": 20.026,
+"end": 20.886
 },
 {
 "word": "million",
-"start": 17.976,
-"end": 18.436
+"start": 21.146,
+"end": 21.606
 },
 {
 "word": "dollars.",
-"start": 18.516,
-"end": 18.976
+"start": 21.686,
+"end": 22.146
 },
 {
 "word": "Each.",
-"start": 19.517,
-"end": 19.797
+"start": 22.687,
+"end": 22.967
 },
 {
 "word": "That's",
-"start": 20.277,
-"end": 20.577
+"start": 23.447,
+"end": 23.747
 },
 {
 "word": "roughly",
-"start": 20.697,
-"end": 20.997
+"start": 23.867,
+"end": 24.167
 },
 {
 "word": "the",
-"start": 21.057,
-"end": 21.137
+"start": 24.227,
+"end": 24.307
 },
 {
 "word": "real",
-"start": 21.197,
-"end": 21.377
+"start": 24.367,
+"end": 24.547
 },
 {
 "word": "price,",
-"start": 21.437,
-"end": 21.757
+"start": 24.607,
+"end": 24.927
 },
 {
 "word": "by",
-"start": 21.817,
-"end": 21.937
+"start": 24.987,
+"end": 25.107
 },
 {
 "word": "the",
-"start": 21.977,
-"end": 22.057
+"start": 25.147,
+"end": 25.227
 },
 {
 "word": "way.",
-"start": 22.097,
-"end": 22.257
+"start": 25.267,
+"end": 25.427
 },
 {
 "word": "Your",
-"start": 22.617,
-"end": 22.757
+"start": 25.787,
+"end": 25.927
 },
 {
 "word": "teacher",
-"start": 22.797,
-"end": 23.118
+"start": 25.967,
+"end": 26.288
 },
 {
 "word": "reads",
-"start": 23.158,
-"end": 23.378
+"start": 26.328,
+"end": 26.548
 },
 {
 "word": "the",
-"start": 23.418,
-"end": 23.498
+"start": 26.588,
+"end": 26.668
 },
 {
 "word": "bill",
-"start": 23.538,
-"end": 23.778
+"start": 26.708,
+"end": 26.948
 },
 {
 "word": "and",
-"start": 23.878,
-"end": 23.978
+"start": 27.048,
+"end": 27.148
 },
 {
 "word": "sits",
-"start": 24.038,
-"end": 24.258
+"start": 27.208,
+"end": 27.428
 },
 {
 "word": "down.",
-"start": 24.298,
-"end": 24.578
+"start": 27.468,
+"end": 27.748
 },
 {
 "word": "\"Sixteen",
-"start": 25.038,
-"end": 25.698
+"start": 28.208,
+"end": 28.868
 },
 {
 "word": "seats?!\"",
-"start": 25.858,
-"end": 26.278
+"start": 29.028,
+"end": 29.448
 },
 {
 "word": "Eight",
-"start": 27.439,
-"end": 27.619
+"start": 30.609,
+"end": 30.789
 },
 {
 "word": "hundred",
-"start": 27.659,
-"end": 27.959
+"start": 30.829,
+"end": 31.129
 },
 {
 "word": "and",
-"start": 27.979,
-"end": 28.059
+"start": 31.149,
+"end": 31.229
 },
 {
 "word": "eighty",
-"start": 28.159,
-"end": 28.379
+"start": 31.329,
+"end": 31.549
 },
 {
 "word": "million...",
-"start": 28.459,
-"end": 28.879
+"start": 31.629,
+"end": 32.049
 },
 {
 "word": "gone.",
-"start": 29.159,
-"end": 29.479
+"start": 32.329,
+"end": 32.649
 },
 {
 "word": "You're",
-"start": 29.9,
-"end": 30.14
+"start": 33.07,
+"end": 33.31
 },
 {
 "word": "basically",
-"start": 30.26,
-"end": 30.74
+"start": 33.43,
+"end": 33.91
 },
 {
 "word": "broke.",
-"start": 30.76,
-"end": 31.08
+"start": 33.93,
+"end": 34.25
 },
 {
 "word": "Kind",
-"start": 31.52,
-"end": 31.74
+"start": 34.69,
+"end": 34.91
 },
 {
 "word": "of.",
-"start": 31.8,
-"end": 31.88
+"start": 34.97,
+"end": 35.05
 },
 {
 "word": "Except",
-"start": 32.3,
-"end": 32.6
+"start": 35.47,
+"end": 35.77
 },
 {
 "word": "the",
-"start": 32.72,
-"end": 32.84
+"start": 35.89,
+"end": 36.01
 },
 {
 "word": "jet,",
-"start": 32.9,
-"end": 33.22
+"start": 36.07,
+"end": 36.39
 },
 {
 "word": "the",
-"start": 33.361,
-"end": 33.461
+"start": 36.531,
+"end": 36.631
 },
 {
 "word": "mansion,",
-"start": 33.501,
-"end": 34.001
+"start": 36.671,
+"end": 37.171
 },
 {
 "word": "the",
-"start": 34.081,
-"end": 34.161
+"start": 37.251,
+"end": 37.331
 },
 {
 "word": "toys.",
-"start": 34.221,
-"end": 34.581
+"start": 37.391,
+"end": 37.751
 },
 {
 "word": "On",
-"start": 35.001,
-"end": 35.081
+"start": 38.171,
+"end": 38.251
 },
 {
 "word": "day",
-"start": 35.101,
-"end": 35.281
+"start": 38.271,
+"end": 38.451
 },
 {
 "word": "thirty,",
-"start": 35.321,
-"end": 35.661
+"start": 38.491,
+"end": 38.831
 },
 {
 "word": "they",
-"start": 35.961,
-"end": 36.101
+"start": 39.131,
+"end": 39.271
 },
 {
 "word": "still",
-"start": 36.161,
-"end": 36.381
+"start": 39.331,
+"end": 39.551
 },
 {
 "word": "count.",
-"start": 36.441,
-"end": 36.721
+"start": 39.611,
+"end": 39.891
 },
 {
 "word": "So",
-"start": 37.202,
-"end": 37.322
+"start": 40.372,
+"end": 40.492
 },
 {
 "word": "you",
-"start": 37.362,
-"end": 37.502
+"start": 40.532,
+"end": 40.672
 },
 {
 "word": "give",
-"start": 37.522,
-"end": 37.682
+"start": 40.692,
+"end": 40.852
 },
 {
 "word": "it",
-"start": 37.722,
-"end": 37.782
+"start": 40.892,
+"end": 40.952
 },
 {
 "word": "all",
-"start": 38.002,
-"end": 38.142
+"start": 41.172,
+"end": 41.312
 },
 {
 "word": "away.",
-"start": 38.202,
-"end": 38.482
+"start": 41.372,
+"end": 41.652
 },
 {
 "word": "The",
-"start": 38.942,
-"end": 39.042
+"start": 42.112,
+"end": 42.212
 },
 {
 "word": "jet",
-"start": 39.082,
-"end": 39.302
+"start": 42.252,
+"end": 42.472
 },
 {
 "word": "to",
-"start": 39.362,
-"end": 39.482
+"start": 42.532,
+"end": 42.652
 },
 {
 "word": "a",
-"start": 39.522,
-"end": 39.562
+"start": 42.692,
+"end": 42.732
 },
 {
 "word": "hospital.",
-"start": 39.622,
-"end": 40.082
+"start": 42.792,
+"end": 43.252
 },
 {
 "word": "The",
-"start": 40.383,
-"end": 40.483
+"start": 43.553,
+"end": 43.653
 },
 {
 "word": "mansion",
-"start": 40.523,
-"end": 40.943
+"start": 43.693,
+"end": 44.113
 },
 {
 "word": "to",
-"start": 41.003,
-"end": 41.103
+"start": 44.173,
+"end": 44.273
 },
 {
 "word": "your",
-"start": 41.143,
-"end": 41.283
+"start": 44.313,
+"end": 44.453
 },
 {
 "word": "school.",
-"start": 41.343,
-"end": 41.683
+"start": 44.513,
+"end": 44.853
 },
 {
 "word": "The",
-"start": 42.003,
-"end": 42.103
+"start": 45.173,
+"end": 45.273
 },
 {
 "word": "toys",
-"start": 42.163,
-"end": 42.543
+"start": 45.333,
+"end": 45.713
 },
 {
 "word": "to",
-"start": 42.643,
-"end": 42.743
+"start": 45.813,
+"end": 45.913
 },
 {
 "word": "every",
-"start": 42.963,
-"end": 43.183
+"start": 46.133,
+"end": 46.353
 },
 {
 "word": "kid",
-"start": 43.243,
-"end": 43.423
+"start": 46.413,
+"end": 46.593
 },
 {
 "word": "on",
-"start": 43.483,
-"end": 43.543
+"start": 46.653,
+"end": 46.713
 },
 {
 "word": "your",
-"start": 43.583,
-"end": 43.703
+"start": 46.753,
+"end": 46.873
 },
 {
 "word": "street.",
-"start": 43.763,
-"end": 44.084
+"start": 46.933,
+"end": 47.254
 },
 {
 "word": "Then",
-"start": 44.544,
-"end": 44.784
+"start": 47.714,
+"end": 47.954
 },
 {
 "word": "the",
-"start": 44.964,
-"end": 45.064
+"start": 48.134,
+"end": 48.234
 },
 {
 "word": "sky",
-"start": 45.104,
-"end": 45.404
+"start": 48.274,
+"end": 48.574
 },
 {
 "word": "turns",
-"start": 45.464,
-"end": 45.724
+"start": 48.634,
+"end": 48.894
 },
 {
 "word": "black.",
-"start": 45.824,
-"end": 46.144
+"start": 48.994,
+"end": 49.314
 },
 {
 "word": "The",
-"start": 46.624,
-"end": 46.744
+"start": 49.794,
+"end": 49.914
 },
 {
 "word": "launch",
-"start": 46.784,
-"end": 47.064
+"start": 49.954,
+"end": 50.234
 },
 {
 "word": "moves",
-"start": 47.144,
-"end": 47.485
+"start": 50.314,
+"end": 50.655
 },
 {
 "word": "to",
-"start": 47.585,
-"end": 47.685
+"start": 50.755,
+"end": 50.855
 },
 {
 "word": "day",
-"start": 47.745,
-"end": 47.925
+"start": 50.915,
+"end": 51.095
 },
 {
 "word": "thirty-two.",
-"start": 47.985,
-"end": 48.565
+"start": 51.155,
+"end": 51.735
 },
 {
 "word": "And",
-"start": 49.025,
-"end": 49.105
+"start": 52.195,
+"end": 52.275
 },
 {
 "word": "the",
-"start": 49.145,
-"end": 49.225
+"start": 52.315,
+"end": 52.395
 },
 {
 "word": "tickets",
-"start": 49.265,
-"end": 49.565
+"start": 52.435,
+"end": 52.735
 },
 {
 "word": "in",
-"start": 49.585,
-"end": 49.645
+"start": 52.755,
+"end": 52.815
 },
 {
 "word": "your",
-"start": 49.685,
-"end": 49.805
+"start": 52.855,
+"end": 52.975
 },
 {
 "word": "pocket?",
-"start": 49.845,
-"end": 50.205
+"start": 53.015,
+"end": 53.375
 },
 {
 "word": "Still",
-"start": 50.725,
-"end": 50.986
+"start": 53.895,
+"end": 54.156
 },
 {
 "word": "money.",
-"start": 51.046,
-"end": 51.286
+"start": 54.216,
+"end": 54.456
 },
 {
 "word": "Your",
-"start": 51.726,
-"end": 51.866
+"start": 54.896,
+"end": 55.036
 },
 {
 "word": "best",
-"start": 51.906,
-"end": 52.106
+"start": 55.076,
+"end": 55.276
 },
 {
 "word": "friend",
-"start": 52.146,
-"end": 52.386
+"start": 55.316,
+"end": 55.556
 },
 {
 "word": "grabs",
-"start": 52.426,
-"end": 52.686
+"start": 55.596,
+"end": 55.856
 },
 {
 "word": "your",
-"start": 52.706,
-"end": 52.846
+"start": 55.876,
+"end": 56.016
 },
 {
 "word": "arm.",
-"start": 52.946,
-"end": 53.106
+"start": 56.116,
+"end": 56.276
 },
 {
 "word": "\"What",
-"start": 53.406,
-"end": 53.526
+"start": 56.576,
+"end": 56.696
 },
 {
 "word": "do",
-"start": 53.546,
-"end": 53.626
+"start": 56.716,
+"end": 56.796
 },
 {
 "word": "we",
-"start": 53.646,
-"end": 53.746
+"start": 56.816,
+"end": 56.916
 },
 {
 "word": "do?\"",
-"start": 53.766,
-"end": 54.006
+"start": 56.936,
+"end": 57.176
 },
 {
 "word": "A:",
-"start": 54.507,
-"end": 54.667
+"start": 57.677,
+"end": 57.837
 },
 {
 "word": "Give",
-"start": 55.007,
-"end": 55.187
+"start": 58.177,
+"end": 58.357
 },
 {
 "word": "the",
-"start": 55.227,
-"end": 55.287
+"start": 58.397,
+"end": 58.457
 },
 {
 "word": "tickets",
-"start": 55.327,
-"end": 55.627
+"start": 58.497,
+"end": 58.797
 },
 {
 "word": "away.",
-"start": 55.687,
-"end": 55.967
+"start": 58.857,
+"end": 59.137
 },
 {
 "word": "Your",
-"start": 56.247,
-"end": 56.387
+"start": 59.417,
+"end": 59.557
 },
 {
 "word": "class",
-"start": 56.407,
-"end": 56.707
+"start": 59.577,
+"end": 59.877
 },
 {
 "word": "flies...",
-"start": 56.767,
-"end": 57.167
+"start": 59.937,
+"end": 60.337
 },
 {
 "word": "without",
-"start": 57.527,
-"end": 57.848
+"start": 60.697,
+"end": 61.018
 },
 {
 "word": "you.",
-"start": 57.888,
-"end": 58.048
+"start": 61.058,
+"end": 61.218
 },
 {
 "word": "B:",
-"start": 58.448,
-"end": 58.708
+"start": 61.618,
+"end": 61.878
 },
 {
 "word": "Cancel,",
-"start": 59.008,
-"end": 59.468
+"start": 62.178,
+"end": 62.638
 },
 {
 "word": "take",
-"start": 59.628,
-"end": 59.808
+"start": 62.798,
+"end": 62.978
 },
 {
 "word": "the",
-"start": 59.848,
-"end": 59.908
+"start": 63.018,
+"end": 63.078
 },
 {
 "word": "refund,",
-"start": 59.948,
-"end": 60.348
+"start": 63.118,
+"end": 63.518
 },
 {
 "word": "and",
-"start": 60.428,
-"end": 60.528
+"start": 63.598,
+"end": 63.698
 },
 {
 "word": "spend",
-"start": 60.588,
-"end": 60.808
+"start": 63.758,
+"end": 63.978
 },
 {
 "word": "it",
-"start": 60.848,
-"end": 60.908
+"start": 64.018,
+"end": 64.078
 },
 {
 "word": "all",
-"start": 61.128,
-"end": 61.248
+"start": 64.298,
+"end": 64.418
 },
 {
 "word": "in",
-"start": 61.349,
-"end": 61.409
+"start": 64.519,
+"end": 64.579
 },
 {
 "word": "one",
-"start": 61.629,
-"end": 61.749
+"start": 64.799,
+"end": 64.919
 },
 {
 "word": "day.",
-"start": 61.789,
-"end": 62.009
+"start": 64.959,
+"end": 65.179
 },
 {
 "word": "Comment",
-"start": 62.309,
-"end": 62.649
+"start": 65.479,
+"end": 65.819
 },
 {
 "word": "A",
-"start": 62.829,
-"end": 62.949
+"start": 65.999,
+"end": 66.119
 },
 {
 "word": "or",
-"start": 63.069,
-"end": 63.169
+"start": 66.239,
+"end": 66.339
 },
 {
 "word": "B.",
-"start": 63.229,
-"end": 63.469
+"start": 66.399,
+"end": 66.639
 },
 {
 "word": "Because",
-"start": 63.749,
-"end": 64.029
+"start": 66.919,
+"end": 67.199
 },
 {
 "word": "one",
-"start": 64.209,
-"end": 64.329
+"start": 67.379,
+"end": 67.499
 },
 {
 "word": "dollar",
-"start": 64.389,
-"end": 64.669
+"start": 67.559,
+"end": 67.839
 },
 {
 "word": "left...",
-"start": 64.729,
-"end": 65.03
+"start": 67.899,
+"end": 68.2
 },
 {
 "word": "and",
-"start": 65.41,
-"end": 65.49
+"start": 68.58,
+"end": 68.66
 },
 {
 "word": "you",
-"start": 65.53,
-"end": 65.67
+"start": 68.7,
+"end": 68.84
 },
 {
 "word": "lose",
-"start": 65.71,
-"end": 65.93
+"start": 68.88,
+"end": 69.1
 },
 {
 "word": "it",
-"start": 65.97,
-"end": 66.03
+"start": 69.14,
+"end": 69.2
 },
 {
 "word": "all.",
-"start": 66.21,
-"end": 66.33
+"start": 69.38,
+"end": 69.5
 }
 ]

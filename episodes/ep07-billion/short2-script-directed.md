@@ -1,4 +1,4 @@
-[loud, thrilled, energetic] It's the launch day! [excited, fast] Sixteen kids in silver suits! [building intensity, loud] The countdown hits ten... [sudden stop, shocked] and stops. [loud, dramatic] DELAYED.
+[loud, deep, suspenseful, slow] It's the launch day. [slow, loud, tense] Sixteen kids... in silver suits. [loud, ominous, building suspense] The countdown hits ten... [long pause] [low, loud, dramatic] and stops. [loud, deep, heavy] Delayed.
 
 [casual, warm, a little playful] Okay. Back up. [grinning] You voted B.
 [excited, fast] A billion dollars. Thirty days. And you just bought rocket seats for your whole class.
