@@ -46,3 +46,11 @@ VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q torch --index-url https://downl
 VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q yt-dlp "graphifyy==0.9.131"
 
 echo "Setup done. Models for whisperX download on first transcription."
+
+# Listening tools (Dec 2026): listen-audio skill deps + UTMOSv2 naturalness score in its own venv
+VIRTUAL_ENV="$PWD/.venv-tools" uv pip install -q faster-whisper matplotlib soundfile || true
+if [ ! -d .venv-mos ]; then
+  uv venv -q --python 3.12 .venv-mos && \
+  VIRTUAL_ENV="$PWD/.venv-mos" uv pip install -q torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu && \
+  VIRTUAL_ENV="$PWD/.venv-mos" uv pip install -q "utmosv2 @ git+https://github.com/sarulab-speech/UTMOSv2.git@cc2700d" || true
+fi

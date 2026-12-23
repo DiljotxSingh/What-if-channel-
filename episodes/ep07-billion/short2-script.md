@@ -1,4 +1,4 @@
-Launch day. Sixteen kids in silver suits. The countdown hits ten... and stops. Delayed.
+It's the launch day. Sixteen kids in silver suits. The countdown hits ten... and stops. Delayed.
 Okay. Back up. You voted B.
 A billion dollars. Thirty days. And you just bought rocket seats for your whole class.
 Fifty-five million dollars. Each. That's roughly the real price, by the way.

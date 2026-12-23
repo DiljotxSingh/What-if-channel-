@@ -33,6 +33,10 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
   no library configured yet, only its CC0 UI pack), /real-sound (earshot's real-recordings soundtrack workflow),
   /efectos-de-sonido (Spanish; Openverse API search + Earshot + Real SFX; written for a Mac, so adapt its ~/ paths).
   Openverse (api.openverse.org) and Freesound (cdn.freesound.org) must be allowed in the environment's network.
+- **Listening (Dec 2026):** /listen-audio (digituvacom/claude-listen-audio, MIT): `.venv-tools/bin/python .agents/skills/listen-audio/scripts/listen.py <file> --mode analyze --out <dir>`
+  gives loudness, pitch, silences and a spectrogram PNG to Read. Naturalness score (UTMOSv2, MIT, 1–5, CPU):
+  `.venv-mos/bin/python -I -c "import utmosv2;m=utmosv2.create_model(pretrained=True,device='cpu');print(m.predict(input_path='x.wav',device='cpu',num_workers=0))"` (16 kHz mono wav).
+  Narrator (Christian) sits ~113 Hz median pitch; a take far above that sounds like a different, shouting voice.
 - /ffmpeg-skill (kajisho5/ffmpeg-skill 4.40.43, MIT): 41 local FFmpeg tools, `python3 .agents/skills/ffmpeg-skill/scripts/<tool>.py`
   (probe, cut, join, caption, loudness, export, check, verify...). Stdlib only.
 - /graphify (Graphify-Labs, Apache-2.0): CLI at `.venv-tools/bin/graphify` (turns this repo into a queryable knowledge graph in graphify-out/).
