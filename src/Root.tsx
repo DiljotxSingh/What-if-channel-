@@ -11,6 +11,7 @@ import { WhatIfNoSleep, EP6_FRAMES, FPS6 } from "./ep06/WhatIfNoSleep";
 import { SHORT5_FRAMES, ShortRewind } from "./ep05/ShortRewind";
 import { SHORT6_1_FRAMES, ShortNoSleep, FPS_S1 } from "./ep06/ShortNoSleep";
 import { SHORT7_FRAMES, ShortBillion, FPS7 } from "./ep07/ShortBillion";
+import { SHORT8_FRAMES, ShortBillion2, FPS8 } from "./ep07/ShortBillion2";
 import { VIDEO_FRAMES as EP5_FRAMES } from "./ep05/cues";
 import { VIDEO_FRAMES as EP4_FRAMES } from "./ep04/cues";
 import { SHORT4_FRAMES, ShortThoughts } from "./ep04/ShortThoughts";
@@ -58,6 +59,7 @@ export const RemotionRoot: React.FC = () => {
     <Composition id="Short-Rewind-Time" component={ShortRewind} durationInFrames={SHORT5_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Short-No-Sleep-1" component={ShortNoSleep} durationInFrames={SHORT6_1_FRAMES} fps={FPS_S1} width={1080} height={1920} />
     <Composition id="Short-Billion-1" component={ShortBillion} durationInFrames={SHORT7_FRAMES} fps={FPS7} width={1080} height={1920} />
+    <Composition id="Short-Billion-2" component={ShortBillion2} durationInFrames={SHORT8_FRAMES} fps={FPS8} width={1080} height={1920} />
     <Composition id="Short-Hear-Thoughts" component={ShortThoughts} durationInFrames={SHORT4_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Short-Last-Person" component={ShortVanished} durationInFrames={SHORT1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Short-Internet-Blackout" component={ShortBlackout} durationInFrames={SHORT2_FRAMES} fps={30} width={1080} height={1920} />

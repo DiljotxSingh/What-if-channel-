@@ -14,16 +14,16 @@ export const FPS7 = 60;
 const HOLD = 0.9;
 export const SHORT7_FRAMES = Math.round((SEC7 + HOLD) * FPS7);
 
-const W = 1080;
-const H = 1920;
-const font = "Inter Display";
-const GOLD = "#ffcf3f";
-const GREEN = "#47d17a";
-const pop = (T: number, at: number, d = 0.3) => interpolate(T, [at, at + d], [0, 1], { ...C, easing: BACK });
-const slam = (T: number, at: number) => interpolate(T, [at, at + 0.18], [2.4, 1], { ...C, easing: OUT });
-const money = (n: number) => "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+export const W = 1080;
+export const H = 1920;
+export const font = "Inter Display";
+export const GOLD = "#ffcf3f";
+export const GREEN = "#47d17a";
+export const pop = (T: number, at: number, d = 0.3) => interpolate(T, [at, at + d], [0, 1], { ...C, easing: BACK });
+export const slam = (T: number, at: number) => interpolate(T, [at, at + 0.18], [2.4, 1], { ...C, easing: OUT });
+export const money = (n: number) => "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 
-const Label: React.FC<{ x: number; y: number; T: number; at: number; text: string; size?: number; color?: string; rot?: number; wob?: boolean; hit?: boolean; out?: number }> = ({ x, y, T, at, text, size = 90, color = YEL, rot = 0, wob, hit, out }) => {
+export const Label: React.FC<{ x: number; y: number; T: number; at: number; text: string; size?: number; color?: string; rot?: number; wob?: boolean; hit?: boolean; out?: number }> = ({ x, y, T, at, text, size = 90, color = YEL, rot = 0, wob, hit, out }) => {
   if (T < at || (out !== undefined && T > out)) return null;
   const p = hit ? slam(T, at) : pop(T, at);
   return (
@@ -35,7 +35,7 @@ const Label: React.FC<{ x: number; y: number; T: number; at: number; text: strin
   );
 };
 
-const Spot: React.FC<{ cx?: number; cy?: number; r?: number; o?: number; color?: string }> = ({ cx = 540, cy = 960, r = 620, o = 0.35, color = "255,214,110" }) => (
+export const Spot: React.FC<{ cx?: number; cy?: number; r?: number; o?: number; color?: string }> = ({ cx = 540, cy = 960, r = 620, o = 0.35, color = "255,214,110" }) => (
   <g>
     <defs>
       <radialGradient id={`sp${cx}${cy}${r}`}>
@@ -47,7 +47,7 @@ const Spot: React.FC<{ cx?: number; cy?: number; r?: number; o?: number; color?:
   </g>
 );
 
-const Coin: React.FC<{ x: number; y: number; s?: number; spin?: number }> = ({ x, y, s = 1, spin = 0 }) => (
+export const Coin: React.FC<{ x: number; y: number; s?: number; spin?: number }> = ({ x, y, s = 1, spin = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s * Math.max(0.15, Math.abs(Math.cos(spin)))} ${s})`}>
     <circle r={40} fill={GOLD} {...O} strokeWidth={6} />
     <text y={16} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={44} fill="#b8860b">
@@ -522,7 +522,7 @@ const S11Own: React.FC<{ T: number }> = ({ T }) => {
 };
 
 /** wall calendar: days 1–5 crossed, optional birthday circle on day 8 and the crayon rocket on day 22 */
-const WallCal: React.FC<{ T: number; x: number; y: number; s?: number; bday?: number; rocketGlow?: number }> = ({ T, x, y, s = 1, bday = 0, rocketGlow = 0 }) => (
+export const WallCal: React.FC<{ T: number; x: number; y: number; s?: number; bday?: number; rocketGlow?: number }> = ({ T, x, y, s = 1, bday = 0, rocketGlow = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-400} y={-330} width={800} height={700} rx={24} fill="#fffaf0" {...O} strokeWidth={10} />
     <rect x={-400} y={-330} width={800} height={120} rx={24} fill={RED} {...O} strokeWidth={10} />
