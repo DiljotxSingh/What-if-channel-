@@ -33,3 +33,47 @@ Except your dog. Biscuit's tail was white at the edge. But this dog's is yellow.
 It's not Biscuit. It's not my world...
 
 What is happening...
+
+## Part 2 (from creator-handwritten-full.png)
+
+Something is wrong here. Why is it getting so cloudy suddenly? Not another surprise...
+
+No. It's not just a regular storm. No... it's a thunderstorm.
+
+You are walking back into your house, and then suddenly... lightning strikes. Not too far away. Not a common thing, but also not that suspicious.
+
+And right after that, another strike. At exactly the same place. And again. And again. It kept going for a minute. Then it stopped.
+
+And all the clouds suddenly cleared away. It's like the clouds were here to deliver something. Which they just did.
+
+You go to where it all happened. You're still in your morning sunshine-printed T-shirt and beach shorts. And your body is seven years younger than your brain.
+
+You reach there to see that the whole block is there, to see what happened. And you are one of the kids, physically, 'cause you are in 2019.
+
+There is a rock there. Struck out of the ground by the lightning. You pick it up and... boom.
+
+You just felt nothing. You were expecting something to happen. But nothing happened.
+
+Suddenly news channels are here. The police are there.
+
+So you went back home. Your parents asked what happened. You explained. And then you spent the rest of the day like a regular 2019 holiday.
+
+Then at night, you go back to sleep.
+
+You are in an alien spaceship. You heard right. You are in an alien spaceship. How did you get on?
+
+Wait. Are you in a dream again? No. It's not a dream. It's someone's vision.
+
+You're looking at exactly the same point where the lightning struck. But from a spaceship. Now they flew away, to a different planet... or Earth as well. But you are not sure. Your vision is blurry. It feels like you are watching from someone else's eyes. And it feels the same: you cannot wake up.
+
+Did someone kidnap you? Or what?
+
+And right then, you land on the other Earth. And you see there is a 2026 Honda Accord on the road. So it's not 2019 anymore. You are in the present again.
+
+So that was not a dream, which you were thinking earlier to be a dream. And now you are scared. What to do?
+
+You run, and it doesn't help. You try to wake up. It doesn't help. So you just get on with it.
+
+And suddenly you wake up. Not in 2019, but in 2026. And realise it was all a dream.
+
+Or was it?
