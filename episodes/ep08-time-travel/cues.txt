@@ -1,0 +1,115 @@
+# Episode 8 cues: "name: phrase" (| marks the word the cue lands on).
+hook: you just did time
+orDid: or did you
+june: it's june 2019
+corporate: but five minutes ago
+closeEyes: you close your eyes
+rub: rub your eyes
+nothingAdds: nothing's adding up
+summer: you know it's your first
+christmas: tomorrow is |christmas
+wait: wait was it
+dream: was it all a dream
+past: but why to the past
+remember: you can feel it's not
+sevenYears: in these seven years
+phone: your phone is on
+dateSays: the date says
+pandemic: seven years june 2019 that
+covid: covid-19
+wuhan: it starts in wuhan
+bigger: what am i doing
+pinch: wait is this a dream right
+ouch: ouch
+notDream1: nothing it's not a dream
+washroom: you go to the washroom
+fourMin: only been four minutes
+faster: your brain can think
+lookUp: while washing you look
+chipRight: tiny chip in the bottom
+nine: when you were nine
+chipLeft: this mirror has a chip
+leftCorner: in the bottom |left
+whereAmI: so where am i
+kitchen: you go out of the washroom
+normal: everything seems normal
+biscuit: except biscuit
+otherWay: it's the other way
+notMyWorld: it's not biscuit
+breakfast: you sit down at breakfast
+spatula: holding the spatula
+rightHanded: mom is right-handed
+sweetie: you okay sweetie
+weird: yeah just a weird
+smiles: she smiles and flips
+leftHanded: pancake |left-handed
+happening: what is happening
+buzz: your phone buzzes
+noon: pool at noon
+type: before you can stop
+dots: three dots
+laugh: you laugh for the
+sky: through the window the sky
+storm: it's a thunderstorm
+outside: you step outside to
+strike1: lightning |strikes
+strike2: then another strike
+again: and again and again
+stops: then it stops
+clear: and all the clouds clear
+deliver: to deliver something
+run: you run to where
+younger: your body is seven
+block: the whole block is
+kids: one of the kids
+rock: in the middle of the street
+warm: black still warm
+pick: you pick it up
+boom: and boom
+nothing: nothing you feel nothing
+vans: then the news vans
+officer: an officer takes
+goHome: go home kid
+home: so you go back home
+shoes: lightning wear shoes
+holiday: and you spend the rest
+slushies: two-dollar slushies
+masks: nobody wearing masks
+likes: and part of you
+night: then at night
+ship: and you open your eyes in
+heardRight: you heard that right
+howGet: how did you even
+vision: wait is this a dream again
+someones: it's someone's vision
+lookDown: you're looking down at
+flies: then it flies away
+blurry: your vision is blurry
+holding: whoever's eyes these
+glowing: glowing now
+kidnap: did someone kidnap
+land: and right then you land
+accord: 2026 honda accord
+present: you're back in the present
+walkRoad: you walk down the road
+asleep: someone is asleep
+grownUp: it's you grown-up
+press: you press your hand
+snap: |snap open
+wasntDream: so that wasn't a dream
+scared: and now you're scared
+runAgain: you run it doesn't
+getOn: get on with it
+wake: and suddenly you wake up
+ownBed: in your own bed
+xmas: tomorrow is christmas your
+mirrorOk: your mirror has its chip
+biscuitOk: and biscuit is snoring
+allDream: it was all a dream
+orWasIt: or was it
+pillow: you reach under your pillow
+touches: your hand touches something
+theRock: the rock
+outro: so if you woke up
+firstThing: what's the first thing
+shorts: and check out the shorts

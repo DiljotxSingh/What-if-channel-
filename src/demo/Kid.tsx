@@ -156,6 +156,10 @@ export const Kid: React.FC<{
   tired?: number;
   /** force the eyes shut (true) or open (false) instead of the automatic blink (Ep 6 Short). Default: automatic. */
   eyesShut?: boolean;
+  /** Ep 8: "kid" = younger (shorter legs, bigger head), "adult" = mid-twenties (taller, smaller head, stubble). Default "teen" = normal look. */
+  age?: "kid" | "teen" | "adult";
+  /** Ep 8 outfits. Default "hoodie" = the normal mustard hoodie + grey sweatpants. */
+  outfit?: "hoodie" | "sunshine" | "office";
 }> = ({
   x,
   y,
@@ -174,12 +178,18 @@ export const Kid: React.FC<{
   blush = 0,
   tired = 0,
   eyesShut,
+  age = "teen",
+  outfit = "hoodie",
 }) => {
   const f = useT();
   const autoBlink = useBlink(blinkSeed);
   const blink = eyesShut ?? autoBlink;
   const walkPhase = pose === "walk" ? Math.sin(f * 0.45) : 0;
   const bob = pose === "walk" ? -Math.abs(Math.sin(f * 0.45)) * 12 : Math.sin(f / 18) * 2.5; // breathing when idle
+  const legLen = age === "kid" ? 150 : age === "adult" ? 245 : 200;
+  const lift = pose === "sit" ? 0 : legLen - 200;
+  const headK = age === "kid" ? 1.1 : age === "adult" ? 0.9 : 1;
+  const torsoK = age === "kid" ? 0.9 : age === "adult" ? 1.06 : 1;
   const sitDrop = pose === "sit" ? 175 : 0;
   const dy = bob + sitDrop;
 
@@ -200,12 +210,21 @@ export const Kid: React.FC<{
       <g>
         {[-1, 1].map((side) => {
           const a = (pose === "walk" ? walkPhase * side * 0.42 : 0) as number;
-          const hip: Pt = [side * 40, -222 + dy];
-          const foot: Pt = [hip[0] + Math.sin(a) * 200, hip[1] + Math.cos(a) * 200];
+          const hip: Pt = [side * 40, -222 + dy - lift];
+          const foot: Pt = [hip[0] + Math.sin(a) * legLen, hip[1] + Math.cos(a) * legLen];
+          const knee: Pt = [hip[0] + Math.sin(a) * legLen * 0.42, hip[1] + Math.cos(a) * legLen * 0.42];
+          const pc = outfit === "office" ? (side === -1 ? "#2e3342" : "#3a4052") : outfit === "sunshine" ? (side === -1 ? "#2c8fa0" : "#35a5b8") : side === -1 ? PANTS_SHADE : PANTS;
           return (
             <g key={side}>
-              <Limb pts={[hip, foot]} w={58} color={side === -1 ? PANTS_SHADE : PANTS} />
-              <ellipse cx={foot[0] + side * 6} cy={foot[1] + 4} rx={38} ry={22} fill={SOCK} stroke={INK} strokeWidth={6} />
+              {outfit === "sunshine" ? (
+                <g>
+                  <Limb pts={[hip, foot]} w={46} color={side === -1 ? SKIN_SHADE : SKIN} />
+                  <Limb pts={[hip, knee]} w={64} color={pc} />
+                </g>
+              ) : (
+                <Limb pts={[hip, foot]} w={58} color={pc} />
+              )}
+              <ellipse cx={foot[0] + side * 6} cy={foot[1] + 4} rx={38} ry={22} fill={outfit === "office" ? "#2a1d16" : outfit === "sunshine" ? SKIN : SOCK} stroke={INK} strokeWidth={6} />
             </g>
           );
         })}
@@ -219,18 +238,57 @@ export const Kid: React.FC<{
     <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
       <ellipse cx={0} cy={6} rx={pose === "sit" ? 190 : 120} ry={18} fill="rgba(0,0,0,0.28)" />
       {legs}
+      <g transform={`translate(0 ${-lift}) translate(0 ${-222 + dy}) scale(${torsoK}) translate(0 ${222 - dy})`}>
       {/* torso: hoodie */}
-      <g transform={`translate(0 ${dy})`}>
+      <g transform={`translate(0 ${dy})`} display={outfit === "hoodie" ? undefined : "none"}>
         <path d="M -112 -412 Q 0 -446 112 -412 L 132 -232 Q 134 -204 106 -204 L -106 -204 Q -134 -204 -132 -232 Z" fill={HOODIE} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
         <path d="M -128 -250 L 128 -250 L 130 -232 Q 132 -206 106 -206 L -106 -206 Q -132 -206 -130 -232 Z" fill={HOODIE_SHADE} />
         <path d="M -70 -330 H 70 L 82 -262 H -82 Z" fill={HOODIE_SHADE} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
         <path d="M -78 -425 Q 0 -360 78 -425 Q 60 -400 0 -392 Q -60 -400 -78 -425 Z" fill={HOODIE_SHADE} stroke={INK} strokeWidth={5} />
         <path d="M -24 -395 V -340 M 24 -395 V -340" stroke={SOCK} strokeWidth={6} strokeLinecap="round" />
       </g>
+      {outfit === "sunshine" && (
+        <g transform={`translate(0 ${dy})`}>
+          <path d="M -112 -412 Q 0 -440 112 -412 L 128 -222 Q 128 -204 106 -204 L -106 -204 Q -128 -204 -128 -222 Z" fill="#7fd0f0" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M -40 -418 Q 0 -384 40 -418" fill="none" stroke={INK} strokeWidth={5} />
+          <g transform="translate(-10 -305)">
+            {Array.from({ length: 10 }).map((_, i) => (
+              <path key={i} d="M 0 -48 V -66" stroke="#ff9f1c" strokeWidth={8} strokeLinecap="round" transform={`rotate(${i * 36})`} />
+            ))}
+            <circle r={38} fill="#ffd23f" stroke={INK} strokeWidth={5} />
+            <path d="M -14 -6 h 0.1 M 14 -6 h 0.1" stroke={INK} strokeWidth={9} strokeLinecap="round" />
+            <path d="M -14 10 Q 0 22 14 10" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />
+          </g>
+          <circle cx={78} cy={-250} r={10} fill="#ffd23f" />
+          <circle cx={-80} cy={-370} r={8} fill="#ffd23f" />
+        </g>
+      )}
+      {outfit === "office" && (
+        <g transform={`translate(0 ${dy})`}>
+          <path d="M -112 -412 Q 0 -440 112 -412 L 128 -222 Q 128 -204 106 -204 L -106 -204 Q -128 -204 -128 -222 Z" fill="#f4f6fa" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+          <path d="M -46 -422 L 0 -380 L 46 -422 L 30 -400 L 0 -392 L -30 -400 Z" fill="#dfe4ee" stroke={INK} strokeWidth={4} />
+          <path d="M 0 -388 L -16 -366 L -10 -250 L 0 -232 L 10 -250 L 16 -366 Z" fill="#2f5fb3" stroke={INK} strokeWidth={4} strokeLinejoin="round" />
+          <circle cx={0} cy={-330} r={0.1} />
+          {[-300, -270, -240].map((by) => <circle key={by} cx={-28} cy={by} r={4} fill="#9aa3b5" />)}
+          <path d="M 70 -340 H 100" stroke="#3a6bd8" strokeWidth={8} strokeLinecap="round" />
+        </g>
+      )}
       {/* arms */}
-      <Limb pts={[shoulderL, elbow(shoulderL, lh, -1), lh]} w={46} color={HOODIE} />
-      <Limb pts={[shoulderR, elbow(shoulderR, rh, 1), rh]} w={46} color={HOODIE} />
+      {outfit === "sunshine" ? (
+        <g>
+          <Limb pts={[shoulderL, elbow(shoulderL, lh, -1), lh]} w={40} color={SKIN} />
+          <Limb pts={[shoulderR, elbow(shoulderR, rh, 1), rh]} w={40} color={SKIN} />
+          <Limb pts={[shoulderL, [shoulderL[0] + (elbow(shoulderL, lh, -1)[0] - shoulderL[0]) * 0.45, shoulderL[1] + (elbow(shoulderL, lh, -1)[1] - shoulderL[1]) * 0.45]]} w={54} color="#7fd0f0" />
+          <Limb pts={[shoulderR, [shoulderR[0] + (elbow(shoulderR, rh, 1)[0] - shoulderR[0]) * 0.45, shoulderR[1] + (elbow(shoulderR, rh, 1)[1] - shoulderR[1]) * 0.45]]} w={54} color="#7fd0f0" />
+        </g>
+      ) : (
+        <g>
+          <Limb pts={[shoulderL, elbow(shoulderL, lh, -1), lh]} w={46} color={outfit === "office" ? "#f4f6fa" : HOODIE} />
+          <Limb pts={[shoulderR, elbow(shoulderR, rh, 1), rh]} w={46} color={outfit === "office" ? "#f4f6fa" : HOODIE} />
+        </g>
+      )}
       {/* head */}
+      <g transform={`translate(0 ${headCy + 125}) scale(${headK / torsoK}) translate(0 ${-headCy - 125})`}>
       <g transform={`rotate(${headTilt} 0 ${headCy + 100})`}>
         <circle cx={-122 + faceX * 0.3} cy={headCy + 15} r={26} fill={SKIN_SHADE} stroke={INK} strokeWidth={6} />
         <circle cx={122 + faceX * 0.3} cy={headCy + 15} r={26} fill={SKIN_SHADE} stroke={INK} strokeWidth={6} />
@@ -263,6 +321,12 @@ export const Kid: React.FC<{
               <ellipse cx={78} cy={headCy + 60} rx={38} ry={22} />
             </g>
           )}
+          {age === "adult" && (
+            <g>
+              <path d={`M -112 ${headCy + 30} Q -100 ${headCy + 118} 0 ${headCy + 124} Q 100 ${headCy + 118} 112 ${headCy + 30} Q 90 ${headCy + 98} 0 ${headCy + 104} Q -90 ${headCy + 98} -112 ${headCy + 30} Z`} fill="#3a2418" opacity={0.22} />
+              <path d={`M -30 ${headCy + 70} Q 0 ${headCy + 62} 30 ${headCy + 70}`} stroke="#3a2418" strokeWidth={6} opacity={0.35} fill="none" strokeLinecap="round" />
+            </g>
+          )}
           {talk && (f >> 2) % 2 === 0 ? (
             <ellipse cx={0} cy={headCy + 88} rx={17 + ((f >> 3) % 2) * 5} ry={11 + ((f >> 2) % 3) * 5} fill="#5a1f1a" stroke={INK} strokeWidth={6} />
           ) : (
@@ -270,10 +334,12 @@ export const Kid: React.FC<{
           )}
         </g>
       </g>
+      </g>
       {/* held items go between arms and hands */}
       {holding && <g transform={`translate(0 ${dy})`}>{holding}</g>}
       <Hand at={lh} />
       <Hand at={rh} />
+      </g>
     </g>
   );
 };
