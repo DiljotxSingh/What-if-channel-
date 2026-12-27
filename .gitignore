@@ -17,3 +17,6 @@ out/*.log
 .venv-tools/
 .agents/skills/video-shotcraft/
 .venv-mos/
+
+# Day-trading skills: personal budget, portfolio and orders stay out of Git
+/trader/

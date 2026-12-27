@@ -40,6 +40,11 @@ thumbnail formula and the full production pipeline. Every new episode must reuse
 - /ffmpeg-skill (kajisho5/ffmpeg-skill 4.40.43, MIT): 41 local FFmpeg tools, `python3 .agents/skills/ffmpeg-skill/scripts/<tool>.py`
   (probe, cut, join, caption, loudness, export, check, verify...). Stdlib only.
 - /graphify (Graphify-Labs, Apache-2.0): CLI at `.venv-tools/bin/graphify` (turns this repo into a queryable knowledge graph in graphify-out/).
+- Day-trading pack (MIT, github.com/Jakeschincariol/day-trader-skill @ 3d0f4ef), in `.agents/skills/trader-*`, not part of the video pipeline:
+  /trader-scanner /trader-news /trader-entry /trader-exit /trader-timemachine /trader-budget /trader-risk /trader-broker
+  /trader-alerts /trader-analyst /trader-pelosi. Python stdlib only. No broker is connected; paper trading is the default.
+  Its files go in `trader/` (git-ignored: personal money data). Live data needs these hosts allowed in the environment's network:
+  query1/query2/feeds.finance.yahoo.com, www.nasdaqtrader.com, www.sec.gov, data.sec.gov, disclosures-clerk.house.gov, stooq.com.
 - yt-dlp: `.venv-tools/bin/yt-dlp`. YouTube needs www.youtube.com allowed; the video streams themselves come from
   *.googlevideo.com, which an exact-host allowlist can't cover, so full YouTube downloads need unrestricted network.
 - **whisperX** lives in `.venv-whisperx` (Python 3.12):
