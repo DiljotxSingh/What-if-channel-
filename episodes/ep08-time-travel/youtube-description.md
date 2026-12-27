@@ -12,7 +12,7 @@ Backups (to A/B test, vidIQ scores):
 Keyword note (vidIQ): "what if you time traveled" ≈ 37k searches/month, rising +85%, medium competition (44). Used in the description and tags.
 
 ## Video file
-`out/WhatIf-Time-Travel.mp4`: 1920×1080, 60 fps, 6:22, mastered to −14 LUFS.
+`out/WhatIf-Time-Travel.mp4`: 1920×1080, 60 fps, 6:22, mastered to −14.4 LUFS, true peak −1.5 dB.
 
 ## Thumbnail
 - Main: `out/thumbnails/thumb8-TimeTravel-vidiq.png` (one vidIQ call, 22 credits, bible §7 recipe, no refines). It shows the text "BACK IN 2019?", the shocked kid, and a JUNE 2019 calendar with 2026 crossed out. Alien hints: a green saucer with a tractor beam, and a green three-finger hand holding the glowing rock.
