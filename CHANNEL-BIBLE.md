@@ -68,6 +68,22 @@ Ep 3 props: `src/ep03/props3.tsx` (LemonCake, Ramp, Vial, Jellyfish, Shark, OldP
 - Scenes are cut on **words**: every animation keys off a cue (see §6).
 - Fonts are local (Inter, Inter Display, JetBrains Mono) — no Google Fonts (blocked network).
 
+### 4b. House style from Ep 9 on: "Style 3" (approved by the creator, Dec 2026)
+Approved from test clip 2 (`src/style2/TestClip2.tsx`, `out/Style3-Test.mp4`). It replaces the plain look above for new episodes.
+Style reference (pacing and editing only, not the story): `research/style-ref-ends-1920-billionaire.md`.
+- **Characters keep their exact design** (Kid, Biscuit, Person looks). The new part is the finish: wrap every character and prop in `<Toon>`
+  (`src/style2/fastkit.tsx`). It adds a halftone cel shadow on the side away from the light (bottom-right), a warm rim light on the top-left, and a hard drop shadow.
+- **Muted printed palette:** wrap each shot in a `Muted` filter (saturate 0.78, contrast 1.07, sepia 0.12), then `<PrintFinish era dots≈0.26>`
+  on top (warm paper, halftone shade, grain, vignette). Era tints: 2019 = warm, 2026 = cool blue-grey, memory = washed grey.
+- **Text = `<Label>`** retro boxed signs (cream card, ink frame, coloured band, mono subtitle, hard shadow), not floating outlined text.
+  Modes: stamp, drop (bounce), slide. Keep labels away from the HUD in the top-left.
+- **HUD counter** (`<Hud rows>`) on screen all episode, top left; it changes on every beat (bump + sound).
+- **Pace:** a new shot about every 3–4 s; never hold one picture longer than ~6 s.
+- **Transitions:** `Whip`, `PaperTear`, `PageTurn`, `SplitWipe`, zoom-through a screen, plus long tracking pans; hard cuts on words.
+- **Motion:** things drop in with squash-and-stretch (`drop()` / `<Drop>`) with a thud; background people walk in loops (`loopX`).
+- Mount `<PrintDefs />` once per composition (filters and patterns).
+- **Audio gotcha:** to start the voice mid-file use `<Audio trimBefore={frames}>`. A `<Sequence from={negative}>` silenced the whole render.
+
 ## 5. Script DNA
 
 Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, written in our own words). Short version:
