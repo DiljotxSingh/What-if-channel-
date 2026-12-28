@@ -1,6 +1,7 @@
 import { Composition, Folder, Still } from "remotion";
 import { Cast8 } from "./ep08/Cast8";
 import { Style2Test, TEST_FRAMES30 } from "./style2/TestClip";
+import { Style3Test, CLIP2_FRAMES30 } from "./style2/TestClip2";
 import { WhatIfTimeTravel, EP8_FRAMES, FPS8 as FPS_EP8 } from "./ep08/WhatIfTimeTravel";
 import { BiscuitDemo } from "./demo/BiscuitDemo";
 import { WhatIfVanished } from "./full/WhatIfVanished";
@@ -49,6 +50,7 @@ export const RemotionRoot: React.FC = () => {
       height={1080}
     />
     <Composition id="WhatIf-Time-Travel" component={WhatIfTimeTravel} durationInFrames={EP8_FRAMES} fps={FPS_EP8} width={1920} height={1080} />
+    <Composition id="Style3-Test" component={Style3Test} durationInFrames={CLIP2_FRAMES30 * 2} fps={60} width={1920} height={1080} />
     <Composition id="Style2-Test" component={Style2Test} durationInFrames={TEST_FRAMES30 * 2} fps={60} width={1920} height={1080} />
     <Still id="Ep8-Cast" component={Cast8} width={1920} height={1080} />
     <Composition id="WhatIf-No-Sleep" component={WhatIfNoSleep} durationInFrames={EP6_FRAMES} fps={FPS6} width={1920} height={1080} />

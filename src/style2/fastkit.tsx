@@ -28,6 +28,30 @@ export const PrintDefs: React.FC = () => (
       <filter id="s2-whip" x="-10%" y="0%" width="120%" height="100%">
         <feGaussianBlur stdDeviation="60 0" />
       </filter>
+      {/* toon finish for characters/props: halftone cel shade on the side away from the light (bottom-right),
+          a soft flat shade band, a warm rim light top-left, then the hard drop shadow */}
+      <filter id="s3-toon" x="-15%" y="-15%" width="130%" height="130%" colorInterpolationFilters="sRGB">
+        <feOffset in="SourceAlpha" dx={-46} dy={-38} result="sh" />
+        <feComposite in="SourceAlpha" in2="sh" operator="out" result="band" />
+        <feImage href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'%3E%3Ccircle cx='5' cy='5' r='2.6' fill='%233a1a10'/%3E%3C/svg%3E" x={0} y={0} width={10} height={10} result="cell" />
+        <feTile in="cell" result="dots" />
+        <feComposite in="dots" in2="band" operator="in" result="dotsIn" />
+        <feComponentTransfer in="dotsIn" result="dotsSoft"><feFuncA type="linear" slope={0.95} /></feComponentTransfer>
+        <feFlood floodColor="#3a1a10" floodOpacity={0.22} />
+        <feComposite in2="band" operator="in" result="flat" />
+        <feOffset in="SourceAlpha" dx={12} dy={12} result="hl0" />
+        <feComposite in="SourceAlpha" in2="hl0" operator="out" result="hband" />
+        <feFlood floodColor="#fff3d6" floodOpacity={0.5} />
+        <feComposite in2="hband" operator="in" result="rim" />
+        <feMerge result="lit">
+          <feMergeNode in="SourceGraphic" />
+          <feMergeNode in="flat" />
+          <feMergeNode in="dotsSoft" />
+          <feMergeNode in="rim" />
+        </feMerge>
+        <feComposite in="lit" in2="SourceAlpha" operator="in" result="litIn" />
+        <feDropShadow in="litIn" dx={10} dy={12} stdDeviation={0} floodColor="#2a160c" floodOpacity={0.3} />
+      </filter>
       <pattern id="s2-dots" width={11} height={11} patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
         <circle cx={5.5} cy={5.5} r={2.3} fill="#3a1e10" />
       </pattern>
@@ -43,8 +67,11 @@ export const Shadowed: React.FC<{ children: React.ReactNode; sm?: boolean }> = (
   <g filter={`url(#${sm ? "s2-shadow-sm" : "s2-shadow"})`}>{children}</g>
 );
 
+/** Style 3: toon-shaded (halftone cel shadow + rim light + drop shadow). */
+export const Toon: React.FC<{ children: React.ReactNode }> = ({ children }) => <g filter="url(#s3-toon)">{children}</g>;
+
 /** The print finish over a whole shot: warm paper, halftone shade (heavier toward the shadow side), grain, vignette. */
-export const PrintFinish: React.FC<{ era?: "2019" | "2026" | "memory" | "none"; light?: number; vig?: number }> = ({ era = "2019", light = 0.3, vig = 0.45 }) => {
+export const PrintFinish: React.FC<{ era?: "2019" | "2026" | "memory" | "none"; light?: number; vig?: number; dots?: number }> = ({ era = "2019", light = 0.3, vig = 0.45, dots = 0.22 }) => {
   const f = useT();
   const tint = era === "2019" ? "rgba(255,196,120,0.16)" : era === "2026" ? "rgba(120,150,200,0.2)" : era === "memory" ? "rgba(150,150,170,0.35)" : "rgba(0,0,0,0)";
   const seed = Math.floor(f / 2) % 6;
@@ -54,7 +81,7 @@ export const PrintFinish: React.FC<{ era?: "2019" | "2026" | "memory" | "none"; 
       <AbsoluteFill style={{ background: tint, mixBlendMode: "multiply" }} />
       <AbsoluteFill style={{ background: PAPER, mixBlendMode: "multiply", opacity: 0.32 }} />
       {/* halftone shade: light from top-left, dots grow toward bottom-right */}
-      <svg width={1920} height={1080} style={{ position: "absolute", mixBlendMode: "multiply", opacity: 0.22 }}>
+      <svg width={1920} height={1080} style={{ position: "absolute", mixBlendMode: "multiply", opacity: dots }}>
         <defs>
           <linearGradient id="s2-shade" x1={0} y1={0} x2={1} y2={1}>
             <stop offset={0} stopColor="#fff" stopOpacity={0} />
