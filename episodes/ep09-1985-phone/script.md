@@ -1,7 +1,7 @@
 # Ep 9: What If You Woke Up in 1985 With Only Your Phone's Memory?
 
 DRAFT 1, for the creator to change. Not recorded yet.
-About 1,150 words, roughly 7:30–8:00 once voiced.
+About 1,400 words, roughly 8:30–9:00 once voiced.
 
 ---
 
@@ -29,24 +29,64 @@ So... what if you woke up in 1985, with nothing but what's on your phone?
 
 Six hours earlier, you wake up on a bus bench.
 
-The air smells like gasoline and hairspray. A newspaper is stuck to your shoe. You peel it off.
+And something is very, very wrong.
+
+Five minutes ago you were in bed. Scrolling. In 2026.
+
+Now it's daylight. The air smells like gasoline and hairspray. And every car on the street looks like it came out of a museum.
+
+Your heart is pounding. You grab your phone. Call Mom.
+
+"No Service."
+
+Call 911.
+
+"No Service."
+
+You open Maps. A grey grid, and a little blue dot... floating on nothing.
+
+A man walks past with a radio the size of a suitcase on his shoulder. He looks at your hoodie. He looks at your shoes. He crosses the street to get away from you.
+
+A newspaper blows into your leg. You peel it off.
 
 Monday. April 22nd. 1985.
 
-You check your phone. No Service. No Wi-Fi. No internet. No cloud.
+You laugh. It's a prank. It has to be a prank.
 
-Just what's already saved on it.
+You run. Eleven blocks. To your street. To your house.
+
+Your house isn't there.
+
+Just an empty lot. A "For Sale" sign. And a dog that barks at you like you're a ghost.
+
+You sit down on the curb, and for the first time since you were a kid... you cry.
+
+Everyone you know is either a kid... or not born yet. Your parents haven't even met.
+
+Nobody on this entire planet knows your name.
+
+You try to buy a soda with a twenty-dollar bill from your wallet. The cashier holds it up to the light.
+
+"What is this? Monopoly money?"
+
+It's printed in 2017. To her, it's fake. To the police, it's counterfeit.
+
+You leave before she picks up the phone.
+
+So here's what you've got.
+No family. No home. No money that works.
+Just a phone. No signal. No internet. No cloud. Only what's already saved on it.
 
 And the battery... twenty-three percent.
 
-Here's the problem. Your charger is USB-C. USB won't even exist for another eleven years. There's no plug on this planet that fits your phone.
+Your charger is USB-C. USB won't even exist for another eleven years. There's no plug on this planet that fits your phone.
 
 So the rules are simple.
 One. Everything you need has to already be in its memory.
-Two. Every second the screen is on, it's spending a battery you can never refill.
-Three. When it hits zero... it's just a very expensive mirror.
+Two. Every second the screen is on, it spends battery you can never get back.
+Three. When it hits zero... you are completely alone in 1985.
 
-You turn it off. And you start thinking.
+You turn it off. You breathe. And you start thinking.
 
 ---
 
@@ -68,13 +108,13 @@ The date on that line... is tomorrow.
 
 TEST ONE. Money.
 
-Back at the diner, you make a bet with the trucker. Twenty dollars says Coca-Cola changes its formula tomorrow.
+You walk into a diner with no money and one idea. You bet the trucker at the counter. If you lose, you wash dishes for a week. If you win... twenty dollars. You say Coca-Cola changes its formula tomorrow.
 
 He laughs so hard he coughs. "Kid, Coke's been the same for a hundred years."
 
 The next morning, it's on every TV in the diner.
 
-Twenty dollars. That's a whole week of diner breakfasts in 1985.
+Twenty dollars. Your first real money in 1985. A week of breakfasts. And a motel room.
 
 So you bet him again. Double or nothing. They'll bring the old one back before the summer is over.
 
@@ -134,6 +174,10 @@ She opens the door. She doesn't know you. Of course she doesn't. You won't be bo
 "You look hungry, honey. Come in."
 
 She makes lemonade. Too much sugar. Exactly like she always did.
+
+Somewhere upstairs, a twelve-year-old is playing a video game, very loudly. Your dad.
+
+You don't go up there. You can't.
 
 That night, in your motel, you do something you swore you wouldn't. You turn the phone on. You play one saved voice message.
 

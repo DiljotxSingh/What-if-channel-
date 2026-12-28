@@ -13,3 +13,6 @@
 | $20 is "a week of diner breakfasts" | A 1985 diner breakfast cost ~$2–3 | Approximate; keep it loose |
 | $1M "buys a mansion" in 1985 | US median home price in 1985 was ~$75k | |
 | Grandma is 44 in 1985; you are born 16 years later (2001) | Story timeline, fiction | You are ~25 in 2026 |
+| A $20 bill "printed in 2017" looks fake in 1985 | Today's $20 design (with colour) came out in 2003; 1985 notes were plain green and black | |
+| Grandma is your dad's mom: 44 in 1985, dad is 12 | Story timeline, fiction | Dad born ~1973; you are born 2001 |
+| "Your parents haven't even met" | Fiction | |
