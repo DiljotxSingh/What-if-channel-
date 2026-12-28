@@ -17,3 +17,5 @@ out/*.log
 .venv-tools/
 .agents/skills/video-shotcraft/
 .venv-mos/
+out/ep9parts/*
+!out/ep9parts/run.sh
