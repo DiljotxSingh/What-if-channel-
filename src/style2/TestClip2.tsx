@@ -1,6 +1,6 @@
 import React from "react";
 import { Audio } from "@remotion/media";
-import { AbsoluteFill, Sequence, interpolate, staticFile } from "remotion";
+import { AbsoluteFill, interpolate, staticFile } from "remotion";
 import { Kid, INK } from "../demo/Kid";
 import { useT } from "../full/time";
 import { Sfx } from "../full/scene-kit";
@@ -332,10 +332,8 @@ export const Style3Test: React.FC = () => {
       {zoomFlash > 0 && <AbsoluteFill style={{ background: `rgba(220,235,255,${zoomFlash * 0.8})` }} />}
       <Hud2 />
       <AbsoluteFill style={{ background: "#000", opacity: r01(f, CLIP2_FRAMES30 - 12, CLIP2_FRAMES30) }} />
-      <Sequence from={-CLIP2_START * 2} name="Voice + music">
-        <Audio name="Voiceover" src={staticFile("ep08/voice.mp3")} />
-        <Audio name="Music" src={staticFile("ep08/music.wav")} />
-      </Sequence>
+      <Audio name="Voiceover" src={staticFile("ep08/voice.mp3")} trimBefore={CLIP2_START * 2} />
+      <Audio name="Music" src={staticFile("ep08/music.wav")} trimBefore={CLIP2_START * 2} />
       <Sfx name="stamp" at={44} vol={0.35} />
       <Sfx name="whoosh" at={62} vol={0.4} />
       <Sfx name="thud" at={83} vol={0.45} />
