@@ -109,10 +109,13 @@ def riser(dur, f0=200, f1=2400):
     noise = rng.standard_normal(n)
     out = np.zeros(n)
     # sweep a band-ish filter by blocks
-    blk = 2048
-    for i in range(0, n, blk):
-        fc = f0 * (f1 / f0) ** (i / n)
-        out[i : i + blk] = lp(noise[i : i + blk], fc, 1)[: len(out[i : i + blk])]
+    # one-pole low-pass swept per sample (no block edges, so no clicks)
+    fc = f0 * (f1 / f0) ** (np.arange(n) / n)
+    a = np.exp(-2 * np.pi * fc / SR)
+    y = 0.0
+    for i in range(n):
+        y = (1 - a[i]) * noise[i] + a[i] * y
+        out[i] = y
     tone = np.sin(2 * np.pi * np.cumsum(110 * 2 ** (u * 2.5)) / SR) * 0.4
     return (out * 0.6 + tone) * u ** 2.2
 
@@ -333,9 +336,10 @@ cur = 0.0
 for i in range(frames):
     cur += (act[i] - cur) * (0.33 if act[i] > cur else 0.02)
     g[i] = cur
-DUCK_DB = 9.0
-gain = np.repeat(10 ** (-DUCK_DB * g / 20), hop_)
-gain = np.pad(gain, (0, N - len(gain)), constant_values=gain[-1])[:N]
+DUCK_DB = 3.0  # ref video ducks ~3 dB, music stays present (was 9)
+# per-sample interpolation of the duck curve (10 ms steps made a zipper under the voice)
+gdb = -DUCK_DB * g
+gain = 10 ** (np.interp(np.arange(N), (np.arange(frames) + 0.5) * hop_, gdb) / 20)
 ducked = mix * gain[:, None]
 
 # ── calibrate: music RMS under speech = voice RMS − 22 dB (bible 7b: ≥20 dB below)
@@ -343,8 +347,10 @@ speech = np.repeat(active, hop_)[: N] > 0.5
 speech = np.pad(speech, (0, N - len(speech)))
 vr = 20 * np.log10(np.sqrt(np.mean(v[speech] ** 2)))
 mr = 20 * np.log10(np.sqrt(np.mean(ducked[speech].mean(1) ** 2)) + 1e-12)
-ducked *= 10 ** ((vr - 22 - mr) / 20)
-print(f"voice rms {vr:.1f} dB, music under speech now {vr-22:.1f} dB")
+ducked = lp(ducked.T, 8000).T  # leave the voice highs free
+mr = 20 * np.log10(np.sqrt(np.mean(ducked[speech].mean(1) ** 2)) + 1e-12)
+ducked *= 10 ** ((vr - 20 - mr) / 20)  # 20 dB under the voice (ref: 18-22)
+print(f"voice rms {vr:.1f} dB, music under speech now {vr-20:.1f} dB")
 
 def write(path, x):
     wavfile.write(path, SR, (np.clip(x, -1, 1) * 32767).astype(np.int16))
