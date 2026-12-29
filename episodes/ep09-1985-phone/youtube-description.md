@@ -14,7 +14,7 @@ Backups (A/B test):
 `out/WhatIf-1985.mp4`: 1920×1080, 60 fps, 8:35 (30,922 frames), mastered to −14.1 LUFS, true peak −1.9 dB. Audio mixed outside Remotion (scripts/mix_ep9.sh) to remove a crackle under the narration. Share copy (smaller, for phones): `out/WhatIf-1985-share.mp4`. House style 3 (first episode).
 
 ## Thumbnail
-- Alternative (reference-video style, made on request): `out/thumbnails/thumb9-1985-refstyle.png` (one vidIQ call, 22 credits, vidIQ self-score 57; flat vector + halftone 1985 street, kid with phone at 4% / NO SERVICE, three stunned 1985 locals, calendar tag 1985). Good pair for YouTube Test & compare.
+- Alternative (reference-video style, made on request): `out/thumbnails/thumb9-1985-refstyle.jpg` (upload this one, under 2 MB; PNG original alongside) (one vidIQ call, 22 credits, vidIQ self-score 57; flat vector + halftone 1985 street, kid with phone at 4% / NO SERVICE, three stunned 1985 locals, calendar tag 1985). Good pair for YouTube Test & compare.
 - Main: `out/thumbnails/thumb9-1985-vidiq.png` (one vidIQ call, 22 credits, bible §7 recipe, no refines; vidIQ self-score 91). Text "1985 + MY PHONE", shocked kid holding a phone at 4%, a red arrow, and a 1985 diner, station wagon, calendar and three stunned locals.
 
 ## Description (paste everything between the lines)
