@@ -1,0 +1,933 @@
+{
+ "text": "You took the job because nobody else would. Seven nights, guarding a mall that closed in 1999. Don't take the escalator after midnight. And if the music turns on\u2026 the speakers were cut out years ago. The last guard was Ray. On his last night, he radioed: \"Somebody's in the toy store.\" They only found his flashlight. Still on. Pointing at the escalator. He left three rules on the desk. Rule one: lock every gate by midnight. Rule two: if the music plays, don't move until it stops. Rule three: never go below the ground floor. Midnight. You lock the last gate. Biscuit won't stop growling at the dark. Two a.m. The escalator starts. Nobody's on it. Then the music. An old song\u2026 from speakers that aren't there. A little boy. On the PA. Your radio crackles. It's Dana, your manager. You look down at the radio. The battery slot is empty. The boy starts crying. The toy store\u2026 is one floor down. Do you go to the toy store, or lock the stairs and wait for morning? Vote. Most votes decide Night 2.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 72.4,
+   "text": "You took the job because nobody else would. Seven nights, guarding a mall that closed in 1999. Don't take the escalator after midnight. And if the music turns on\u2026 the speakers were cut out years ago. The last guard was Ray. On his last night, he radioed: \"Somebody's in the toy store.\" They only found his flashlight. Still on. Pointing at the escalator. He left three rules on the desk. Rule one: lock every gate by midnight. Rule two: if the music plays, don't move until it stops. Rule three: never go below the ground floor. Midnight. You lock the last gate. Biscuit won't stop growling at the dark. Two a.m. The escalator starts. Nobody's on it. Then the music. An old song\u2026 from speakers that aren't there. A little boy. On the PA. Your radio crackles. It's Dana, your manager. You look down at the radio. The battery slot is empty. The boy starts crying. The toy store\u2026 is one floor down. Do you go to the toy store, or lock the stairs and wait for morning? Vote. Most votes decide Night 2."
+  }
+ ],
+ "words": [
+  {
+   "word": "You",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": "took",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": "the",
+   "start": 0.58,
+   "end": 0.68
+  },
+  {
+   "word": "job",
+   "start": 0.72,
+   "end": 1.08
+  },
+  {
+   "word": "because",
+   "start": 1.4,
+   "end": 1.7
+  },
+  {
+   "word": "nobody",
+   "start": 1.841,
+   "end": 2.221
+  },
+  {
+   "word": "else",
+   "start": 2.301,
+   "end": 2.481
+  },
+  {
+   "word": "would.",
+   "start": 2.581,
+   "end": 2.841
+  },
+  {
+   "word": "Seven",
+   "start": 3.601,
+   "end": 3.901
+  },
+  {
+   "word": "nights,",
+   "start": 3.961,
+   "end": 4.261
+  },
+  {
+   "word": "guarding",
+   "start": 4.641,
+   "end": 4.921
+  },
+  {
+   "word": "a",
+   "start": 4.961,
+   "end": 5.001
+  },
+  {
+   "word": "mall",
+   "start": 5.041,
+   "end": 5.281
+  },
+  {
+   "word": "that",
+   "start": 5.321,
+   "end": 5.462
+  },
+  {
+   "word": "closed",
+   "start": 5.522,
+   "end": 5.862
+  },
+  {
+   "word": "in",
+   "start": 5.942,
+   "end": 6.022
+  },
+  {
+   "word": "1999.",
+   "start": 6.162,
+   "end": 7.202
+  },
+  {
+   "word": "Don't",
+   "start": 7.702,
+   "end": 7.942
+  },
+  {
+   "word": "take",
+   "start": 8.002,
+   "end": 8.182
+  },
+  {
+   "word": "the",
+   "start": 8.222,
+   "end": 8.302
+  },
+  {
+   "word": "escalator",
+   "start": 8.382,
+   "end": 8.882
+  },
+  {
+   "word": "after",
+   "start": 8.962,
+   "end": 9.183
+  },
+  {
+   "word": "midnight.",
+   "start": 9.243,
+   "end": 9.643
+  },
+  {
+   "word": "And",
+   "start": 10.143,
+   "end": 10.243
+  },
+  {
+   "word": "if",
+   "start": 10.303,
+   "end": 10.383
+  },
+  {
+   "word": "the",
+   "start": 10.443,
+   "end": 10.543
+  },
+  {
+   "word": "music",
+   "start": 10.603,
+   "end": 10.963
+  },
+  {
+   "word": "turns",
+   "start": 11.003,
+   "end": 11.283
+  },
+  {
+   "word": "on\u2026",
+   "start": 11.443,
+   "end": 11.563
+  },
+  {
+   "word": "the",
+   "start": 12.243,
+   "end": 12.343
+  },
+  {
+   "word": "speakers",
+   "start": 12.403,
+   "end": 12.824
+  },
+  {
+   "word": "were",
+   "start": 12.864,
+   "end": 13.004
+  },
+  {
+   "word": "cut",
+   "start": 13.024,
+   "end": 13.184
+  },
+  {
+   "word": "out",
+   "start": 13.224,
+   "end": 13.364
+  },
+  {
+   "word": "years",
+   "start": 13.424,
+   "end": 13.704
+  },
+  {
+   "word": "ago.",
+   "start": 13.764,
+   "end": 14.024
+  },
+  {
+   "word": "The",
+   "start": 14.644,
+   "end": 14.744
+  },
+  {
+   "word": "last",
+   "start": 14.804,
+   "end": 15.064
+  },
+  {
+   "word": "guard",
+   "start": 15.124,
+   "end": 15.384
+  },
+  {
+   "word": "was",
+   "start": 15.444,
+   "end": 15.584
+  },
+  {
+   "word": "Ray.",
+   "start": 15.704,
+   "end": 15.964
+  },
+  {
+   "word": "On",
+   "start": 16.445,
+   "end": 16.505
+  },
+  {
+   "word": "his",
+   "start": 16.525,
+   "end": 16.645
+  },
+  {
+   "word": "last",
+   "start": 16.685,
+   "end": 16.925
+  },
+  {
+   "word": "night,",
+   "start": 17.005,
+   "end": 17.225
+  },
+  {
+   "word": "he",
+   "start": 17.405,
+   "end": 17.545
+  },
+  {
+   "word": "radioed:",
+   "start": 17.585,
+   "end": 18.025
+  },
+  {
+   "word": "\"Somebody's",
+   "start": 18.045,
+   "end": 18.885
+  },
+  {
+   "word": "in",
+   "start": 18.925,
+   "end": 18.985
+  },
+  {
+   "word": "the",
+   "start": 19.025,
+   "end": 19.085
+  },
+  {
+   "word": "toy",
+   "start": 19.145,
+   "end": 19.365
+  },
+  {
+   "word": "store.\"",
+   "start": 19.425,
+   "end": 19.725
+  },
+  {
+   "word": "They",
+   "start": 20.286,
+   "end": 20.426
+  },
+  {
+   "word": "only",
+   "start": 20.466,
+   "end": 20.666
+  },
+  {
+   "word": "found",
+   "start": 20.726,
+   "end": 20.926
+  },
+  {
+   "word": "his",
+   "start": 20.966,
+   "end": 21.066
+  },
+  {
+   "word": "flashlight.",
+   "start": 21.126,
+   "end": 21.706
+  },
+  {
+   "word": "Still",
+   "start": 22.346,
+   "end": 22.606
+  },
+  {
+   "word": "on.",
+   "start": 22.766,
+   "end": 22.886
+  },
+  {
+   "word": "Pointing",
+   "start": 23.446,
+   "end": 23.787
+  },
+  {
+   "word": "at",
+   "start": 23.827,
+   "end": 23.887
+  },
+  {
+   "word": "the",
+   "start": 23.927,
+   "end": 23.987
+  },
+  {
+   "word": "escalator.",
+   "start": 24.067,
+   "end": 24.587
+  },
+  {
+   "word": "He",
+   "start": 25.187,
+   "end": 25.307
+  },
+  {
+   "word": "left",
+   "start": 25.347,
+   "end": 25.567
+  },
+  {
+   "word": "three",
+   "start": 25.687,
+   "end": 25.947
+  },
+  {
+   "word": "rules",
+   "start": 26.027,
+   "end": 26.327
+  },
+  {
+   "word": "on",
+   "start": 26.387,
+   "end": 26.447
+  },
+  {
+   "word": "the",
+   "start": 26.487,
+   "end": 26.567
+  },
+  {
+   "word": "desk.",
+   "start": 26.587,
+   "end": 26.907
+  },
+  {
+   "word": "Rule",
+   "start": 27.448,
+   "end": 27.688
+  },
+  {
+   "word": "one:",
+   "start": 27.848,
+   "end": 27.988
+  },
+  {
+   "word": "lock",
+   "start": 28.368,
+   "end": 28.588
+  },
+  {
+   "word": "every",
+   "start": 28.788,
+   "end": 29.008
+  },
+  {
+   "word": "gate",
+   "start": 29.068,
+   "end": 29.288
+  },
+  {
+   "word": "by",
+   "start": 29.348,
+   "end": 29.468
+  },
+  {
+   "word": "midnight.",
+   "start": 29.548,
+   "end": 29.928
+  },
+  {
+   "word": "Rule",
+   "start": 30.408,
+   "end": 30.628
+  },
+  {
+   "word": "two:",
+   "start": 30.688,
+   "end": 30.949
+  },
+  {
+   "word": "if",
+   "start": 31.389,
+   "end": 31.469
+  },
+  {
+   "word": "the",
+   "start": 31.509,
+   "end": 31.589
+  },
+  {
+   "word": "music",
+   "start": 31.629,
+   "end": 31.909
+  },
+  {
+   "word": "plays,",
+   "start": 31.929,
+   "end": 32.269
+  },
+  {
+   "word": "don't",
+   "start": 32.609,
+   "end": 32.829
+  },
+  {
+   "word": "move",
+   "start": 32.889,
+   "end": 33.129
+  },
+  {
+   "word": "until",
+   "start": 33.189,
+   "end": 33.389
+  },
+  {
+   "word": "it",
+   "start": 33.449,
+   "end": 33.509
+  },
+  {
+   "word": "stops.",
+   "start": 33.569,
+   "end": 33.949
+  },
+  {
+   "word": "Rule",
+   "start": 34.53,
+   "end": 34.75
+  },
+  {
+   "word": "three:",
+   "start": 34.81,
+   "end": 35.13
+  },
+  {
+   "word": "never",
+   "start": 35.69,
+   "end": 35.97
+  },
+  {
+   "word": "go",
+   "start": 36.09,
+   "end": 36.23
+  },
+  {
+   "word": "below",
+   "start": 36.27,
+   "end": 36.51
+  },
+  {
+   "word": "the",
+   "start": 36.55,
+   "end": 36.63
+  },
+  {
+   "word": "ground",
+   "start": 36.65,
+   "end": 36.91
+  },
+  {
+   "word": "floor.",
+   "start": 36.97,
+   "end": 37.27
+  },
+  {
+   "word": "Midnight.",
+   "start": 37.93,
+   "end": 38.331
+  },
+  {
+   "word": "You",
+   "start": 38.791,
+   "end": 38.931
+  },
+  {
+   "word": "lock",
+   "start": 38.971,
+   "end": 39.171
+  },
+  {
+   "word": "the",
+   "start": 39.211,
+   "end": 39.311
+  },
+  {
+   "word": "last",
+   "start": 39.351,
+   "end": 39.611
+  },
+  {
+   "word": "gate.",
+   "start": 39.651,
+   "end": 39.911
+  },
+  {
+   "word": "Biscuit",
+   "start": 40.311,
+   "end": 40.691
+  },
+  {
+   "word": "won't",
+   "start": 40.771,
+   "end": 40.971
+  },
+  {
+   "word": "stop",
+   "start": 41.011,
+   "end": 41.251
+  },
+  {
+   "word": "growling",
+   "start": 41.311,
+   "end": 41.712
+  },
+  {
+   "word": "at",
+   "start": 41.752,
+   "end": 41.812
+  },
+  {
+   "word": "the",
+   "start": 41.832,
+   "end": 41.912
+  },
+  {
+   "word": "dark.",
+   "start": 41.952,
+   "end": 42.252
+  },
+  {
+   "word": "Two",
+   "start": 42.872,
+   "end": 43.112
+  },
+  {
+   "word": "a.m.",
+   "start": 43.232,
+   "end": 43.592
+  },
+  {
+   "word": "The",
+   "start": 44.172,
+   "end": 44.272
+  },
+  {
+   "word": "escalator",
+   "start": 44.352,
+   "end": 44.852
+  },
+  {
+   "word": "starts.",
+   "start": 44.892,
+   "end": 45.273
+  },
+  {
+   "word": "Nobody's",
+   "start": 45.933,
+   "end": 46.333
+  },
+  {
+   "word": "on",
+   "start": 46.453,
+   "end": 46.553
+  },
+  {
+   "word": "it.",
+   "start": 46.593,
+   "end": 46.693
+  },
+  {
+   "word": "Then",
+   "start": 47.193,
+   "end": 47.373
+  },
+  {
+   "word": "the",
+   "start": 47.413,
+   "end": 47.513
+  },
+  {
+   "word": "music.",
+   "start": 47.573,
+   "end": 48.013
+  },
+  {
+   "word": "An",
+   "start": 48.613,
+   "end": 48.693
+  },
+  {
+   "word": "old",
+   "start": 48.833,
+   "end": 49.014
+  },
+  {
+   "word": "song\u2026",
+   "start": 49.114,
+   "end": 49.454
+  },
+  {
+   "word": "from",
+   "start": 49.874,
+   "end": 50.034
+  },
+  {
+   "word": "speakers",
+   "start": 50.114,
+   "end": 50.574
+  },
+  {
+   "word": "that",
+   "start": 50.614,
+   "end": 50.754
+  },
+  {
+   "word": "aren't",
+   "start": 50.814,
+   "end": 50.974
+  },
+  {
+   "word": "there.",
+   "start": 51.034,
+   "end": 51.294
+  },
+  {
+   "word": "A",
+   "start": 51.914,
+   "end": 51.954
+  },
+  {
+   "word": "little",
+   "start": 52.014,
+   "end": 52.234
+  },
+  {
+   "word": "boy.",
+   "start": 52.274,
+   "end": 52.615
+  },
+  {
+   "word": "On",
+   "start": 53.135,
+   "end": 53.195
+  },
+  {
+   "word": "the",
+   "start": 53.235,
+   "end": 53.315
+  },
+  {
+   "word": "PA.",
+   "start": 53.355,
+   "end": 53.815
+  },
+  {
+   "word": "Your",
+   "start": 54.275,
+   "end": 54.415
+  },
+  {
+   "word": "radio",
+   "start": 54.455,
+   "end": 54.755
+  },
+  {
+   "word": "crackles.",
+   "start": 54.815,
+   "end": 55.255
+  },
+  {
+   "word": "It's",
+   "start": 55.655,
+   "end": 55.775
+  },
+  {
+   "word": "Dana,",
+   "start": 55.815,
+   "end": 56.176
+  },
+  {
+   "word": "your",
+   "start": 56.336,
+   "end": 56.476
+  },
+  {
+   "word": "manager.",
+   "start": 56.516,
+   "end": 56.916
+  },
+  {
+   "word": "You",
+   "start": 57.336,
+   "end": 57.456
+  },
+  {
+   "word": "look",
+   "start": 57.476,
+   "end": 57.656
+  },
+  {
+   "word": "down",
+   "start": 57.696,
+   "end": 57.896
+  },
+  {
+   "word": "at",
+   "start": 57.936,
+   "end": 57.996
+  },
+  {
+   "word": "the",
+   "start": 58.036,
+   "end": 58.116
+  },
+  {
+   "word": "radio.",
+   "start": 58.156,
+   "end": 58.576
+  },
+  {
+   "word": "The",
+   "start": 59.036,
+   "end": 59.156
+  },
+  {
+   "word": "battery",
+   "start": 59.196,
+   "end": 59.576
+  },
+  {
+   "word": "slot",
+   "start": 59.596,
+   "end": 59.877
+  },
+  {
+   "word": "is",
+   "start": 59.917,
+   "end": 59.977
+  },
+  {
+   "word": "empty.",
+   "start": 60.117,
+   "end": 60.437
+  },
+  {
+   "word": "The",
+   "start": 60.957,
+   "end": 61.057
+  },
+  {
+   "word": "boy",
+   "start": 61.097,
+   "end": 61.317
+  },
+  {
+   "word": "starts",
+   "start": 61.377,
+   "end": 61.657
+  },
+  {
+   "word": "crying.",
+   "start": 61.757,
+   "end": 62.177
+  },
+  {
+   "word": "The",
+   "start": 62.657,
+   "end": 62.757
+  },
+  {
+   "word": "toy",
+   "start": 62.797,
+   "end": 63.057
+  },
+  {
+   "word": "store\u2026",
+   "start": 63.097,
+   "end": 63.438
+  },
+  {
+   "word": "is",
+   "start": 63.838,
+   "end": 63.918
+  },
+  {
+   "word": "one",
+   "start": 64.078,
+   "end": 64.178
+  },
+  {
+   "word": "floor",
+   "start": 64.238,
+   "end": 64.498
+  },
+  {
+   "word": "down.",
+   "start": 64.538,
+   "end": 64.838
+  },
+  {
+   "word": "Do",
+   "start": 65.278,
+   "end": 65.378
+  },
+  {
+   "word": "you",
+   "start": 65.418,
+   "end": 65.558
+  },
+  {
+   "word": "go",
+   "start": 65.598,
+   "end": 65.738
+  },
+  {
+   "word": "to",
+   "start": 65.778,
+   "end": 65.838
+  },
+  {
+   "word": "the",
+   "start": 65.878,
+   "end": 65.958
+  },
+  {
+   "word": "toy",
+   "start": 65.998,
+   "end": 66.218
+  },
+  {
+   "word": "store,",
+   "start": 66.258,
+   "end": 66.578
+  },
+  {
+   "word": "or",
+   "start": 66.878,
+   "end": 66.979
+  },
+  {
+   "word": "lock",
+   "start": 67.059,
+   "end": 67.299
+  },
+  {
+   "word": "the",
+   "start": 67.319,
+   "end": 67.399
+  },
+  {
+   "word": "stairs",
+   "start": 67.439,
+   "end": 67.819
+  },
+  {
+   "word": "and",
+   "start": 67.919,
+   "end": 68.019
+  },
+  {
+   "word": "wait",
+   "start": 68.079,
+   "end": 68.259
+  },
+  {
+   "word": "for",
+   "start": 68.299,
+   "end": 68.419
+  },
+  {
+   "word": "morning?",
+   "start": 68.479,
+   "end": 68.819
+  },
+  {
+   "word": "Vote.",
+   "start": 69.279,
+   "end": 69.579
+  },
+  {
+   "word": "Most",
+   "start": 69.999,
+   "end": 70.259
+  },
+  {
+   "word": "votes",
+   "start": 70.319,
+   "end": 70.579
+  },
+  {
+   "word": "decide",
+   "start": 70.64,
+   "end": 71.1
+  },
+  {
+   "word": "Night",
+   "start": 71.64,
+   "end": 71.82
+  },
+  {
+   "word": "2.",
+   "start": 71.84,
+   "end": 71.88
+  }
+ ]
+}
