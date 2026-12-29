@@ -20,3 +20,5 @@ out/*.log
 out/ep9parts/*
 !out/ep9parts/run.sh
 out/crackle-test/
+out/s1/*.wav
+out/s1/render.log
