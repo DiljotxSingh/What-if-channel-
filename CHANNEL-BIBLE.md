@@ -152,6 +152,12 @@ Spend more only if the creator asks. Ep 4 wasted 115 credits learning this; the 
 
 ## 7b. Music & mix rule (from the creator, after Ep 4: "worst BGM, overpowering the vocals")
 
+**From Ep 9 on (creator heard crackle under the narration):** never ship Remotion's own audio render.
+Render picture only (`--muted`), build the SFX stem in Python from the SoundFx list (`scripts/sfx_stem9.py`),
+and mix voice + music + SFX with `scripts/mix_ep9.sh` (voice HPF 80 Hz + ~3:1 compression, music 20 dB under
+with a smooth 3 dB duck and LP 8 kHz, SFX hits around the voice level or lower, two-pass loudnorm, no hard limiter).
+Remotion's audio added high-frequency noise ~20 dB under the voice. Pacing/levels target: research/style-ref-audio.md.
+
 **What went wrong in Ep 4 (measured):** voice −26 LUFS (far too quiet); music only ~5 dB under the voice,
 and LOUDER than the voice in every pause; whole video −22 LUFS. The vidIQ AI tracks also sounded cheap and kiddy.
 
@@ -192,7 +198,7 @@ Render the full video only after the creator says the mix is good.
 | 6 | What If You Didn't Sleep for 30 Days? | 6:01 | 973 words | thumb6 "720 HOURS AWAKE" (vidIQ 69, one call) | RENDERED at 60 fps, 2560×1440 (out/WhatIf-No-Sleep.mp4). Explainer, no A/B. Twists: notebook cold open, talking Biscuit, Leo was never there, Mom's camera shows microsleeps, Biscuit stayed up too. New since Ep 6: fps-independent time (src/full/time.ts useT), Kid `tired`, Dog `asleep`, score scripts/make_music6.py. Short #1 = decision series part 1 (src/ep06/ShortNoSleep.tsx, own voice, ends on a day-3 A/B: sleep 1 h vs stay awake before the math test) |
 | 7 | What If You Got $1 Billion but Had to Spend It in 30 Days? (Shorts series) | — | — | Short thumb: thumb7-Billion-Short-vidiq.png | Short #1: out/Short-Billion-1-v2.mp4 (A party vs B rocket; B won). Short #2: out/Short-Billion-2.mp4 (70 s, −14.2 LUFS; src/ep07/ShortBillion2.tsx; trailer-style opening + Earshot suspense bed). Part 3 vote: A (give tickets away, class flies without you) vs B (cancel, refund, spend $880M in one day) |
 | 8 | What If You Woke Up in 2019? (creator-written story) | out/WhatIf-Time-Travel.mp4 (6:22, 1920×1080 60 fps, −14.4 LUFS, TP −1.5) | src/ep08 (52 scenes; Kid age kid/adult + outfits; POV kit) | thumb8-TimeTravel-vidiq.png (one call, alien hints) | Score: scripts/make_music8.py; SFX: public/sfx/ep08 (Earshot). Short: creator writes it |
-| 9 | What If You Woke Up in 1985 With Only Your Phone? | out/WhatIf-1985.mp4 (8:35, 1920×1080 60 fps, −14.0 LUFS, TP −1.9; rendered in 7 chunks via out/ep9parts/run.sh, ~4 h on 4 CPUs; master = two-pass loudnorm TP −3 + 0.8 dB, AAC 320k. NEVER push +10 dB into a fast alimiter: it crackled under the narration) | src/ep09 (56 scenes, first Style 3 episode; kit9 sets/props; 1985 Person looks) | thumb9-1985-vidiq.png (one call, score 91) | Score: scripts/make_music9.py; SFX: public/sfx (existing). Voice: Christian, 2 directed parts |
+| 9 | What If You Woke Up in 1985 With Only Your Phone? | out/WhatIf-1985.mp4 (8:35, 1920×1080 60 fps, −14.0 LUFS, TP −1.9; rendered in 7 chunks via out/ep9parts/run.sh, ~4 h on 4 CPUs; audio re-mixed outside Remotion (scripts/sfx_stem9.py + scripts/mix_ep9.sh): Remotion's audio render crackled under the narration) | src/ep09 (56 scenes, first Style 3 episode; kit9 sets/props; 1985 Person looks) | thumb9-1985-vidiq.png (one call, score 91) | Score: scripts/make_music9.py; SFX: public/sfx (existing). Voice: Christian, 2 directed parts |
 
 ## 10. Channel branding
 

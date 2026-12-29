@@ -11,7 +11,7 @@ Backups (A/B test):
 
 
 ## Video file
-`out/WhatIf-1985.mp4`: 1920×1080, 60 fps, 8:35 (30,922 frames), mastered to −14.0 LUFS, true peak −1.9 dB (two-pass loudnorm, no hard limiter; the first master crackled under the voice). Share copy (smaller, for phones): `out/WhatIf-1985-share.mp4`. House style 3 (first episode).
+`out/WhatIf-1985.mp4`: 1920×1080, 60 fps, 8:35 (30,922 frames), mastered to −14.1 LUFS, true peak −1.9 dB. Audio mixed outside Remotion (scripts/mix_ep9.sh) to remove a crackle under the narration. Share copy (smaller, for phones): `out/WhatIf-1985-share.mp4`. House style 3 (first episode).
 
 ## Thumbnail
 - Main: `out/thumbnails/thumb9-1985-vidiq.png` (one vidIQ call, 22 credits, bible §7 recipe, no refines; vidIQ self-score 91). Text "1985 + MY PHONE", shocked kid holding a phone at 4%, a red arrow, and a 1985 diner, station wagon, calendar and three stunned locals.
