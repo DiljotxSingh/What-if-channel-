@@ -156,7 +156,10 @@ Spend more only if the creator asks. Ep 4 wasted 115 credits learning this; the 
 Render picture only (`--muted`), build the SFX stem in Python from the SoundFx list (`scripts/sfx_stem9.py`),
 and mix voice + music + SFX with `scripts/mix_ep9.sh` (voice HPF 80 Hz + ~3:1 compression, music 20 dB under
 with a smooth 3 dB duck and LP 8 kHz, SFX hits around the voice level or lower, two-pass loudnorm, no hard limiter).
-Remotion's audio added high-frequency noise ~20 dB under the voice. Pacing/levels target: research/style-ref-audio.md.
+Remotion's audio added high-frequency noise ~20 dB under the voice.
+**The real crackle (found Dec 29, creator A/B):** re-encoding the joined ElevenLabs parts to MP3 (ffmpeg concat → libmp3lame)
+made the voice crackle; the raw ElevenLabs parts were clean. NEVER re-encode the voice: join the parts as lossless WAV
+(`public/ep09/voice-clean.wav`, 24-bit) and keep the exact part offsets so word timings don't move. Pacing/levels target: research/style-ref-audio.md.
 
 **What went wrong in Ep 4 (measured):** voice −26 LUFS (far too quiet); music only ~5 dB under the voice,
 and LOUDER than the voice in every pause; whole video −22 LUFS. The vidIQ AI tracks also sounded cheap and kiddy.

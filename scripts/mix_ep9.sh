@@ -11,7 +11,7 @@ cd /home/user
 SFXG=${1:-0}
 P=out/ep9parts
 R="aresample=48000:resampler=soxr:precision=28"
-ffmpeg -v error -y -i public/ep09/voice.mp3 -i public/ep09/music.wav -i $P/sfx.wav -filter_complex "\
+ffmpeg -v error -y -i public/ep09/voice-clean.wav -i public/ep09/music.wav -i $P/sfx.wav -filter_complex "\
 [0:a]$R,aformat=sample_fmts=fltp:channel_layouts=mono,highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=6:release=120:knee=6:makeup=1,pan=stereo|c0=c0|c1=c0[v];\
 [1:a]$R,aformat=sample_fmts=fltp:channel_layouts=stereo[m];\
 [2:a]$R,aformat=sample_fmts=fltp:channel_layouts=stereo,volume=${SFXG}dB[s];\

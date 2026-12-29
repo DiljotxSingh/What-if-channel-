@@ -320,7 +320,7 @@ mix *= 0.7
 # ── side-chain duck under the voice
 tmpwav = "/tmp/claude-0/ep9_voice_tmp.wav"
 subprocess.run(["mkdir", "-p", "/tmp/claude-0"])
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{ROOT}/public/ep09/voice.mp3", "-ac", "1", "-ar", str(SR), tmpwav], check=True)
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{ROOT}/public/ep09/voice-clean.wav", "-ac", "1", "-ar", str(SR), tmpwav], check=True)
 _, v = wavfile.read(tmpwav)
 v = v.astype(np.float64) / 32768
 v = np.pad(v, (0, max(0, N - len(v))))[:N]

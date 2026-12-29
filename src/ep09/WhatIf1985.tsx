@@ -112,7 +112,7 @@ export const WhatIf1985: React.FC<{ withAudio?: boolean }> = ({ withAudio = true
       <AbsoluteFill style={{ background: "#000", opacity: Math.min(1, Math.max(0, (f - VIDEO_FRAMES - 10) / 30)) }} />
       {withAudio && (
         <>
-          <Audio name="Voiceover" src={staticFile("ep09/voice.mp3")} />
+          <Audio name="Voiceover" src={staticFile("ep09/voice-clean.wav")} />
           <Audio name="Music" src={staticFile("ep09/music.wav")} />
           <Cc.SoundFx />
         </>
