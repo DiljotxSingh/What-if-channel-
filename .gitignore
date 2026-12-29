@@ -19,3 +19,4 @@ out/*.log
 .venv-mos/
 out/ep9parts/*
 !out/ep9parts/run.sh
+out/crackle-test/
