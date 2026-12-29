@@ -90,6 +90,14 @@ Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, writte
 1. Open mid-moment (no intro); 2–3 quick "proof" beats; title question at ~0:30–0:50.
    Since Ep 4: cold open on the climax (5–10 s) → "X YEARS EARLIER" card; a live on-screen counter (age, money, timer); Part 2s show the winning comment ("TOP COMMENT: …"). Shorts: cut every 1.5–2.5 s. See script-rules.md, "Hook lessons from a viral reel".
    **From Ep 6 on: every Short has its OWN 45–60 s script (a complete mini-story, not a cut-down of the episode).** See script-rules.md, "Shorts have their own script".
+   **From Dec 29, 2026 (creator approved): Shorts run as "You Decide" SERIES of 5–7 parts on one premise** (format from @stickfields_,
+   research/ig-stickfields-series-format.md). Part 1 = the strongest idea: a role + two eerie rules in the first 3 s, a missing person
+   before you, numbered rules on screen, clock jumps, two people who contradict each other, a clue that flips trust, stakes peak, choice.
+   Parts 2–N open in the first second with "Most of you said …" + the poll card; each part = one consequence, one new reveal, one rule
+   paying off, the same two people disagreeing, a choice where BOTH options cost something. Finale shows what the other choice would
+   have done, closes every thread, ends on a quiet line + "THE END · FOLLOW FOR THE NEXT STORY". HUD label "PART 1 OF 7" + clock +
+   countdown + a status line; name tags on first appearance; A red / B green buttons held 5–6 s; title card after. 80–100 s allowed,
+   ~130–140 wpm with real pauses.
 2. Rules of the world + one limit → escalation ladder (each rung = real fact + payoff) → the cost → heart (a lovable side character) → **main twist at 65–75 %** → payoff → **second hook at 90–95 %** → A/B vote + "Part 2".
 3. Second person, present tense, mostly <10-word sentences, dry warm humour.
 4. Every real fact gets checked against a source before recording (list them in the description).
