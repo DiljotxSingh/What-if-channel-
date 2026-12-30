@@ -1,0 +1,1175 @@
+{
+  "text": "Mrs. Hale next door offers you $500. Seven nights. Just feed her cat. She hands you the keys and a note. Rule one. Feed the cat at eight. Never late. Rule two. Never open the basement door, no matter who knocks. Rule three. If I call, don't answer. I won't be calling. Then she drives away. Night one. Biscuit won't come inside. He just sits on the porch. 8 p.m. You feed the cat. Her caller says, salt. 11 p.m. The house goes quiet. Too quiet. Then three knocks from behind the basement door. Your heart stops. She left this morning. You watched her go. Then the kitchen phone rings. The screen says, hail M. You don't pick up. The machine clicks on. Pepper, the cat's name is Salt, and the line is still open. Behind you, this kid finally walks in, straight to the basement door and wags his tail. Do you open the basement or pick up the phone? Vote. Most votes decide night two.",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.151,
+      "end": 3.134,
+      "text": "Mrs. Hale next door offers you $500."
+    },
+    {
+      "start": 3.654,
+      "end": 4.254,
+      "text": "Seven nights."
+    },
+    {
+      "start": 4.795,
+      "end": 5.696,
+      "text": "Just feed her cat."
+    },
+    {
+      "start": 6.316,
+      "end": 8.678,
+      "text": "She hands you the keys and a note."
+    },
+    {
+      "start": 9.339,
+      "end": 9.879,
+      "text": "Rule one."
+    },
+    {
+      "start": 10.46,
+      "end": 11.641,
+      "text": "Feed the cat at eight."
+    },
+    {
+      "start": 12.161,
+      "end": 12.721,
+      "text": "Never late."
+    },
+    {
+      "start": 13.242,
+      "end": 13.822,
+      "text": "Rule two."
+    },
+    {
+      "start": 14.463,
+      "end": 17.325,
+      "text": "Never open the basement door, no matter who knocks."
+    },
+    {
+      "start": 17.966,
+      "end": 18.626,
+      "text": "Rule three."
+    },
+    {
+      "start": 19.307,
+      "end": 21.148,
+      "text": "If I call, don't answer."
+    },
+    {
+      "start": 21.869,
+      "end": 22.65,
+      "text": "I won't be calling."
+    },
+    {
+      "start": 23.27,
+      "end": 24.291,
+      "text": "Then she drives away."
+    },
+    {
+      "start": 25.072,
+      "end": 25.592,
+      "text": "Night one."
+    },
+    {
+      "start": 26.173,
+      "end": 27.473,
+      "text": "Biscuit won't come inside."
+    },
+    {
+      "start": 27.813,
+      "end": 28.974,
+      "text": "He just sits on the porch."
+    },
+    {
+      "start": 29.714,
+      "end": 31.475,
+      "text": "8 p.m. You feed the cat."
+    },
+    {
+      "start": 31.935,
+      "end": 33.476,
+      "text": "Her caller says, salt."
+    },
+    {
+      "start": 34.336,
+      "end": 34.857,
+      "text": "11 p.m."
+    },
+    {
+      "start": 35.357,
+      "end": 36.537,
+      "text": "The house goes quiet."
+    },
+    {
+      "start": 37.058,
+      "end": 37.738,
+      "text": "Too quiet."
+    },
+    {
+      "start": 38.218,
+      "end": 41.44,
+      "text": "Then three knocks from behind the basement door."
+    },
+    {
+      "start": 41.92,
+      "end": 42.88,
+      "text": "Your heart stops."
+    },
+    {
+      "start": 43.361,
+      "end": 44.361,
+      "text": "She left this morning."
+    },
+    {
+      "start": 44.561,
+      "end": 45.482,
+      "text": "You watched her go."
+    },
+    {
+      "start": 45.982,
+      "end": 47.282,
+      "text": "Then the kitchen phone rings."
+    },
+    {
+      "start": 47.683,
+      "end": 50.844,
+      "text": "The screen says, hail M. You don't pick up."
+    },
+    {
+      "start": 51.264,
+      "end": 52.325,
+      "text": "The machine clicks on."
+    },
+    {
+      "start": 52.825,
+      "end": 57.376,
+      "text": "Pepper, the cat's name is Salt, and the line is still open."
+    },
+    {
+      "start": 57.776,
+      "end": 63.249,
+      "text": "Behind you, this kid finally walks in, straight to the basement door and wags his tail."
+    },
+    {
+      "start": 63.71,
+      "end": 65.995,
+      "text": "Do you open the basement or pick up the phone?"
+    },
+    {
+      "start": 66.476,
+      "end": 66.777,
+      "text": "Vote."
+    },
+    {
+      "start": 67.138,
+      "end": 68.782,
+      "text": "Most votes decide night two."
+    }
+  ],
+  "words": [
+    {
+      "word": "Mrs.",
+      "start": 0.151,
+      "end": 0.431,
+      "score": 0.51
+    },
+    {
+      "word": "Hale",
+      "start": 0.511,
+      "end": 0.812,
+      "score": 0.791
+    },
+    {
+      "word": "next",
+      "start": 0.872,
+      "end": 1.052,
+      "score": 0.829
+    },
+    {
+      "word": "door",
+      "start": 1.092,
+      "end": 1.352,
+      "score": 0.649
+    },
+    {
+      "word": "offers",
+      "start": 1.512,
+      "end": 1.772,
+      "score": 0.856
+    },
+    {
+      "word": "you",
+      "start": 1.812,
+      "end": 2.693,
+      "score": 0.626
+    },
+    {
+      "word": "$500.",
+      "start": 2.733,
+      "end": 3.134,
+      "score": 0.735
+    },
+    {
+      "word": "Seven",
+      "start": 3.654,
+      "end": 3.934,
+      "score": 0.814
+    },
+    {
+      "word": "nights.",
+      "start": 3.994,
+      "end": 4.254,
+      "score": 0.873
+    },
+    {
+      "word": "Just",
+      "start": 4.795,
+      "end": 4.995,
+      "score": 0.838
+    },
+    {
+      "word": "feed",
+      "start": 5.035,
+      "end": 5.215,
+      "score": 0.989
+    },
+    {
+      "word": "her",
+      "start": 5.255,
+      "end": 5.355,
+      "score": 0.895
+    },
+    {
+      "word": "cat.",
+      "start": 5.395,
+      "end": 5.696,
+      "score": 0.972
+    },
+    {
+      "word": "She",
+      "start": 6.316,
+      "end": 6.456,
+      "score": 0.722
+    },
+    {
+      "word": "hands",
+      "start": 6.536,
+      "end": 6.797,
+      "score": 0.904
+    },
+    {
+      "word": "you",
+      "start": 6.837,
+      "end": 6.957,
+      "score": 0.795
+    },
+    {
+      "word": "the",
+      "start": 6.977,
+      "end": 7.057,
+      "score": 0.835
+    },
+    {
+      "word": "keys",
+      "start": 7.097,
+      "end": 7.477,
+      "score": 0.714
+    },
+    {
+      "word": "and",
+      "start": 8.118,
+      "end": 8.238,
+      "score": 0.884
+    },
+    {
+      "word": "a",
+      "start": 8.278,
+      "end": 8.318,
+      "score": 0.497
+    },
+    {
+      "word": "note.",
+      "start": 8.398,
+      "end": 8.678,
+      "score": 0.884
+    },
+    {
+      "word": "Rule",
+      "start": 9.339,
+      "end": 9.579,
+      "score": 0.837
+    },
+    {
+      "word": "one.",
+      "start": 9.739,
+      "end": 9.879,
+      "score": 0.714
+    },
+    {
+      "word": "Feed",
+      "start": 10.46,
+      "end": 10.68,
+      "score": 0.695
+    },
+    {
+      "word": "the",
+      "start": 10.72,
+      "end": 10.82,
+      "score": 0.667
+    },
+    {
+      "word": "cat",
+      "start": 10.86,
+      "end": 11.12,
+      "score": 0.754
+    },
+    {
+      "word": "at",
+      "start": 11.22,
+      "end": 11.3,
+      "score": 0.816
+    },
+    {
+      "word": "eight.",
+      "start": 11.44,
+      "end": 11.641,
+      "score": 0.792
+    },
+    {
+      "word": "Never",
+      "start": 12.161,
+      "end": 12.421,
+      "score": 0.772
+    },
+    {
+      "word": "late.",
+      "start": 12.481,
+      "end": 12.721,
+      "score": 0.961
+    },
+    {
+      "word": "Rule",
+      "start": 13.242,
+      "end": 13.482,
+      "score": 0.759
+    },
+    {
+      "word": "two.",
+      "start": 13.562,
+      "end": 13.822,
+      "score": 0.806
+    },
+    {
+      "word": "Never",
+      "start": 14.463,
+      "end": 14.763,
+      "score": 0.704
+    },
+    {
+      "word": "open",
+      "start": 14.923,
+      "end": 15.123,
+      "score": 0.969
+    },
+    {
+      "word": "the",
+      "start": 15.163,
+      "end": 15.244,
+      "score": 0.833
+    },
+    {
+      "word": "basement",
+      "start": 15.264,
+      "end": 15.644,
+      "score": 0.982
+    },
+    {
+      "word": "door,",
+      "start": 15.684,
+      "end": 15.944,
+      "score": 0.884
+    },
+    {
+      "word": "no",
+      "start": 16.264,
+      "end": 16.364,
+      "score": 0.82
+    },
+    {
+      "word": "matter",
+      "start": 16.404,
+      "end": 16.625,
+      "score": 0.806
+    },
+    {
+      "word": "who",
+      "start": 16.725,
+      "end": 16.925,
+      "score": 0.851
+    },
+    {
+      "word": "knocks.",
+      "start": 16.985,
+      "end": 17.325,
+      "score": 0.831
+    },
+    {
+      "word": "Rule",
+      "start": 17.966,
+      "end": 18.226,
+      "score": 0.779
+    },
+    {
+      "word": "three.",
+      "start": 18.306,
+      "end": 18.626,
+      "score": 0.746
+    },
+    {
+      "word": "If",
+      "start": 19.307,
+      "end": 19.387,
+      "score": 0.998
+    },
+    {
+      "word": "I",
+      "start": 19.487,
+      "end": 19.587,
+      "score": 0.798
+    },
+    {
+      "word": "call,",
+      "start": 19.647,
+      "end": 20.007,
+      "score": 0.899
+    },
+    {
+      "word": "don't",
+      "start": 20.428,
+      "end": 20.668,
+      "score": 0.638
+    },
+    {
+      "word": "answer.",
+      "start": 20.828,
+      "end": 21.148,
+      "score": 0.877
+    },
+    {
+      "word": "I",
+      "start": 21.869,
+      "end": 21.909,
+      "score": 1.0
+    },
+    {
+      "word": "won't",
+      "start": 21.949,
+      "end": 22.129,
+      "score": 0.801
+    },
+    {
+      "word": "be",
+      "start": 22.169,
+      "end": 22.269,
+      "score": 0.706
+    },
+    {
+      "word": "calling.",
+      "start": 22.289,
+      "end": 22.65,
+      "score": 0.919
+    },
+    {
+      "word": "Then",
+      "start": 23.27,
+      "end": 23.47,
+      "score": 0.9
+    },
+    {
+      "word": "she",
+      "start": 23.57,
+      "end": 23.69,
+      "score": 0.792
+    },
+    {
+      "word": "drives",
+      "start": 23.731,
+      "end": 24.011,
+      "score": 0.755
+    },
+    {
+      "word": "away.",
+      "start": 24.071,
+      "end": 24.291,
+      "score": 0.929
+    },
+    {
+      "word": "Night",
+      "start": 25.072,
+      "end": 25.272,
+      "score": 0.823
+    },
+    {
+      "word": "one.",
+      "start": 25.452,
+      "end": 25.592,
+      "score": 0.76
+    },
+    {
+      "word": "Biscuit",
+      "start": 26.173,
+      "end": 26.553,
+      "score": 0.937
+    },
+    {
+      "word": "won't",
+      "start": 26.593,
+      "end": 26.773,
+      "score": 0.711
+    },
+    {
+      "word": "come",
+      "start": 26.813,
+      "end": 26.953,
+      "score": 0.875
+    },
+    {
+      "word": "inside.",
+      "start": 26.993,
+      "end": 27.473,
+      "score": 0.859
+    },
+    {
+      "word": "He",
+      "start": 27.813,
+      "end": 27.893,
+      "score": 0.988
+    },
+    {
+      "word": "just",
+      "start": 27.933,
+      "end": 28.093,
+      "score": 0.917
+    },
+    {
+      "word": "sits",
+      "start": 28.153,
+      "end": 28.354,
+      "score": 0.874
+    },
+    {
+      "word": "on",
+      "start": 28.414,
+      "end": 28.474,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 28.514,
+      "end": 28.594,
+      "score": 0.836
+    },
+    {
+      "word": "porch.",
+      "start": 28.634,
+      "end": 28.974,
+      "score": 0.819
+    },
+    {
+      "word": "8",
+      "start": 29.714,
+      "end": 29.754,
+      "score": 0.957
+    },
+    {
+      "word": "p.m.",
+      "start": 29.794,
+      "end": 30.194,
+      "score": 0.845
+    },
+    {
+      "word": "You",
+      "start": 30.635,
+      "end": 30.775,
+      "score": 0.786
+    },
+    {
+      "word": "feed",
+      "start": 30.815,
+      "end": 31.015,
+      "score": 0.915
+    },
+    {
+      "word": "the",
+      "start": 31.055,
+      "end": 31.135,
+      "score": 0.833
+    },
+    {
+      "word": "cat.",
+      "start": 31.175,
+      "end": 31.475,
+      "score": 0.918
+    },
+    {
+      "word": "Her",
+      "start": 31.935,
+      "end": 32.055,
+      "score": 0.822
+    },
+    {
+      "word": "caller",
+      "start": 32.095,
+      "end": 32.435,
+      "score": 0.862
+    },
+    {
+      "word": "says,",
+      "start": 32.496,
+      "end": 32.776,
+      "score": 0.879
+    },
+    {
+      "word": "salt.",
+      "start": 33.156,
+      "end": 33.476,
+      "score": 0.849
+    },
+    {
+      "word": "11",
+      "start": 34.336,
+      "end": 34.436,
+      "score": 0.75
+    },
+    {
+      "word": "p.m.",
+      "start": 34.476,
+      "end": 34.857,
+      "score": 0.854
+    },
+    {
+      "word": "The",
+      "start": 35.357,
+      "end": 35.457,
+      "score": 0.963
+    },
+    {
+      "word": "house",
+      "start": 35.497,
+      "end": 35.757,
+      "score": 0.856
+    },
+    {
+      "word": "goes",
+      "start": 35.797,
+      "end": 36.017,
+      "score": 0.671
+    },
+    {
+      "word": "quiet.",
+      "start": 36.117,
+      "end": 36.537,
+      "score": 0.885
+    },
+    {
+      "word": "Too",
+      "start": 37.058,
+      "end": 37.278,
+      "score": 0.701
+    },
+    {
+      "word": "quiet.",
+      "start": 37.358,
+      "end": 37.738,
+      "score": 0.892
+    },
+    {
+      "word": "Then",
+      "start": 38.218,
+      "end": 38.458,
+      "score": 0.791
+    },
+    {
+      "word": "three",
+      "start": 38.939,
+      "end": 39.199,
+      "score": 0.7
+    },
+    {
+      "word": "knocks",
+      "start": 39.259,
+      "end": 39.619,
+      "score": 0.807
+    },
+    {
+      "word": "from",
+      "start": 40.079,
+      "end": 40.219,
+      "score": 0.877
+    },
+    {
+      "word": "behind",
+      "start": 40.259,
+      "end": 40.619,
+      "score": 0.803
+    },
+    {
+      "word": "the",
+      "start": 40.659,
+      "end": 40.739,
+      "score": 0.833
+    },
+    {
+      "word": "basement",
+      "start": 40.779,
+      "end": 41.16,
+      "score": 0.894
+    },
+    {
+      "word": "door.",
+      "start": 41.2,
+      "end": 41.44,
+      "score": 0.988
+    },
+    {
+      "word": "Your",
+      "start": 41.92,
+      "end": 42.08,
+      "score": 0.749
+    },
+    {
+      "word": "heart",
+      "start": 42.12,
+      "end": 42.36,
+      "score": 0.938
+    },
+    {
+      "word": "stops.",
+      "start": 42.46,
+      "end": 42.88,
+      "score": 0.84
+    },
+    {
+      "word": "She",
+      "start": 43.361,
+      "end": 43.521,
+      "score": 0.751
+    },
+    {
+      "word": "left",
+      "start": 43.581,
+      "end": 43.761,
+      "score": 0.945
+    },
+    {
+      "word": "this",
+      "start": 43.801,
+      "end": 43.941,
+      "score": 0.786
+    },
+    {
+      "word": "morning.",
+      "start": 44.021,
+      "end": 44.361,
+      "score": 0.864
+    },
+    {
+      "word": "You",
+      "start": 44.561,
+      "end": 44.721,
+      "score": 0.768
+    },
+    {
+      "word": "watched",
+      "start": 44.761,
+      "end": 45.061,
+      "score": 0.772
+    },
+    {
+      "word": "her",
+      "start": 45.081,
+      "end": 45.201,
+      "score": 0.702
+    },
+    {
+      "word": "go.",
+      "start": 45.241,
+      "end": 45.482,
+      "score": 0.888
+    },
+    {
+      "word": "Then",
+      "start": 45.982,
+      "end": 46.182,
+      "score": 0.905
+    },
+    {
+      "word": "the",
+      "start": 46.242,
+      "end": 46.322,
+      "score": 0.929
+    },
+    {
+      "word": "kitchen",
+      "start": 46.362,
+      "end": 46.682,
+      "score": 0.855
+    },
+    {
+      "word": "phone",
+      "start": 46.722,
+      "end": 46.962,
+      "score": 0.407
+    },
+    {
+      "word": "rings.",
+      "start": 47.002,
+      "end": 47.282,
+      "score": 0.826
+    },
+    {
+      "word": "The",
+      "start": 47.683,
+      "end": 47.783,
+      "score": 0.848
+    },
+    {
+      "word": "screen",
+      "start": 47.803,
+      "end": 48.103,
+      "score": 0.834
+    },
+    {
+      "word": "says,",
+      "start": 48.163,
+      "end": 48.443,
+      "score": 0.819
+    },
+    {
+      "word": "hail",
+      "start": 48.763,
+      "end": 49.103,
+      "score": 0.784
+    },
+    {
+      "word": "M.",
+      "start": 49.543,
+      "end": 49.644,
+      "score": 0.871
+    },
+    {
+      "word": "You",
+      "start": 50.124,
+      "end": 50.224,
+      "score": 0.934
+    },
+    {
+      "word": "don't",
+      "start": 50.264,
+      "end": 50.444,
+      "score": 0.743
+    },
+    {
+      "word": "pick",
+      "start": 50.484,
+      "end": 50.644,
+      "score": 0.982
+    },
+    {
+      "word": "up.",
+      "start": 50.764,
+      "end": 50.844,
+      "score": 0.992
+    },
+    {
+      "word": "The",
+      "start": 51.264,
+      "end": 51.364,
+      "score": 0.852
+    },
+    {
+      "word": "machine",
+      "start": 51.404,
+      "end": 51.765,
+      "score": 0.79
+    },
+    {
+      "word": "clicks",
+      "start": 51.845,
+      "end": 52.105,
+      "score": 0.935
+    },
+    {
+      "word": "on.",
+      "start": 52.265,
+      "end": 52.325,
+      "score": 0.996
+    },
+    {
+      "word": "Pepper,",
+      "start": 52.825,
+      "end": 53.186,
+      "score": 0.951
+    },
+    {
+      "word": "the",
+      "start": 53.827,
+      "end": 53.928,
+      "score": 0.852
+    },
+    {
+      "word": "cat's",
+      "start": 53.968,
+      "end": 54.288,
+      "score": 0.688
+    },
+    {
+      "word": "name",
+      "start": 54.329,
+      "end": 54.489,
+      "score": 0.88
+    },
+    {
+      "word": "is",
+      "start": 54.549,
+      "end": 54.629,
+      "score": 0.732
+    },
+    {
+      "word": "Salt,",
+      "start": 54.75,
+      "end": 55.11,
+      "score": 0.816
+    },
+    {
+      "word": "and",
+      "start": 55.571,
+      "end": 55.672,
+      "score": 0.814
+    },
+    {
+      "word": "the",
+      "start": 55.712,
+      "end": 55.812,
+      "score": 0.834
+    },
+    {
+      "word": "line",
+      "start": 55.852,
+      "end": 56.213,
+      "score": 0.67
+    },
+    {
+      "word": "is",
+      "start": 56.534,
+      "end": 56.614,
+      "score": 0.702
+    },
+    {
+      "word": "still",
+      "start": 56.674,
+      "end": 56.975,
+      "score": 0.868
+    },
+    {
+      "word": "open.",
+      "start": 57.095,
+      "end": 57.376,
+      "score": 0.833
+    },
+    {
+      "word": "Behind",
+      "start": 57.776,
+      "end": 58.137,
+      "score": 0.926
+    },
+    {
+      "word": "you,",
+      "start": 58.177,
+      "end": 58.358,
+      "score": 0.928
+    },
+    {
+      "word": "this",
+      "start": 58.699,
+      "end": 58.859,
+      "score": 0.897
+    },
+    {
+      "word": "kid",
+      "start": 58.919,
+      "end": 59.099,
+      "score": 0.577
+    },
+    {
+      "word": "finally",
+      "start": 59.24,
+      "end": 59.641,
+      "score": 0.802
+    },
+    {
+      "word": "walks",
+      "start": 59.701,
+      "end": 59.981,
+      "score": 0.9
+    },
+    {
+      "word": "in,",
+      "start": 60.102,
+      "end": 60.222,
+      "score": 0.907
+    },
+    {
+      "word": "straight",
+      "start": 60.683,
+      "end": 60.984,
+      "score": 0.747
+    },
+    {
+      "word": "to",
+      "start": 61.024,
+      "end": 61.104,
+      "score": 0.892
+    },
+    {
+      "word": "the",
+      "start": 61.144,
+      "end": 61.224,
+      "score": 0.832
+    },
+    {
+      "word": "basement",
+      "start": 61.244,
+      "end": 61.625,
+      "score": 0.938
+    },
+    {
+      "word": "door",
+      "start": 61.665,
+      "end": 61.926,
+      "score": 0.811
+    },
+    {
+      "word": "and",
+      "start": 62.347,
+      "end": 62.427,
+      "score": 0.872
+    },
+    {
+      "word": "wags",
+      "start": 62.487,
+      "end": 62.768,
+      "score": 0.99
+    },
+    {
+      "word": "his",
+      "start": 62.808,
+      "end": 62.928,
+      "score": 0.631
+    },
+    {
+      "word": "tail.",
+      "start": 62.968,
+      "end": 63.249,
+      "score": 0.853
+    },
+    {
+      "word": "Do",
+      "start": 63.71,
+      "end": 63.81,
+      "score": 0.924
+    },
+    {
+      "word": "you",
+      "start": 63.85,
+      "end": 63.991,
+      "score": 0.721
+    },
+    {
+      "word": "open",
+      "start": 64.091,
+      "end": 64.291,
+      "score": 0.818
+    },
+    {
+      "word": "the",
+      "start": 64.311,
+      "end": 64.392,
+      "score": 0.83
+    },
+    {
+      "word": "basement",
+      "start": 64.432,
+      "end": 64.873,
+      "score": 0.873
+    },
+    {
+      "word": "or",
+      "start": 65.133,
+      "end": 65.213,
+      "score": 0.734
+    },
+    {
+      "word": "pick",
+      "start": 65.253,
+      "end": 65.414,
+      "score": 0.905
+    },
+    {
+      "word": "up",
+      "start": 65.454,
+      "end": 65.534,
+      "score": 0.682
+    },
+    {
+      "word": "the",
+      "start": 65.574,
+      "end": 65.634,
+      "score": 0.998
+    },
+    {
+      "word": "phone?",
+      "start": 65.694,
+      "end": 65.995,
+      "score": 0.898
+    },
+    {
+      "word": "Vote.",
+      "start": 66.476,
+      "end": 66.777,
+      "score": 0.963
+    },
+    {
+      "word": "Most",
+      "start": 67.138,
+      "end": 67.378,
+      "score": 0.828
+    },
+    {
+      "word": "votes",
+      "start": 67.438,
+      "end": 67.699,
+      "score": 0.798
+    },
+    {
+      "word": "decide",
+      "start": 67.759,
+      "end": 68.18,
+      "score": 0.892
+    },
+    {
+      "word": "night",
+      "start": 68.28,
+      "end": 68.481,
+      "score": 0.886
+    },
+    {
+      "word": "two.",
+      "start": 68.541,
+      "end": 68.782,
+      "score": 0.901
+    }
+  ]
+}

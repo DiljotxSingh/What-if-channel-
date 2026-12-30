@@ -1,0 +1,855 @@
+{
+"total": 85.521,
+"words": [
+{
+"word": "Mrs.",
+"start": 0.141,
+"end": 0.441
+},
+{
+"word": "Hale",
+"start": 0.521,
+"end": 0.801
+},
+{
+"word": "next",
+"start": 0.861,
+"end": 1.061
+},
+{
+"word": "door",
+"start": 1.101,
+"end": 1.361
+},
+{
+"word": "offers",
+"start": 1.521,
+"end": 1.781
+},
+{
+"word": "you",
+"start": 1.801,
+"end": 1.922
+},
+{
+"word": "five",
+"start": 2.082,
+"end": 2.362
+},
+{
+"word": "hundred",
+"start": 2.422,
+"end": 2.682
+},
+{
+"word": "dollars.",
+"start": 2.722,
+"end": 3.142
+},
+{
+"word": "Seven",
+"start": 3.662,
+"end": 3.922
+},
+{
+"word": "nights.",
+"start": 3.982,
+"end": 4.242
+},
+{
+"word": "Just",
+"start": 4.802,
+"end": 4.982
+},
+{
+"word": "feed",
+"start": 5.042,
+"end": 5.222
+},
+{
+"word": "her",
+"start": 5.242,
+"end": 5.362
+},
+{
+"word": "cat.",
+"start": 5.402,
+"end": 5.703
+},
+{
+"word": "She",
+"start": 6.323,
+"end": 6.463
+},
+{
+"word": "hands",
+"start": 6.523,
+"end": 6.803
+},
+{
+"word": "you",
+"start": 6.823,
+"end": 6.943
+},
+{
+"word": "the",
+"start": 6.963,
+"end": 7.043
+},
+{
+"word": "keys...",
+"start": 7.103,
+"end": 7.503
+},
+{
+"word": "and",
+"start": 8.103,
+"end": 8.223
+},
+{
+"word": "a",
+"start": 8.283,
+"end": 8.323
+},
+{
+"word": "note.",
+"start": 8.403,
+"end": 8.663
+},
+{
+"word": "Rule",
+"start": 9.324,
+"end": 9.584
+},
+{
+"word": "one:",
+"start": 9.724,
+"end": 9.884
+},
+{
+"word": "feed",
+"start": 10.464,
+"end": 10.684
+},
+{
+"word": "the",
+"start": 10.724,
+"end": 10.804
+},
+{
+"word": "cat",
+"start": 10.844,
+"end": 11.104
+},
+{
+"word": "at",
+"start": 11.204,
+"end": 11.284
+},
+{
+"word": "eight.",
+"start": 11.424,
+"end": 11.624
+},
+{
+"word": "Never",
+"start": 12.164,
+"end": 12.424
+},
+{
+"word": "late.",
+"start": 12.484,
+"end": 12.725
+},
+{
+"word": "Rule",
+"start": 13.245,
+"end": 13.485
+},
+{
+"word": "two:",
+"start": 13.545,
+"end": 13.825
+},
+{
+"word": "never",
+"start": 14.465,
+"end": 14.765
+},
+{
+"word": "open",
+"start": 14.905,
+"end": 15.125
+},
+{
+"word": "the",
+"start": 15.145,
+"end": 15.225
+},
+{
+"word": "basement",
+"start": 15.265,
+"end": 15.645
+},
+{
+"word": "door.",
+"start": 15.665,
+"end": 15.925
+},
+{
+"word": "No",
+"start": 16.265,
+"end": 16.346
+},
+{
+"word": "matter",
+"start": 16.386,
+"end": 16.606
+},
+{
+"word": "who",
+"start": 16.726,
+"end": 16.926
+},
+{
+"word": "knocks.",
+"start": 16.986,
+"end": 17.326
+},
+{
+"word": "Rule",
+"start": 17.966,
+"end": 18.206
+},
+{
+"word": "three:",
+"start": 18.306,
+"end": 18.606
+},
+{
+"word": "if",
+"start": 19.306,
+"end": 19.386
+},
+{
+"word": "I",
+"start": 19.486,
+"end": 19.586
+},
+{
+"word": "call...",
+"start": 19.646,
+"end": 20.007
+},
+{
+"word": "don't",
+"start": 20.427,
+"end": 20.647
+},
+{
+"word": "answer.",
+"start": 20.807,
+"end": 21.147
+},
+{
+"word": "I",
+"start": 21.867,
+"end": 21.907
+},
+{
+"word": "won't",
+"start": 21.947,
+"end": 22.107
+},
+{
+"word": "be",
+"start": 22.167,
+"end": 22.247
+},
+{
+"word": "calling.",
+"start": 22.287,
+"end": 22.627
+},
+{
+"word": "Then",
+"start": 23.247,
+"end": 23.447
+},
+{
+"word": "she",
+"start": 23.567,
+"end": 23.688
+},
+{
+"word": "drives",
+"start": 23.728,
+"end": 24.008
+},
+{
+"word": "away.",
+"start": 24.048,
+"end": 24.328
+},
+{
+"word": "Night",
+"start": 25.068,
+"end": 25.268
+},
+{
+"word": "one.",
+"start": 25.448,
+"end": 25.588
+},
+{
+"word": "Biscuit",
+"start": 26.188,
+"end": 26.548
+},
+{
+"word": "won't",
+"start": 26.588,
+"end": 26.768
+},
+{
+"word": "come",
+"start": 26.828,
+"end": 26.948
+},
+{
+"word": "inside.",
+"start": 27.008,
+"end": 27.469
+},
+{
+"word": "He",
+"start": 27.809,
+"end": 27.889
+},
+{
+"word": "just",
+"start": 27.929,
+"end": 28.109
+},
+{
+"word": "sits",
+"start": 28.169,
+"end": 28.369
+},
+{
+"word": "on",
+"start": 28.429,
+"end": 28.489
+},
+{
+"word": "the",
+"start": 28.509,
+"end": 28.589
+},
+{
+"word": "porch.",
+"start": 28.649,
+"end": 28.989
+},
+{
+"word": "Eight",
+"start": 29.589,
+"end": 29.769
+},
+{
+"word": "p.m.",
+"start": 29.809,
+"end": 30.189
+},
+{
+"word": "You",
+"start": 30.629,
+"end": 30.769
+},
+{
+"word": "feed",
+"start": 30.809,
+"end": 31.01
+},
+{
+"word": "the",
+"start": 31.05,
+"end": 31.13
+},
+{
+"word": "cat.",
+"start": 31.17,
+"end": 31.47
+},
+{
+"word": "Her",
+"start": 31.95,
+"end": 32.05
+},
+{
+"word": "collar",
+"start": 32.11,
+"end": 32.45
+},
+{
+"word": "says:",
+"start": 32.49,
+"end": 32.77
+},
+{
+"word": "Salt.",
+"start": 33.15,
+"end": 33.47
+},
+{
+"word": "Eleven",
+"start": 34.09,
+"end": 34.43
+},
+{
+"word": "p.m.",
+"start": 34.491,
+"end": 34.851
+},
+{
+"word": "The",
+"start": 35.371,
+"end": 35.471
+},
+{
+"word": "house",
+"start": 35.491,
+"end": 35.751
+},
+{
+"word": "goes",
+"start": 35.811,
+"end": 36.011
+},
+{
+"word": "quiet.",
+"start": 36.131,
+"end": 36.531
+},
+{
+"word": "Too",
+"start": 37.071,
+"end": 37.271
+},
+{
+"word": "quiet.",
+"start": 37.371,
+"end": 37.731
+},
+{
+"word": "Then...",
+"start": 38.232,
+"end": 38.472
+},
+{
+"word": "three",
+"start": 38.952,
+"end": 39.212
+},
+{
+"word": "knocks.",
+"start": 39.272,
+"end": 39.632
+},
+{
+"word": "From",
+"start": 40.092,
+"end": 40.232
+},
+{
+"word": "behind",
+"start": 40.272,
+"end": 40.632
+},
+{
+"word": "the",
+"start": 40.652,
+"end": 40.732
+},
+{
+"word": "basement",
+"start": 40.772,
+"end": 41.152
+},
+{
+"word": "door.",
+"start": 41.192,
+"end": 41.452
+},
+{
+"word": "[BASEMENT]",
+"start": 42.15,
+"end": 50.812
+},
+{
+"word": "Your",
+"start": 51.595,
+"end": 51.735
+},
+{
+"word": "heart",
+"start": 51.795,
+"end": 52.035
+},
+{
+"word": "stops.",
+"start": 52.135,
+"end": 52.555
+},
+{
+"word": "She",
+"start": 53.035,
+"end": 53.175
+},
+{
+"word": "left",
+"start": 53.235,
+"end": 53.435
+},
+{
+"word": "this",
+"start": 53.475,
+"end": 53.615
+},
+{
+"word": "morning.",
+"start": 53.675,
+"end": 54.015
+},
+{
+"word": "You",
+"start": 54.215,
+"end": 54.375
+},
+{
+"word": "watched",
+"start": 54.415,
+"end": 54.715
+},
+{
+"word": "her",
+"start": 54.735,
+"end": 54.855
+},
+{
+"word": "go.",
+"start": 54.915,
+"end": 55.156
+},
+{
+"word": "Then",
+"start": 55.636,
+"end": 55.836
+},
+{
+"word": "the",
+"start": 55.896,
+"end": 55.996
+},
+{
+"word": "kitchen",
+"start": 56.036,
+"end": 56.336
+},
+{
+"word": "phone",
+"start": 56.376,
+"end": 56.616
+},
+{
+"word": "rings.",
+"start": 56.676,
+"end": 56.936
+},
+{
+"word": "The",
+"start": 57.336,
+"end": 57.436
+},
+{
+"word": "screen",
+"start": 57.476,
+"end": 57.776
+},
+{
+"word": "says:",
+"start": 57.836,
+"end": 58.096
+},
+{
+"word": "Hale,",
+"start": 58.416,
+"end": 58.777
+},
+{
+"word": "M.",
+"start": 59.217,
+"end": 59.317
+},
+{
+"word": "You",
+"start": 59.777,
+"end": 59.897
+},
+{
+"word": "don't",
+"start": 59.937,
+"end": 60.097
+},
+{
+"word": "pick",
+"start": 60.137,
+"end": 60.317
+},
+{
+"word": "up.",
+"start": 60.417,
+"end": 60.497
+},
+{
+"word": "The",
+"start": 60.937,
+"end": 61.037
+},
+{
+"word": "machine",
+"start": 61.057,
+"end": 61.437
+},
+{
+"word": "clicks",
+"start": 61.517,
+"end": 61.777
+},
+{
+"word": "on.",
+"start": 61.917,
+"end": 62.037
+},
+{
+"word": "[PHONE]",
+"start": 62.612,
+"end": 68.461
+},
+{
+"word": "Pepper?",
+"start": 69.197,
+"end": 69.577
+},
+{
+"word": "The",
+"start": 70.197,
+"end": 70.297
+},
+{
+"word": "cat's",
+"start": 70.337,
+"end": 70.637
+},
+{
+"word": "name",
+"start": 70.697,
+"end": 70.857
+},
+{
+"word": "is",
+"start": 70.937,
+"end": 70.997
+},
+{
+"word": "Salt.",
+"start": 71.117,
+"end": 71.477
+},
+{
+"word": "And",
+"start": 71.957,
+"end": 72.057
+},
+{
+"word": "the",
+"start": 72.077,
+"end": 72.157
+},
+{
+"word": "line...",
+"start": 72.217,
+"end": 72.577
+},
+{
+"word": "is",
+"start": 72.898,
+"end": 72.978
+},
+{
+"word": "still",
+"start": 73.038,
+"end": 73.338
+},
+{
+"word": "open.",
+"start": 73.458,
+"end": 73.718
+},
+{
+"word": "Behind",
+"start": 74.138,
+"end": 74.518
+},
+{
+"word": "you,",
+"start": 74.538,
+"end": 74.698
+},
+{
+"word": "Biscuit",
+"start": 75.058,
+"end": 75.458
+},
+{
+"word": "finally",
+"start": 75.598,
+"end": 75.998
+},
+{
+"word": "walks",
+"start": 76.058,
+"end": 76.359
+},
+{
+"word": "in.",
+"start": 76.459,
+"end": 76.579
+},
+{
+"word": "Straight",
+"start": 77.059,
+"end": 77.339
+},
+{
+"word": "to",
+"start": 77.379,
+"end": 77.459
+},
+{
+"word": "the",
+"start": 77.499,
+"end": 77.579
+},
+{
+"word": "basement",
+"start": 77.619,
+"end": 77.979
+},
+{
+"word": "door...",
+"start": 78.019,
+"end": 78.299
+},
+{
+"word": "and",
+"start": 78.699,
+"end": 78.799
+},
+{
+"word": "wags",
+"start": 78.839,
+"end": 79.119
+},
+{
+"word": "his",
+"start": 79.159,
+"end": 79.279
+},
+{
+"word": "tail.",
+"start": 79.319,
+"end": 79.599
+},
+{
+"word": "Do",
+"start": 80.06,
+"end": 80.16
+},
+{
+"word": "you",
+"start": 80.2,
+"end": 80.34
+},
+{
+"word": "open",
+"start": 80.42,
+"end": 80.64
+},
+{
+"word": "the",
+"start": 80.66,
+"end": 80.74
+},
+{
+"word": "basement,",
+"start": 80.78,
+"end": 81.24
+},
+{
+"word": "or",
+"start": 81.5,
+"end": 81.56
+},
+{
+"word": "pick",
+"start": 81.62,
+"end": 81.76
+},
+{
+"word": "up",
+"start": 81.8,
+"end": 81.88
+},
+{
+"word": "the",
+"start": 81.92,
+"end": 82.0
+},
+{
+"word": "phone?",
+"start": 82.04,
+"end": 82.34
+},
+{
+"word": "Vote.",
+"start": 82.82,
+"end": 83.1
+},
+{
+"word": "Most",
+"start": 83.48,
+"end": 83.721
+},
+{
+"word": "votes",
+"start": 83.781,
+"end": 84.041
+},
+{
+"word": "decide",
+"start": 84.101,
+"end": 84.521
+},
+{
+"word": "Night",
+"start": 84.621,
+"end": 84.821
+},
+{
+"word": "2.",
+"start": 84.841,
+"end": 84.901
+}
+]
+}
