@@ -93,7 +93,7 @@ Full rules: **`script-rules.md`** (learned from @IfverseTales top videos, writte
    **From Dec 29, 2026 (creator approved): Shorts run as "You Decide" SERIES of 5–7 parts on one premise** (format from @stickfields_,
    research/ig-stickfields-series-format.md). Part 1 = the strongest idea: a role + two eerie rules in the first 3 s, a missing person
    before you, numbered rules on screen, clock jumps, two people who contradict each other, a clue that flips trust, stakes peak, choice.
-   Parts 2–N open in the first second with "Most of you said …" + the poll card; each part = one consequence, one new reveal, one rule
+   Parts 2–N: the FIRST spoken line is always "Most of you said: <the winning option, in its on-screen words>." (creator rule, Dec 30, 2026; every sequel, every series), with the poll card on screen; each part = one consequence, one new reveal, one rule
    paying off, the same two people disagreeing, a choice where BOTH options cost something. Finale shows what the other choice would
    have done, closes every thread, ends on a quiet line + "THE END · FOLLOW FOR THE NEXT STORY". HUD label "PART 1 OF 7" + clock +
    countdown + a status line; name tags on first appearance; A red / B green buttons held 5–6 s; title card after. 80–100 s allowed,

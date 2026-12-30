@@ -1,9 +1,10 @@
 # Texts From Tomorrow · Part 2 of 7 (Option A won: GET ON THE BUS)
 Continues Part 1. Same HUD: `PART 2 OF 7` · `DAY 2` · `TEXTS STOP IN 6 DAYS` · clock · status line.
-Opens with the winning option on screen: `YOU CHOSE: A · GET ON THE BUS` and a `TOP COMMENT` card (swap in a real comment at upload).
+Opens with "Most of you said: get on the bus." (spoken line 1, every sequel) and the poll card on screen: `MOST OF YOU SAID: A · GET ON THE BUS` and a `TOP COMMENT` card (swap in a real comment at upload).
 
 ## Script (≈ 200 words, ~88 s)
-Day two. You chose the bus.
+Most of you said: get on the bus.
+So, day two.
 
 Six-forty a.m. The doors hiss open.
 Sam's already saving your seat. Like always.

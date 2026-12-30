@@ -85,7 +85,7 @@ Ifverse ends with an open question. **Your channel should replace it with a clea
 - Freeze on the final hook, then show **two options on screen (A and B)**, each one short line.
 - **Both options must be good.** A safe path versus a risky path, or a selfish choice versus a heroic one. There should be no obvious right answer.
 - **Ask people to vote in the comments**, and promise that the winning choice becomes Part 2.
-- **Open Part 2 by naming the winning option** and thanking voters, then go straight into a flash-forward hook (rule 2.7).
+- **Open every sequel (long video or Short) with the spoken line "Most of you said: <winning option>."** (creator rule, Dec 30, 2026), then thank voters, then go straight into a flash-forward hook (rule 2.7).
 
 ## 7. Quick checklist before recording
 
