@@ -314,6 +314,21 @@ export const LOOKS = {
     hat: "#1d2a48",
   },
   // S1 "The Last Guard": Ray, the old night guard (navy uniform, grey hair + moustache, guard cap)
+  hale: {
+    skin: "#efc6a8",
+    skinShade: "#d6a888",
+    hair: "bun",
+    hairColor: "#e8e6e2",
+    top: "#f2ece0",
+    topShade: "#ddd4c2",
+    bottom: "#5a4a3a",
+    bottomShade: "#463a2e",
+    feet: "#6b3a2a",
+    cardigan: "#3f6b4f",
+    glasses: true,
+    wrinkles: true,
+    skirt: true,
+  },
   ray: {
     skin: "#d9a27e",
     skinShade: "#bf8866",

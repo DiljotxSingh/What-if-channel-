@@ -26,3 +26,6 @@ out/s1/*.mp4
 out/s2/*.wav
 out/s2/*.mp4
 out/s2/render.log
+out/s3/*.wav
+out/s3/*.mp4
+out/s3/render.log
