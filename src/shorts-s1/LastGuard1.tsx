@@ -30,17 +30,17 @@ const GREEN = "#3fc36f";
 const PINK = "#ff5fa8";
 const O = { stroke: INK, strokeWidth: 7, strokeLinejoin: "round" as const };
 
-const r01 = (T: number, a: number, b: number, e = EASE) => interpolate(T, [a, b], [0, 1], { ...C, easing: e });
-const pop = (T: number, at: number, d = 0.28) => interpolate(T, [at, at + d], [0, 1], { ...C, easing: BACK });
-const slam = (T: number, at: number) => interpolate(T, [at, at + 0.16], [2.2, 1], { ...C, easing: OUT });
-const rnd = (i: number) => {
+export const r01 = (T: number, a: number, b: number, e = EASE) => interpolate(T, [a, b], [0, 1], { ...C, easing: e });
+export const pop = (T: number, at: number, d = 0.28) => interpolate(T, [at, at + d], [0, 1], { ...C, easing: BACK });
+export const slam = (T: number, at: number) => interpolate(T, [at, at + 0.16], [2.2, 1], { ...C, easing: OUT });
+export const rnd = (i: number) => {
   const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
   return x - Math.floor(x);
 };
 const flick = (T: number, seed: number) => (rnd(Math.floor(T * 14) + seed * 97) > 0.82 ? 0.25 : 1);
 
 // ── finish (vertical version of the Style 3 print finish) ───────────────────
-const VFinish: React.FC<{ T: number; vig?: number; cold?: boolean }> = ({ T, vig = 0.62, cold = true }) => {
+export const VFinish: React.FC<{ T: number; vig?: number; cold?: boolean }> = ({ T, vig = 0.62, cold = true }) => {
   const seed = Math.floor(T * 30) % 6;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
@@ -71,7 +71,7 @@ const VFinish: React.FC<{ T: number; vig?: number; cold?: boolean }> = ({ T, vig
 };
 
 /** One vertical shot: muted night palette + finish. */
-const Shot: React.FC<{ T: number; children: React.ReactNode; bg?: string; vig?: number; cold?: boolean }> = ({ T, children, bg = NIGHT, vig, cold }) => (
+export const Shot: React.FC<{ T: number; children: React.ReactNode; bg?: string; vig?: number; cold?: boolean }> = ({ T, children, bg = NIGHT, vig, cold }) => (
   <AbsoluteFill style={{ background: bg }}>
     <AbsoluteFill style={{ filter: "saturate(0.8) contrast(1.06)" }}>
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute" }}>
@@ -84,7 +84,7 @@ const Shot: React.FC<{ T: number; children: React.ReactNode; bg?: string; vig?: 
 
 // ── shared bits ─────────────────────────────────────────────────────────────
 /** Boxed retro sign (Style 3 label), stamps in. */
-const Sign: React.FC<{ T: number; at: number; out?: number; x: number; y: number; text: string; size?: number; fill?: string; ink?: string; rot?: number; sub?: string }> = ({
+export const Sign: React.FC<{ T: number; at: number; out?: number; x: number; y: number; text: string; size?: number; fill?: string; ink?: string; rot?: number; sub?: string }> = ({
   T,
   at,
   out,
@@ -122,7 +122,7 @@ const Sign: React.FC<{ T: number; at: number; out?: number; x: number; y: number
 };
 
 /** stickfields-style name tag: [NAME] ROLE. */
-const NameTag: React.FC<{ T: number; at: number; out?: number; x: number; y: number; name: string; role: string; color?: string }> = ({ T, at, out, x, y, name, role, color = GOLD }) => {
+export const NameTag: React.FC<{ T: number; at: number; out?: number; x: number; y: number; name: string; role: string; color?: string }> = ({ T, at, out, x, y, name, role, color = GOLD }) => {
   if (T < at || (out !== undefined && T > out)) return null;
   const p = r01(T, at, at + 0.22, OUT);
   const w = (name.length + 2) * 36 + role.length * 27 + 70;

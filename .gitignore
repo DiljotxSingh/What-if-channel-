@@ -23,3 +23,6 @@ out/crackle-test/
 out/s1/*.wav
 out/s1/render.log
 out/s1/*.mp4
+out/s2/*.wav
+out/s2/*.mp4
+out/s2/render.log

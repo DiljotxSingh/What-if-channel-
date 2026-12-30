@@ -1,0 +1,851 @@
+{
+  "text": "At 3.14am, your phone buzzes. A text from your own number. The date says, tomorrow. Biscuit is asleep. Then he stretches. And the glass hits the floor. Another text. You don't sleep. 7am. She calls. She forgot her keys. 4pm. The fridge stops. You count. At 40, everything comes back on. 3 for 3. Then at 314 again, the last text of the night. You'd sit next to Sam. You always do. Before you can breathe, a second contact appears. Also named me. The date says the day after. Biscuit growls at the phone. Wait, why would you ever call Biscuit the dog? Do you get on the bus or stay home? Vote. Most votes decide day two.",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.151,
+      "end": 2.592,
+      "text": "At 3.14am, your phone buzzes."
+    },
+    {
+      "start": 3.232,
+      "end": 5.093,
+      "text": "A text from your own number."
+    },
+    {
+      "start": 5.673,
+      "end": 7.594,
+      "text": "The date says, tomorrow."
+    },
+    {
+      "start": 8.174,
+      "end": 9.094,
+      "text": "Biscuit is asleep."
+    },
+    {
+      "start": 9.675,
+      "end": 10.455,
+      "text": "Then he stretches."
+    },
+    {
+      "start": 11.075,
+      "end": 12.476,
+      "text": "And the glass hits the floor."
+    },
+    {
+      "start": 13.136,
+      "end": 13.856,
+      "text": "Another text."
+    },
+    {
+      "start": 14.436,
+      "end": 15.937,
+      "text": "You don't sleep."
+    },
+    {
+      "start": 15.957,
+      "end": 16.277,
+      "text": "7am."
+    },
+    {
+      "start": 16.777,
+      "end": 17.317,
+      "text": "She calls."
+    },
+    {
+      "start": 17.838,
+      "end": 18.738,
+      "text": "She forgot her keys."
+    },
+    {
+      "start": 19.398,
+      "end": 20.018,
+      "text": "4pm."
+    },
+    {
+      "start": 20.399,
+      "end": 21.299,
+      "text": "The fridge stops."
+    },
+    {
+      "start": 21.799,
+      "end": 22.279,
+      "text": "You count."
+    },
+    {
+      "start": 22.82,
+      "end": 25.34,
+      "text": "At 40, everything comes back on."
+    },
+    {
+      "start": 25.861,
+      "end": 26.321,
+      "text": "3 for 3."
+    },
+    {
+      "start": 27.162,
+      "end": 30.607,
+      "text": "Then at 314 again, the last text of the night."
+    },
+    {
+      "start": 31.047,
+      "end": 32.189,
+      "text": "You'd sit next to Sam."
+    },
+    {
+      "start": 32.59,
+      "end": 33.291,
+      "text": "You always do."
+    },
+    {
+      "start": 33.751,
+      "end": 36.335,
+      "text": "Before you can breathe, a second contact appears."
+    },
+    {
+      "start": 36.776,
+      "end": 37.837,
+      "text": "Also named me."
+    },
+    {
+      "start": 38.278,
+      "end": 40.321,
+      "text": "The date says the day after."
+    },
+    {
+      "start": 40.782,
+      "end": 42.224,
+      "text": "Biscuit growls at the phone."
+    },
+    {
+      "start": 42.644,
+      "end": 45.869,
+      "text": "Wait, why would you ever call Biscuit the dog?"
+    },
+    {
+      "start": 46.31,
+      "end": 48.313,
+      "text": "Do you get on the bus or stay home?"
+    },
+    {
+      "start": 48.894,
+      "end": 49.194,
+      "text": "Vote."
+    },
+    {
+      "start": 49.635,
+      "end": 51.638,
+      "text": "Most votes decide day two."
+    }
+  ],
+  "words": [
+    {
+      "word": "At",
+      "start": 0.151,
+      "end": 0.531,
+      "score": 0.405
+    },
+    {
+      "word": "3.14am,",
+      "start": 0.591,
+      "end": 1.392,
+      "score": 0.697
+    },
+    {
+      "word": "your",
+      "start": 1.732,
+      "end": 1.892,
+      "score": 0.868
+    },
+    {
+      "word": "phone",
+      "start": 1.952,
+      "end": 2.192,
+      "score": 0.978
+    },
+    {
+      "word": "buzzes.",
+      "start": 2.212,
+      "end": 2.592,
+      "score": 0.913
+    },
+    {
+      "word": "A",
+      "start": 3.232,
+      "end": 3.252,
+      "score": 0.998
+    },
+    {
+      "word": "text",
+      "start": 3.332,
+      "end": 3.712,
+      "score": 0.964
+    },
+    {
+      "word": "from",
+      "start": 4.133,
+      "end": 4.273,
+      "score": 0.902
+    },
+    {
+      "word": "your",
+      "start": 4.313,
+      "end": 4.453,
+      "score": 0.952
+    },
+    {
+      "word": "own",
+      "start": 4.553,
+      "end": 4.693,
+      "score": 0.78
+    },
+    {
+      "word": "number.",
+      "start": 4.773,
+      "end": 5.093,
+      "score": 0.986
+    },
+    {
+      "word": "The",
+      "start": 5.673,
+      "end": 5.773,
+      "score": 0.992
+    },
+    {
+      "word": "date",
+      "start": 5.833,
+      "end": 6.053,
+      "score": 0.936
+    },
+    {
+      "word": "says,",
+      "start": 6.133,
+      "end": 6.453,
+      "score": 0.888
+    },
+    {
+      "word": "tomorrow.",
+      "start": 7.014,
+      "end": 7.594,
+      "score": 0.914
+    },
+    {
+      "word": "Biscuit",
+      "start": 8.174,
+      "end": 8.534,
+      "score": 0.783
+    },
+    {
+      "word": "is",
+      "start": 8.574,
+      "end": 8.654,
+      "score": 0.676
+    },
+    {
+      "word": "asleep.",
+      "start": 8.714,
+      "end": 9.094,
+      "score": 0.785
+    },
+    {
+      "word": "Then",
+      "start": 9.675,
+      "end": 9.795,
+      "score": 0.969
+    },
+    {
+      "word": "he",
+      "start": 9.835,
+      "end": 9.915,
+      "score": 0.846
+    },
+    {
+      "word": "stretches.",
+      "start": 9.975,
+      "end": 10.455,
+      "score": 0.9
+    },
+    {
+      "word": "And",
+      "start": 11.075,
+      "end": 11.175,
+      "score": 0.829
+    },
+    {
+      "word": "the",
+      "start": 11.195,
+      "end": 11.275,
+      "score": 0.827
+    },
+    {
+      "word": "glass",
+      "start": 11.315,
+      "end": 11.695,
+      "score": 0.885
+    },
+    {
+      "word": "hits",
+      "start": 11.755,
+      "end": 11.975,
+      "score": 0.731
+    },
+    {
+      "word": "the",
+      "start": 12.015,
+      "end": 12.116,
+      "score": 0.835
+    },
+    {
+      "word": "floor.",
+      "start": 12.156,
+      "end": 12.476,
+      "score": 0.78
+    },
+    {
+      "word": "Another",
+      "start": 13.136,
+      "end": 13.456,
+      "score": 0.741
+    },
+    {
+      "word": "text.",
+      "start": 13.496,
+      "end": 13.856,
+      "score": 0.842
+    },
+    {
+      "word": "You",
+      "start": 14.436,
+      "end": 14.536,
+      "score": 0.861
+    },
+    {
+      "word": "don't",
+      "start": 14.576,
+      "end": 14.757,
+      "score": 0.742
+    },
+    {
+      "word": "sleep.",
+      "start": 14.797,
+      "end": 15.937,
+      "score": 0.713
+    },
+    {
+      "word": "7am.",
+      "start": 15.957,
+      "end": 16.277,
+      "score": 0.845
+    },
+    {
+      "word": "She",
+      "start": 16.777,
+      "end": 16.917,
+      "score": 0.72
+    },
+    {
+      "word": "calls.",
+      "start": 16.957,
+      "end": 17.317,
+      "score": 0.902
+    },
+    {
+      "word": "She",
+      "start": 17.838,
+      "end": 17.958,
+      "score": 0.939
+    },
+    {
+      "word": "forgot",
+      "start": 17.998,
+      "end": 18.238,
+      "score": 0.9
+    },
+    {
+      "word": "her",
+      "start": 18.258,
+      "end": 18.358,
+      "score": 0.861
+    },
+    {
+      "word": "keys.",
+      "start": 18.398,
+      "end": 18.738,
+      "score": 0.861
+    },
+    {
+      "word": "4pm.",
+      "start": 19.398,
+      "end": 20.018,
+      "score": 0.832
+    },
+    {
+      "word": "The",
+      "start": 20.399,
+      "end": 20.499,
+      "score": 0.994
+    },
+    {
+      "word": "fridge",
+      "start": 20.559,
+      "end": 20.859,
+      "score": 0.751
+    },
+    {
+      "word": "stops.",
+      "start": 20.919,
+      "end": 21.299,
+      "score": 0.918
+    },
+    {
+      "word": "You",
+      "start": 21.799,
+      "end": 21.919,
+      "score": 0.783
+    },
+    {
+      "word": "count.",
+      "start": 21.979,
+      "end": 22.279,
+      "score": 0.896
+    },
+    {
+      "word": "At",
+      "start": 22.82,
+      "end": 22.9,
+      "score": 0.801
+    },
+    {
+      "word": "40,",
+      "start": 23.06,
+      "end": 23.46,
+      "score": 0.873
+    },
+    {
+      "word": "everything",
+      "start": 24.1,
+      "end": 24.52,
+      "score": 0.87
+    },
+    {
+      "word": "comes",
+      "start": 24.62,
+      "end": 24.82,
+      "score": 0.87
+    },
+    {
+      "word": "back",
+      "start": 24.9,
+      "end": 25.1,
+      "score": 0.849
+    },
+    {
+      "word": "on.",
+      "start": 25.24,
+      "end": 25.34,
+      "score": 0.919
+    },
+    {
+      "word": "3",
+      "start": 25.861,
+      "end": 26.081,
+      "score": 0.288
+    },
+    {
+      "word": "for",
+      "start": 26.141,
+      "end": 26.241,
+      "score": 0.997
+    },
+    {
+      "word": "3.",
+      "start": 26.261,
+      "end": 26.321,
+      "score": 0.994
+    },
+    {
+      "word": "Then",
+      "start": 27.162,
+      "end": 27.402,
+      "score": 0.652
+    },
+    {
+      "word": "at",
+      "start": 27.742,
+      "end": 28.123,
+      "score": 0.388
+    },
+    {
+      "word": "314",
+      "start": 28.243,
+      "end": 28.584,
+      "score": 0.636
+    },
+    {
+      "word": "again,",
+      "start": 28.624,
+      "end": 28.944,
+      "score": 0.831
+    },
+    {
+      "word": "the",
+      "start": 29.305,
+      "end": 29.425,
+      "score": 0.862
+    },
+    {
+      "word": "last",
+      "start": 29.485,
+      "end": 29.785,
+      "score": 0.714
+    },
+    {
+      "word": "text",
+      "start": 29.846,
+      "end": 30.126,
+      "score": 0.877
+    },
+    {
+      "word": "of",
+      "start": 30.166,
+      "end": 30.226,
+      "score": 0.749
+    },
+    {
+      "word": "the",
+      "start": 30.266,
+      "end": 30.346,
+      "score": 0.839
+    },
+    {
+      "word": "night.",
+      "start": 30.406,
+      "end": 30.607,
+      "score": 0.913
+    },
+    {
+      "word": "You'd",
+      "start": 31.047,
+      "end": 31.248,
+      "score": 0.776
+    },
+    {
+      "word": "sit",
+      "start": 31.288,
+      "end": 31.428,
+      "score": 0.907
+    },
+    {
+      "word": "next",
+      "start": 31.468,
+      "end": 31.668,
+      "score": 0.733
+    },
+    {
+      "word": "to",
+      "start": 31.708,
+      "end": 31.788,
+      "score": 0.766
+    },
+    {
+      "word": "Sam.",
+      "start": 31.828,
+      "end": 32.189,
+      "score": 0.893
+    },
+    {
+      "word": "You",
+      "start": 32.59,
+      "end": 32.73,
+      "score": 0.769
+    },
+    {
+      "word": "always",
+      "start": 32.77,
+      "end": 33.05,
+      "score": 0.678
+    },
+    {
+      "word": "do.",
+      "start": 33.11,
+      "end": 33.291,
+      "score": 0.928
+    },
+    {
+      "word": "Before",
+      "start": 33.751,
+      "end": 34.092,
+      "score": 0.892
+    },
+    {
+      "word": "you",
+      "start": 34.132,
+      "end": 34.232,
+      "score": 0.841
+    },
+    {
+      "word": "can",
+      "start": 34.252,
+      "end": 34.392,
+      "score": 0.899
+    },
+    {
+      "word": "breathe,",
+      "start": 34.432,
+      "end": 34.773,
+      "score": 0.8
+    },
+    {
+      "word": "a",
+      "start": 34.953,
+      "end": 34.993,
+      "score": 0.567
+    },
+    {
+      "word": "second",
+      "start": 35.113,
+      "end": 35.434,
+      "score": 0.782
+    },
+    {
+      "word": "contact",
+      "start": 35.474,
+      "end": 35.914,
+      "score": 0.888
+    },
+    {
+      "word": "appears.",
+      "start": 35.955,
+      "end": 36.335,
+      "score": 0.872
+    },
+    {
+      "word": "Also",
+      "start": 36.776,
+      "end": 37.096,
+      "score": 0.696
+    },
+    {
+      "word": "named",
+      "start": 37.156,
+      "end": 37.417,
+      "score": 0.849
+    },
+    {
+      "word": "me.",
+      "start": 37.597,
+      "end": 37.837,
+      "score": 0.896
+    },
+    {
+      "word": "The",
+      "start": 38.278,
+      "end": 38.378,
+      "score": 0.918
+    },
+    {
+      "word": "date",
+      "start": 38.418,
+      "end": 38.658,
+      "score": 0.778
+    },
+    {
+      "word": "says",
+      "start": 38.699,
+      "end": 38.999,
+      "score": 0.636
+    },
+    {
+      "word": "the",
+      "start": 39.42,
+      "end": 39.54,
+      "score": 0.828
+    },
+    {
+      "word": "day",
+      "start": 39.6,
+      "end": 39.8,
+      "score": 0.889
+    },
+    {
+      "word": "after.",
+      "start": 40.0,
+      "end": 40.321,
+      "score": 0.777
+    },
+    {
+      "word": "Biscuit",
+      "start": 40.782,
+      "end": 41.122,
+      "score": 0.802
+    },
+    {
+      "word": "growls",
+      "start": 41.222,
+      "end": 41.643,
+      "score": 0.848
+    },
+    {
+      "word": "at",
+      "start": 41.683,
+      "end": 41.743,
+      "score": 0.777
+    },
+    {
+      "word": "the",
+      "start": 41.783,
+      "end": 41.863,
+      "score": 0.84
+    },
+    {
+      "word": "phone.",
+      "start": 41.923,
+      "end": 42.224,
+      "score": 0.913
+    },
+    {
+      "word": "Wait,",
+      "start": 42.644,
+      "end": 42.925,
+      "score": 0.976
+    },
+    {
+      "word": "why",
+      "start": 43.385,
+      "end": 43.526,
+      "score": 0.994
+    },
+    {
+      "word": "would",
+      "start": 43.566,
+      "end": 43.726,
+      "score": 0.811
+    },
+    {
+      "word": "you",
+      "start": 43.746,
+      "end": 43.846,
+      "score": 0.772
+    },
+    {
+      "word": "ever",
+      "start": 44.006,
+      "end": 44.187,
+      "score": 0.766
+    },
+    {
+      "word": "call",
+      "start": 44.267,
+      "end": 44.487,
+      "score": 0.882
+    },
+    {
+      "word": "Biscuit",
+      "start": 44.547,
+      "end": 44.968,
+      "score": 0.804
+    },
+    {
+      "word": "the",
+      "start": 45.228,
+      "end": 45.348,
+      "score": 0.875
+    },
+    {
+      "word": "dog?",
+      "start": 45.448,
+      "end": 45.869,
+      "score": 0.978
+    },
+    {
+      "word": "Do",
+      "start": 46.31,
+      "end": 46.43,
+      "score": 0.85
+    },
+    {
+      "word": "you",
+      "start": 46.47,
+      "end": 46.57,
+      "score": 0.897
+    },
+    {
+      "word": "get",
+      "start": 46.59,
+      "end": 46.73,
+      "score": 0.894
+    },
+    {
+      "word": "on",
+      "start": 46.79,
+      "end": 46.851,
+      "score": 0.754
+    },
+    {
+      "word": "the",
+      "start": 46.871,
+      "end": 46.951,
+      "score": 0.839
+    },
+    {
+      "word": "bus",
+      "start": 46.991,
+      "end": 47.271,
+      "score": 0.889
+    },
+    {
+      "word": "or",
+      "start": 47.632,
+      "end": 47.712,
+      "score": 0.667
+    },
+    {
+      "word": "stay",
+      "start": 47.792,
+      "end": 48.012,
+      "score": 0.921
+    },
+    {
+      "word": "home?",
+      "start": 48.072,
+      "end": 48.313,
+      "score": 0.855
+    },
+    {
+      "word": "Vote.",
+      "start": 48.894,
+      "end": 49.194,
+      "score": 0.93
+    },
+    {
+      "word": "Most",
+      "start": 49.635,
+      "end": 49.875,
+      "score": 0.84
+    },
+    {
+      "word": "votes",
+      "start": 49.935,
+      "end": 50.195,
+      "score": 0.822
+    },
+    {
+      "word": "decide",
+      "start": 50.256,
+      "end": 50.716,
+      "score": 0.914
+    },
+    {
+      "word": "day",
+      "start": 51.117,
+      "end": 51.337,
+      "score": 0.907
+    },
+    {
+      "word": "two.",
+      "start": 51.397,
+      "end": 51.638,
+      "score": 0.936
+    }
+  ]
+}

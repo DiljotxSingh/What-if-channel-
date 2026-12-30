@@ -1,0 +1,640 @@
+{
+"total": 82.195,
+"words": [
+{
+"word": "At",
+"start": 0.161,
+"end": 0.241
+},
+{
+"word": "3:14",
+"start": 0.601,
+"end": 1.001
+},
+{
+"word": "a.m.,",
+"start": 1.061,
+"end": 1.381
+},
+{
+"word": "your",
+"start": 1.741,
+"end": 1.901
+},
+{
+"word": "phone",
+"start": 1.941,
+"end": 2.181
+},
+{
+"word": "buzzes.",
+"start": 2.221,
+"end": 2.601
+},
+{
+"word": "A",
+"start": 3.221,
+"end": 3.261
+},
+{
+"word": "text\u2026",
+"start": 3.321,
+"end": 3.722
+},
+{
+"word": "from",
+"start": 4.122,
+"end": 4.282
+},
+{
+"word": "your",
+"start": 4.302,
+"end": 4.462
+},
+{
+"word": "own",
+"start": 4.562,
+"end": 4.682
+},
+{
+"word": "number.",
+"start": 4.782,
+"end": 5.082
+},
+{
+"word": "The",
+"start": 5.682,
+"end": 5.782
+},
+{
+"word": "date",
+"start": 5.822,
+"end": 6.062
+},
+{
+"word": "says:",
+"start": 6.122,
+"end": 6.442
+},
+{
+"word": "tomorrow.",
+"start": 7.022,
+"end": 7.582
+},
+{
+"word": "Biscuit",
+"start": 13.135,
+"end": 13.495
+},
+{
+"word": "is",
+"start": 13.535,
+"end": 13.635
+},
+{
+"word": "asleep.",
+"start": 13.675,
+"end": 14.075
+},
+{
+"word": "Then",
+"start": 14.635,
+"end": 14.775
+},
+{
+"word": "he",
+"start": 14.795,
+"end": 14.895
+},
+{
+"word": "stretches.",
+"start": 14.955,
+"end": 15.415
+},
+{
+"word": "And",
+"start": 16.055,
+"end": 16.136
+},
+{
+"word": "the",
+"start": 16.156,
+"end": 16.236
+},
+{
+"word": "glass",
+"start": 16.296,
+"end": 16.656
+},
+{
+"word": "hits",
+"start": 16.716,
+"end": 16.936
+},
+{
+"word": "the",
+"start": 16.996,
+"end": 17.076
+},
+{
+"word": "floor.",
+"start": 17.136,
+"end": 17.456
+},
+{
+"word": "Another",
+"start": 18.116,
+"end": 18.416
+},
+{
+"word": "text.",
+"start": 18.456,
+"end": 18.816
+},
+{
+"word": "You",
+"start": 28.442,
+"end": 28.542
+},
+{
+"word": "don't",
+"start": 28.562,
+"end": 28.742
+},
+{
+"word": "sleep.",
+"start": 28.802,
+"end": 29.082
+},
+{
+"word": "Seven",
+"start": 29.662,
+"end": 29.942
+},
+{
+"word": "a.m.",
+"start": 30.002,
+"end": 30.282
+},
+{
+"word": "She",
+"start": 33.516,
+"end": 33.636
+},
+{
+"word": "calls.",
+"start": 33.676,
+"end": 34.056
+},
+{
+"word": "She",
+"start": 34.556,
+"end": 34.696
+},
+{
+"word": "forgot",
+"start": 34.716,
+"end": 34.956
+},
+{
+"word": "her",
+"start": 34.996,
+"end": 35.096
+},
+{
+"word": "keys.",
+"start": 35.136,
+"end": 35.457
+},
+{
+"word": "Four",
+"start": 36.117,
+"end": 36.337
+},
+{
+"word": "p.m.",
+"start": 36.377,
+"end": 36.737
+},
+{
+"word": "The",
+"start": 40.079,
+"end": 40.199
+},
+{
+"word": "fridge",
+"start": 40.259,
+"end": 40.559
+},
+{
+"word": "stops.",
+"start": 40.599,
+"end": 40.979
+},
+{
+"word": "You",
+"start": 41.499,
+"end": 41.619
+},
+{
+"word": "count.",
+"start": 41.659,
+"end": 41.959
+},
+{
+"word": "At",
+"start": 42.519,
+"end": 42.599
+},
+{
+"word": "forty\u2026",
+"start": 42.739,
+"end": 43.139
+},
+{
+"word": "everything",
+"start": 43.779,
+"end": 44.219
+},
+{
+"word": "comes",
+"start": 44.299,
+"end": 44.519
+},
+{
+"word": "back",
+"start": 44.579,
+"end": 44.779
+},
+{
+"word": "on.",
+"start": 44.919,
+"end": 45.019
+},
+{
+"word": "Three",
+"start": 45.539,
+"end": 45.78
+},
+{
+"word": "for",
+"start": 45.82,
+"end": 45.94
+},
+{
+"word": "three.",
+"start": 46.0,
+"end": 46.28
+},
+{
+"word": "Then,",
+"start": 46.86,
+"end": 47.1
+},
+{
+"word": "at",
+"start": 47.46,
+"end": 47.52
+},
+{
+"word": "3:14",
+"start": 47.94,
+"end": 48.28
+},
+{
+"word": "again,",
+"start": 48.32,
+"end": 48.64
+},
+{
+"word": "the",
+"start": 49.0,
+"end": 49.12
+},
+{
+"word": "last",
+"start": 49.18,
+"end": 49.48
+},
+{
+"word": "text",
+"start": 49.54,
+"end": 49.82
+},
+{
+"word": "of",
+"start": 49.86,
+"end": 49.92
+},
+{
+"word": "the",
+"start": 49.96,
+"end": 50.04
+},
+{
+"word": "night.",
+"start": 50.08,
+"end": 50.3
+},
+{
+"word": "You'd",
+"start": 54.765,
+"end": 54.965
+},
+{
+"word": "sit",
+"start": 55.005,
+"end": 55.165
+},
+{
+"word": "next",
+"start": 55.205,
+"end": 55.385
+},
+{
+"word": "to",
+"start": 55.425,
+"end": 55.505
+},
+{
+"word": "Sam.",
+"start": 55.545,
+"end": 55.885
+},
+{
+"word": "You",
+"start": 56.305,
+"end": 56.445
+},
+{
+"word": "always",
+"start": 56.485,
+"end": 56.765
+},
+{
+"word": "do.",
+"start": 56.825,
+"end": 57.005
+},
+{
+"word": "Before",
+"start": 57.466,
+"end": 57.806
+},
+{
+"word": "you",
+"start": 57.846,
+"end": 57.946
+},
+{
+"word": "can",
+"start": 57.966,
+"end": 58.106
+},
+{
+"word": "breathe,",
+"start": 58.146,
+"end": 58.486
+},
+{
+"word": "a",
+"start": 58.666,
+"end": 58.706
+},
+{
+"word": "second",
+"start": 58.826,
+"end": 59.146
+},
+{
+"word": "contact",
+"start": 59.186,
+"end": 59.626
+},
+{
+"word": "appears.",
+"start": 59.666,
+"end": 60.046
+},
+{
+"word": "Also",
+"start": 60.486,
+"end": 60.806
+},
+{
+"word": "named",
+"start": 60.866,
+"end": 61.106
+},
+{
+"word": "\"Me.\"",
+"start": 61.126,
+"end": 61.546
+},
+{
+"word": "The",
+"start": 61.986,
+"end": 62.086
+},
+{
+"word": "date",
+"start": 62.126,
+"end": 62.366
+},
+{
+"word": "says:",
+"start": 62.406,
+"end": 62.726
+},
+{
+"word": "the",
+"start": 63.126,
+"end": 63.246
+},
+{
+"word": "day",
+"start": 63.306,
+"end": 63.506
+},
+{
+"word": "after.",
+"start": 63.706,
+"end": 64.026
+},
+{
+"word": "Biscuit",
+"start": 70.741,
+"end": 71.082
+},
+{
+"word": "growls",
+"start": 71.182,
+"end": 71.602
+},
+{
+"word": "at",
+"start": 71.642,
+"end": 71.702
+},
+{
+"word": "the",
+"start": 71.742,
+"end": 71.822
+},
+{
+"word": "phone.",
+"start": 71.862,
+"end": 72.182
+},
+{
+"word": "Wait.",
+"start": 72.602,
+"end": 72.862
+},
+{
+"word": "Why",
+"start": 73.342,
+"end": 73.482
+},
+{
+"word": "would",
+"start": 73.522,
+"end": 73.682
+},
+{
+"word": "you",
+"start": 73.702,
+"end": 73.802
+},
+{
+"word": "ever",
+"start": 73.962,
+"end": 74.142
+},
+{
+"word": "call",
+"start": 74.222,
+"end": 74.442
+},
+{
+"word": "Biscuit\u2026",
+"start": 74.502,
+"end": 74.902
+},
+{
+"word": "\"the",
+"start": 74.922,
+"end": 75.302
+},
+{
+"word": "dog\"?",
+"start": 75.402,
+"end": 75.822
+},
+{
+"word": "Do",
+"start": 76.262,
+"end": 76.382
+},
+{
+"word": "you",
+"start": 76.422,
+"end": 76.522
+},
+{
+"word": "get",
+"start": 76.542,
+"end": 76.682
+},
+{
+"word": "on",
+"start": 76.722,
+"end": 76.802
+},
+{
+"word": "the",
+"start": 76.822,
+"end": 76.902
+},
+{
+"word": "bus,",
+"start": 76.942,
+"end": 77.242
+},
+{
+"word": "or",
+"start": 77.582,
+"end": 77.662
+},
+{
+"word": "stay",
+"start": 77.742,
+"end": 77.962
+},
+{
+"word": "home?",
+"start": 78.022,
+"end": 78.263
+},
+{
+"word": "Vote.",
+"start": 78.843,
+"end": 79.123
+},
+{
+"word": "Most",
+"start": 79.583,
+"end": 79.823
+},
+{
+"word": "votes",
+"start": 79.883,
+"end": 80.143
+},
+{
+"word": "decide",
+"start": 80.203,
+"end": 80.663
+},
+{
+"word": "Day",
+"start": 81.063,
+"end": 81.263
+},
+{
+"word": "2.",
+"start": 81.283,
+"end": 81.343
+},
+{
+"word": "[T1]",
+"start": 8.15,
+"end": 12.523
+},
+{
+"word": "[T2]",
+"start": 19.463,
+"end": 27.889
+},
+{
+"word": "[T3]",
+"start": 30.749,
+"end": 32.883
+},
+{
+"word": "[T4]",
+"start": 37.183,
+"end": 39.545
+},
+{
+"word": "[T5]",
+"start": 50.815,
+"end": 54.24
+},
+{
+"word": "[DA]",
+"start": 64.55,
+"end": 70.205
+}
+]
+}
