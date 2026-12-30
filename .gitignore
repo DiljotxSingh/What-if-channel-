@@ -29,3 +29,4 @@ out/s2/render.log
 out/s3/*.wav
 out/s3/*.mp4
 out/s3/render.log
+out/s2/render*.log
