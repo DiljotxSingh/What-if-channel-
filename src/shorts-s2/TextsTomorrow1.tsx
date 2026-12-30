@@ -36,7 +36,7 @@ const DA: [number, number] = [64.55, 70.21];
 const typed = (T: number, [a, b]: [number, number], text: string) => text.slice(0, Math.floor(text.length * r01(T, a, b - 0.2, (t) => t)));
 
 // ── props ───────────────────────────────────────────────────────────────────
-const wrap = (t: string, n: number) => {
+export const wrap = (t: string, n: number) => {
   const out: string[] = [];
   let cur = "";
   t.split(" ").forEach((w) => {
@@ -49,12 +49,13 @@ const wrap = (t: string, n: number) => {
   return out;
 };
 
-type Msg = { text: string; at: number; full?: string; color?: string; ink?: string; stamp?: string };
+export type Msg = { text: string; at: number; full?: string; color?: string; ink?: string; stamp?: string };
 
 /** Big phone filling the frame: header (contact, date), bubbles from the left. */
-const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: Msg[]; battery?: number; shake?: number; accent?: string; buzzAt?: number; children?: React.ReactNode }> = ({
+export const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: Msg[]; battery?: number; shake?: number; accent?: string; buzzAt?: number; children?: React.ReactNode; time?: string }> = ({
   T,
   children,
+  time = "3:14",
   who,
   date,
   msgs,
@@ -73,7 +74,7 @@ const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: Msg[]; b
       <rect x={-90} y={-750} width={180} height={34} rx={17} fill="#15161c" />
       {/* status bar */}
       <text x={-340} y={-680} fontFamily={mono} fontWeight={800} fontSize={34} fill={INK}>
-        {date.startsWith("THE DAY") ? "3:14" : "3:14"}
+        {time}
       </text>
       <g transform="translate(250 -705)">
         <rect width={80} height={36} rx={8} fill="none" stroke={INK} strokeWidth={4} />
@@ -138,7 +139,7 @@ const DigiClock: React.FC<{ x: number; y: number; text: string; s?: number }> = 
   </g>
 );
 
-const SmallPhone: React.FC<{ x: number; y: number; s?: number; rot?: number; glow?: number; buzz?: number; T: number; label?: string }> = ({ x, y, s = 1, rot = 0, glow = 0, buzz = 0, T, label }) => (
+export const SmallPhone: React.FC<{ x: number; y: number; s?: number; rot?: number; glow?: number; buzz?: number; T: number; label?: string }> = ({ x, y, s = 1, rot = 0, glow = 0, buzz = 0, T, label }) => (
   <g transform={`translate(${x + (buzz ? Math.sin(T * 110) * 6 * buzz : 0)} ${y}) rotate(${rot}) scale(${s})`}>
     {glow > 0 && <circle r={260} fill="#9fc4ff" opacity={0.25 * glow} />}
     <rect x={-70} y={-130} width={140} height={260} rx={22} fill="#15161c" {...O} strokeWidth={6} />

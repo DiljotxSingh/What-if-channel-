@@ -1,0 +1,725 @@
+{
+"total": 84.745,
+"words": [
+{
+"word": "Most",
+"start": 0.181,
+"end": 0.401
+},
+{
+"word": "of",
+"start": 0.441,
+"end": 0.501
+},
+{
+"word": "you",
+"start": 0.541,
+"end": 0.681
+},
+{
+"word": "said:",
+"start": 0.741,
+"end": 1.001
+},
+{
+"word": "get",
+"start": 1.421,
+"end": 1.561
+},
+{
+"word": "on",
+"start": 1.622,
+"end": 1.702
+},
+{
+"word": "the",
+"start": 1.742,
+"end": 1.822
+},
+{
+"word": "bus.",
+"start": 1.842,
+"end": 2.142
+},
+{
+"word": "So,",
+"start": 2.842,
+"end": 3.082
+},
+{
+"word": "day",
+"start": 3.482,
+"end": 3.662
+},
+{
+"word": "two.",
+"start": 3.742,
+"end": 3.982
+},
+{
+"word": "Six-forty",
+"start": 4.542,
+"end": 5.123
+},
+{
+"word": "a.m.",
+"start": 5.243,
+"end": 5.543
+},
+{
+"word": "The",
+"start": 6.003,
+"end": 6.103
+},
+{
+"word": "doors",
+"start": 6.143,
+"end": 6.483
+},
+{
+"word": "hiss",
+"start": 6.623,
+"end": 6.903
+},
+{
+"word": "open.",
+"start": 7.043,
+"end": 7.323
+},
+{
+"word": "Sam's",
+"start": 7.783,
+"end": 8.084
+},
+{
+"word": "already",
+"start": 8.124,
+"end": 8.464
+},
+{
+"word": "saving",
+"start": 8.504,
+"end": 8.784
+},
+{
+"word": "your",
+"start": 8.824,
+"end": 8.944
+},
+{
+"word": "seat.",
+"start": 8.984,
+"end": 9.244
+},
+{
+"word": "Like",
+"start": 9.624,
+"end": 9.804
+},
+{
+"word": "always.",
+"start": 9.864,
+"end": 10.224
+},
+{
+"word": "Your",
+"start": 10.744,
+"end": 10.924
+},
+{
+"word": "phone",
+"start": 10.984,
+"end": 11.245
+},
+{
+"word": "buzzes.",
+"start": 11.285,
+"end": 11.645
+},
+{
+"word": "Tomorrow.",
+"start": 12.185,
+"end": 12.725
+},
+{
+"word": "[TM1]",
+"start": 13.25,
+"end": 16.643
+},
+{
+"word": "Then",
+"start": 17.348,
+"end": 17.608
+},
+{
+"word": "the",
+"start": 17.888,
+"end": 18.008
+},
+{
+"word": "other",
+"start": 18.128,
+"end": 18.328
+},
+{
+"word": "Me.",
+"start": 18.388,
+"end": 18.549
+},
+{
+"word": "The",
+"start": 19.169,
+"end": 19.249
+},
+{
+"word": "day",
+"start": 19.289,
+"end": 19.469
+},
+{
+"word": "after.",
+"start": 19.589,
+"end": 19.889
+},
+{
+"word": "[DA1]",
+"start": 20.443,
+"end": 26.18
+},
+{
+"word": "First",
+"start": 26.876,
+"end": 27.076
+},
+{
+"word": "stop.",
+"start": 27.116,
+"end": 27.436
+},
+{
+"word": "Second.",
+"start": 27.976,
+"end": 28.357
+},
+{
+"word": "Sam's",
+"start": 28.817,
+"end": 29.117
+},
+{
+"word": "talking",
+"start": 29.157,
+"end": 29.477
+},
+{
+"word": "about",
+"start": 29.517,
+"end": 29.717
+},
+{
+"word": "some",
+"start": 29.777,
+"end": 29.937
+},
+{
+"word": "video.",
+"start": 30.037,
+"end": 30.517
+},
+{
+"word": "You",
+"start": 30.797,
+"end": 30.877
+},
+{
+"word": "don't",
+"start": 30.917,
+"end": 31.057
+},
+{
+"word": "hear",
+"start": 31.097,
+"end": 31.257
+},
+{
+"word": "a",
+"start": 31.317,
+"end": 31.337
+},
+{
+"word": "word.",
+"start": 31.438,
+"end": 31.758
+},
+{
+"word": "Fifth",
+"start": 32.258,
+"end": 32.518
+},
+{
+"word": "stop.",
+"start": 32.558,
+"end": 32.878
+},
+{
+"word": "Sixth.",
+"start": 33.418,
+"end": 33.778
+},
+{
+"word": "Seventh.",
+"start": 34.338,
+"end": 34.759
+},
+{
+"word": "Maple",
+"start": 35.379,
+"end": 35.719
+},
+{
+"word": "Street.",
+"start": 35.779,
+"end": 36.079
+},
+{
+"word": "[SAM1]",
+"start": 36.58,
+"end": 38.681
+},
+{
+"word": "You",
+"start": 39.37,
+"end": 39.51
+},
+{
+"word": "grab",
+"start": 39.55,
+"end": 39.83
+},
+{
+"word": "Sam's",
+"start": 39.87,
+"end": 40.17
+},
+{
+"word": "sleeve.",
+"start": 40.21,
+"end": 40.57
+},
+{
+"word": "\"Stay.\"",
+"start": 40.991,
+"end": 41.371
+},
+{
+"word": "Sam",
+"start": 41.971,
+"end": 42.291
+},
+{
+"word": "stares",
+"start": 42.351,
+"end": 42.711
+},
+{
+"word": "at",
+"start": 42.751,
+"end": 42.811
+},
+{
+"word": "you...",
+"start": 42.851,
+"end": 43.051
+},
+{
+"word": "then",
+"start": 43.531,
+"end": 43.691
+},
+{
+"word": "sits",
+"start": 43.751,
+"end": 43.952
+},
+{
+"word": "back",
+"start": 44.012,
+"end": 44.212
+},
+{
+"word": "down.",
+"start": 44.252,
+"end": 44.512
+},
+{
+"word": "The",
+"start": 44.952,
+"end": 45.052
+},
+{
+"word": "doors",
+"start": 45.092,
+"end": 45.352
+},
+{
+"word": "close.",
+"start": 45.432,
+"end": 45.832
+},
+{
+"word": "The",
+"start": 46.232,
+"end": 46.312
+},
+{
+"word": "bus",
+"start": 46.352,
+"end": 46.612
+},
+{
+"word": "pulls",
+"start": 46.692,
+"end": 46.932
+},
+{
+"word": "away.",
+"start": 47.013,
+"end": 47.293
+},
+{
+"word": "And",
+"start": 47.713,
+"end": 47.793
+},
+{
+"word": "behind",
+"start": 47.833,
+"end": 48.233
+},
+{
+"word": "you,",
+"start": 48.273,
+"end": 48.453
+},
+{
+"word": "a",
+"start": 48.673,
+"end": 48.733
+},
+{
+"word": "delivery",
+"start": 48.773,
+"end": 49.193
+},
+{
+"word": "truck",
+"start": 49.253,
+"end": 49.493
+},
+{
+"word": "runs",
+"start": 49.593,
+"end": 49.833
+},
+{
+"word": "the",
+"start": 49.873,
+"end": 49.953
+},
+{
+"word": "red",
+"start": 49.993,
+"end": 50.154
+},
+{
+"word": "light...",
+"start": 50.214,
+"end": 50.454
+},
+{
+"word": "straight",
+"start": 50.794,
+"end": 51.154
+},
+{
+"word": "through",
+"start": 51.174,
+"end": 51.394
+},
+{
+"word": "the",
+"start": 51.414,
+"end": 51.494
+},
+{
+"word": "stop",
+"start": 51.554,
+"end": 51.894
+},
+{
+"word": "where",
+"start": 52.014,
+"end": 52.194
+},
+{
+"word": "Sam",
+"start": 52.294,
+"end": 52.574
+},
+{
+"word": "would've",
+"start": 52.594,
+"end": 52.854
+},
+{
+"word": "been",
+"start": 52.874,
+"end": 53.014
+},
+{
+"word": "standing.",
+"start": 53.074,
+"end": 53.535
+},
+{
+"word": "Nobody",
+"start": 53.975,
+"end": 54.295
+},
+{
+"word": "on",
+"start": 54.355,
+"end": 54.415
+},
+{
+"word": "the",
+"start": 54.435,
+"end": 54.515
+},
+{
+"word": "bus",
+"start": 54.555,
+"end": 54.795
+},
+{
+"word": "even",
+"start": 54.915,
+"end": 55.115
+},
+{
+"word": "looks",
+"start": 55.155,
+"end": 55.375
+},
+{
+"word": "up.",
+"start": 55.515,
+"end": 55.615
+},
+{
+"word": "Except",
+"start": 56.135,
+"end": 56.455
+},
+{
+"word": "you.",
+"start": 56.515,
+"end": 56.696
+},
+{
+"word": "Buzz.",
+"start": 57.176,
+"end": 57.776
+},
+{
+"word": "Tomorrow.",
+"start": 58.156,
+"end": 58.636
+},
+{
+"word": "[TM2]",
+"start": 59.151,
+"end": 60.87
+},
+{
+"word": "Buzz.",
+"start": 61.525,
+"end": 62.085
+},
+{
+"word": "The",
+"start": 62.426,
+"end": 62.526
+},
+{
+"word": "day",
+"start": 62.566,
+"end": 62.726
+},
+{
+"word": "after.",
+"start": 62.846,
+"end": 63.146
+},
+{
+"word": "[DA2]",
+"start": 63.65,
+"end": 65.341
+},
+{
+"word": "Too",
+"start": 65.987,
+"end": 66.167
+},
+{
+"word": "late.",
+"start": 66.227,
+"end": 66.507
+},
+{
+"word": "Sam",
+"start": 67.047,
+"end": 67.287
+},
+{
+"word": "is",
+"start": 67.347,
+"end": 67.427
+},
+{
+"word": "reading",
+"start": 67.527,
+"end": 67.828
+},
+{
+"word": "over",
+"start": 67.928,
+"end": 68.068
+},
+{
+"word": "your",
+"start": 68.108,
+"end": 68.248
+},
+{
+"word": "shoulder.",
+"start": 68.288,
+"end": 68.668
+},
+{
+"word": "[SAM2]",
+"start": 69.191,
+"end": 74.035
+},
+{
+"word": "Rule",
+"start": 74.722,
+"end": 75.002
+},
+{
+"word": "two:",
+"start": 75.102,
+"end": 75.382
+},
+{
+"word": "don't",
+"start": 75.942,
+"end": 76.202
+},
+{
+"word": "tell",
+"start": 76.362,
+"end": 76.623
+},
+{
+"word": "anyone.",
+"start": 76.823,
+"end": 77.243
+},
+{
+"word": "Do",
+"start": 77.663,
+"end": 77.763
+},
+{
+"word": "you",
+"start": 77.803,
+"end": 77.923
+},
+{
+"word": "tell",
+"start": 77.963,
+"end": 78.143
+},
+{
+"word": "Sam",
+"start": 78.203,
+"end": 78.423
+},
+{
+"word": "the",
+"start": 78.463,
+"end": 78.543
+},
+{
+"word": "truth,",
+"start": 78.623,
+"end": 78.963
+},
+{
+"word": "or",
+"start": 79.343,
+"end": 79.443
+},
+{
+"word": "lie",
+"start": 79.563,
+"end": 79.884
+},
+{
+"word": "and",
+"start": 79.984,
+"end": 80.064
+},
+{
+"word": "delete",
+"start": 80.084,
+"end": 80.384
+},
+{
+"word": "everything?",
+"start": 80.544,
+"end": 81.004
+},
+{
+"word": "Vote.",
+"start": 81.524,
+"end": 81.804
+},
+{
+"word": "Most",
+"start": 82.224,
+"end": 82.444
+},
+{
+"word": "votes",
+"start": 82.504,
+"end": 82.784
+},
+{
+"word": "decide",
+"start": 82.864,
+"end": 83.345
+},
+{
+"word": "Day",
+"start": 83.805,
+"end": 84.005
+},
+{
+"word": "3.",
+"start": 84.025,
+"end": 84.085
+}
+]
+}
