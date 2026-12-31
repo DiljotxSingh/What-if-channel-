@@ -61,3 +61,6 @@ Reply A or B. The most votes decide Part 2. 👇
 ## Note
 Part 2 opens with "Most of you said: <winning option>." (channel rule).
 This long video tells the whole story that the Shorts series "The Three Rules" is building up to.
+
+## Thumbnail
+episodes/ep10-three-rules/thumbnail.png (one vidIQ call, 22 credits, vidIQ score 92/100)
