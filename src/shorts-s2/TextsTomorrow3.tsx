@@ -337,6 +337,7 @@ const STATUS_A: [number, string][] = [
   [12.5, "SAM: KNOWS"],
   [17.2, "TOMORROW-YOU: FURIOUS"],
   [22.55, "BATTERY 1%"],
+  [29.46, "SAM: QUIET"],
   [34.7, "SAM HAS A PHONE TOO"],
   [46.0, "TWO TOMORROWS"],
   [52.3, "SAM: NOT READ"],
