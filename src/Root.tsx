@@ -20,6 +20,7 @@ import { SHORT8_FRAMES, ShortBillion2, FPS8 } from "./ep07/ShortBillion2";
 import { S1P1_FRAMES, LastGuard1, FPS_S1P1 } from "./shorts-s1/LastGuard1";
 import { S2P1_FRAMES, TextsTomorrow1, FPS_S2P1 } from "./shorts-s2/TextsTomorrow1";
 import { S2P2_FRAMES, TextsTomorrow2, FPS_S2P2 } from "./shorts-s2/TextsTomorrow2";
+import { S2P3A_FRAMES, S2P3B_FRAMES, TextsTomorrow3A, TextsTomorrow3B, FPS_S2P3 } from "./shorts-s2/TextsTomorrow3";
 import { S3P1_FRAMES, ThreeRules1, FPS_S3P1 } from "./shorts-s3/ThreeRules1";
 import { EP10_FRAMES, ThreeRules10, FPS10 } from "./ep10/ThreeRules10";
 import { VIDEO_FRAMES as EP5_FRAMES } from "./ep05/cues";
@@ -77,6 +78,8 @@ export const RemotionRoot: React.FC = () => {
     <Composition id="S3-ThreeRules-1" component={ThreeRules1} durationInFrames={S3P1_FRAMES} fps={FPS_S3P1} width={1080} height={1920} />
     <Composition id="WhatIf-ThreeRules" component={ThreeRules10} durationInFrames={EP10_FRAMES} fps={FPS10} width={1920} height={1080} />
     <Composition id="S2-Texts-2" component={TextsTomorrow2} durationInFrames={S2P2_FRAMES} fps={FPS_S2P2} width={1080} height={1920} />
+    <Composition id="S2-Texts-3A" component={TextsTomorrow3A} durationInFrames={S2P3A_FRAMES} fps={FPS_S2P3} width={1080} height={1920} />
+    <Composition id="S2-Texts-3B" component={TextsTomorrow3B} durationInFrames={S2P3B_FRAMES} fps={FPS_S2P3} width={1080} height={1920} />
     <Composition id="S2-Texts-1" component={TextsTomorrow1} durationInFrames={S2P1_FRAMES} fps={FPS_S2P1} width={1080} height={1920} />
     <Composition id="S1-LastGuard-1" component={LastGuard1} durationInFrames={S1P1_FRAMES} fps={FPS_S1P1} width={1080} height={1920} />
     <Composition id="Short-Billion-2" component={ShortBillion2} durationInFrames={SHORT8_FRAMES} fps={FPS8} width={1080} height={1920} />

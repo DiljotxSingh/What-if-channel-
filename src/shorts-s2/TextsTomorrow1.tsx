@@ -52,9 +52,10 @@ export const wrap = (t: string, n: number) => {
 export type Msg = { text: string; at: number; full?: string; color?: string; ink?: string; stamp?: string };
 
 /** Big phone filling the frame: header (contact, date), bubbles from the left. */
-export const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: Msg[]; battery?: number; shake?: number; accent?: string; buzzAt?: number; children?: React.ReactNode; time?: string }> = ({
+export const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: Msg[]; battery?: number; shake?: number; accent?: string; buzzAt?: number; children?: React.ReactNode; time?: string; initial?: string }> = ({
   T,
   children,
+  initial = "ME",
   time = "3:14",
   who,
   date,
@@ -87,7 +88,7 @@ export const ChatPhone: React.FC<{ T: number; who: string; date: string; msgs: M
       <rect x={-395} y={-650} width={790} height={170} fill="#e6e2da" />
       <circle cx={-290} cy={-565} r={52} fill={accent} {...O} strokeWidth={5} />
       <text x={-290} y={-548} textAnchor="middle" fontFamily={font} fontWeight={900} fontSize={44} fill="#fff">
-        ME
+        {initial}
       </text>
       <text x={-210} y={-582} fontFamily={font} fontWeight={900} fontSize={54} fill={INK}>
         {who}
@@ -152,7 +153,7 @@ export const SmallPhone: React.FC<{ x: number; y: number; s?: number; rot?: numb
   </g>
 );
 
-const Bedroom: React.FC<{ T: number; lamp?: number }> = ({ T, lamp = 0 }) => (
+export const Bedroom: React.FC<{ T: number; lamp?: number }> = ({ T, lamp = 0 }) => (
   <g>
     <rect width={W} height={H} fill={NIGHTROOM} />
     {/* window with rain */}

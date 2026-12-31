@@ -39,12 +39,12 @@ const TM2T = "You don't know what you just did.";
 const DA2T = "Don't let Sam see this phone.";
 
 // Sam: same Kid rig, sunshine outfit (as in Part 1's photo, the friend on the right)
-const Sam: React.FC<{ x: number; y: number; s?: number; expr?: any; look?: [number, number]; talk?: boolean; pose?: "stand" | "sit"; flip?: boolean }> = ({ x, y, s = 1, expr = "happy", look = [-0.6, 0], talk, pose = "stand", flip = true }) => (
+export const Sam: React.FC<{ x: number; y: number; s?: number; expr?: any; look?: [number, number]; talk?: boolean; pose?: "stand" | "sit"; flip?: boolean }> = ({ x, y, s = 1, expr = "happy", look = [-0.6, 0], talk, pose = "stand", flip = true }) => (
   <Kid x={x} y={y} s={s} expr={expr} look={look} talk={talk} pose={pose} outfit="sunshine" flip={flip} blinkSeed={3} />
 );
 
 // ── bus interior ────────────────────────────────────────────────────────────
-const BusInside: React.FC<{ T: number; speed: number; stopSign?: string; signX?: number; flash?: number }> = ({ T, speed, stopSign, signX = -999, flash = 0 }) => (
+export const BusInside: React.FC<{ T: number; speed: number; stopSign?: string; signX?: number; flash?: number }> = ({ T, speed, stopSign, signX = -999, flash = 0 }) => (
   <g>
     <rect width={W} height={H} fill="#cfd6de" />
     {/* window band with the street passing */}
@@ -82,7 +82,7 @@ const BusInside: React.FC<{ T: number; speed: number; stopSign?: string; signX?:
   </g>
 );
 
-const Seat: React.FC<{ x: number; y: number }> = ({ x, y }) => (
+export const Seat: React.FC<{ x: number; y: number }> = ({ x, y }) => (
   <g transform={`translate(${x} ${y})`}>
     <rect x={-260} y={-420} width={520} height={360} rx={40} fill="#2f5d8a" {...O} />
     <rect x={-280} y={-80} width={560} height={110} rx={30} fill="#3a6c9c" {...O} />
