@@ -64,3 +64,13 @@ This long video tells the whole story that the Shorts series "The Three Rules" i
 
 ## Thumbnail
 episodes/ep10-three-rules/thumbnail.png (one vidIQ call, 22 credits, vidIQ score 92/100)
+
+## vidIQ scores (Dec 31, 2026)
+- Title "What If You House-Sat for a Neighbour Who Left 3 Rules?": **97/100** (use this one)
+- Backup "She Left Me 3 Rules… Then Someone Knocked From the Basement": 91/100
+- Thumbnail: 92/100
+
+## Best upload time
+Saturday Jan 2, 2027, 6:00 PM Pacific (Vancouver). Runner-ups: Saturday 5 PM / 7 PM, Sunday 4–5 PM PT.
+(vidIQ benchmark for English-language channels; ours has too few long videos to personalise yet.)
+Upload as Private early and schedule it for the slot, so processing (HD/60fps) is done before it goes live.
