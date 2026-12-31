@@ -30,3 +30,8 @@ out/s3/*.wav
 out/s3/*.mp4
 out/s3/render.log
 out/s2/render*.log
+out/ep10/*.wav
+out/ep10/*.mp4
+out/ep10/*.m4a
+out/ep10/render*.log
+out/ep10/qa/

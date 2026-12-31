@@ -18,7 +18,7 @@ Live counter on screen from frame 1: `NIGHT 1/7` + `$500` + `RULES BROKEN: 0`.
 It's three a.m. The note says: never open the basement door.
 And your hand is already on the bolt.
 
-Behind the door, a voice whispers your name.
+Behind the door, a voice whispers: "kiddo."
 Behind you, the phone is ringing.
 And Biscuit… is wagging his tail.
 
@@ -75,7 +75,7 @@ Pipes don't knock in threes.
 **Night two.** The kitchen phone rings. The little screen says: HALE, M.
 Rule three. You don't pick up. The answering machine clicks on.
 
-**PHONE VOICE:** "Did you feed Pepper? Good. Whatever you hear… don't open that door."
+**PHONE VOICE:** "Did you feed Pepper? Good. Whatever you hear tonight… don't open that door."
 
 Pepper.
 The cat's name is Salt.
@@ -141,6 +141,7 @@ The same mud that's on Gary's truck.
 Then it all lands at once.
 The note in someone else's handwriting.
 The calls that get the cat's name wrong.
+A voice-changer app costs about four dollars.
 A voice that wants the door kept shut… so a house can be sold.
 
 Mrs. Hale never went to her sister's.

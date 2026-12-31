@@ -314,6 +314,33 @@ export const LOOKS = {
     hat: "#1d2a48",
   },
   // S1 "The Last Guard": Ray, the old night guard (navy uniform, grey hair + moustache, guard cap)
+  // Ep 10: Gary, the nephew (plaid work jacket, jeans, muddy boots) and Ruthie, Mrs. Hale's sister
+  gary: {
+    skin: "#e2ab86",
+    skinShade: "#c6906c",
+    hair: "short",
+    hairColor: "#6a4a2a",
+    top: "#8a5a2e",
+    topShade: "#704822",
+    bottom: "#3b5a86",
+    bottomShade: "#2f4a70",
+    feet: "#4a3a22",
+  },
+  ruthie: {
+    skin: "#efc6a8",
+    skinShade: "#d6a888",
+    hair: "short",
+    hairColor: "#dcd8d2",
+    top: "#f2ece0",
+    topShade: "#ddd4c2",
+    bottom: "#4a3a5a",
+    bottomShade: "#3a2e48",
+    feet: "#6b3a2a",
+    cardigan: "#7a4f8a",
+    glasses: true,
+    wrinkles: true,
+    skirt: true,
+  },
   hale: {
     skin: "#efc6a8",
     skinShade: "#d6a888",
