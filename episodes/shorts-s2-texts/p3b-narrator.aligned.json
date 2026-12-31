@@ -1,0 +1,743 @@
+{
+ "text": "Most of you said: lie and delete everything. So you lie. Sam doesn't laugh. Eleven fifty-eight p.m. Rule three. You delete them. One by one. The cup. The keys. The bus. Maple Street. Eleven fifty-nine. The last one's gone. The phone goes quiet. Midnight. Buzz. Not Tomorrow. Not the day after. Sam's number. Dated: tomorrow. You scroll up. Sam's last real text was at nine-twelve. Just: \"ok.\" Since then, nothing. Sam's texts just... stop. Buzz. The day after. One percent. You never saw a photo. But it's back in your trash folder. Our bus, at Maple Street. The number on the front says forty. Our bus is the fourteen. Biscuit walks to the front door. And sits. Waiting. Do you call Sam right now, or text back and break rule one? Vote. Most votes decide Day 4.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.021,
+   "end": 4.565,
+   "text": "Most of you said: lie and delete everything. So you lie."
+  },
+  {
+   "start": 4.966,
+   "end": 7.308,
+   "text": "Sam doesn't laugh."
+  },
+  {
+   "start": 7.308,
+   "end": 21.063,
+   "text": "Eleven fifty-eight p.m. Rule three. You delete them. One by one. The cup. The keys. The bus. Maple Street. Eleven fifty-nine. The last one's gone. The phone goes quiet."
+  },
+  {
+   "start": 21.263,
+   "end": 22.084,
+   "text": "Midnight."
+  },
+  {
+   "start": 22.264,
+   "end": 28.647,
+   "text": "Buzz. Not Tomorrow. Not the day after. Sam's number. Dated: tomorrow."
+  },
+  {
+   "start": 28.707,
+   "end": 38.512,
+   "text": "You scroll up. Sam's last real text was at nine-twelve. Just: \"ok.\" Since then, nothing. Sam's texts just... stop."
+  },
+  {
+   "start": 38.672,
+   "end": 42.204,
+   "text": "Buzz. The day after. One percent."
+  },
+  {
+   "start": 42.204,
+   "end": 51.258,
+   "text": "You never saw a photo. But it's back in your trash folder. Our bus, at Maple Street. The number on the front says forty. Our bus is the fourteen."
+  },
+  {
+   "start": 51.258,
+   "end": 55.507,
+   "text": "Biscuit walks to the front door. And sits. Waiting."
+  },
+  {
+   "start": 55.528,
+   "end": 62.784,
+   "text": "Do you call Sam right now, or text back and break rule one? Vote. Most votes decide Day 4."
+  }
+ ],
+ "words": [
+  {
+   "word": "Most",
+   "start": 0.182,
+   "end": 0.443
+  },
+  {
+   "word": "of",
+   "start": 0.483,
+   "end": 0.544
+  },
+  {
+   "word": "you",
+   "start": 0.584,
+   "end": 0.705
+  },
+  {
+   "word": "said:",
+   "start": 0.765,
+   "end": 1.067
+  },
+  {
+   "word": "lie",
+   "start": 1.449,
+   "end": 1.77
+  },
+  {
+   "word": "and",
+   "start": 1.891,
+   "end": 1.991
+  },
+  {
+   "word": "delete",
+   "start": 2.032,
+   "end": 2.414
+  },
+  {
+   "word": "everything.",
+   "start": 2.595,
+   "end": 3.057
+  },
+  {
+   "word": "So",
+   "start": 3.7,
+   "end": 3.841
+  },
+  {
+   "word": "you",
+   "start": 3.881,
+   "end": 4.002
+  },
+  {
+   "word": "lie.",
+   "start": 4.042,
+   "end": 4.284
+  },
+  {
+   "word": "Sam",
+   "start": 5.107,
+   "end": 5.39
+  },
+  {
+   "word": "doesn't",
+   "start": 5.43,
+   "end": 5.693
+  },
+  {
+   "word": "laugh.",
+   "start": 5.733,
+   "end": 5.996
+  },
+  {
+   "word": "Eleven",
+   "start": 7.308,
+   "end": 7.468
+  },
+  {
+   "word": "fifty-eight",
+   "start": 7.488,
+   "end": 7.829
+  },
+  {
+   "word": "p.m.",
+   "start": 7.969,
+   "end": 8.069
+  },
+  {
+   "word": "Rule",
+   "start": 8.609,
+   "end": 8.85
+  },
+  {
+   "word": "three.",
+   "start": 8.93,
+   "end": 9.25
+  },
+  {
+   "word": "You",
+   "start": 9.771,
+   "end": 9.891
+  },
+  {
+   "word": "delete",
+   "start": 9.911,
+   "end": 10.251
+  },
+  {
+   "word": "them.",
+   "start": 10.291,
+   "end": 10.471
+  },
+  {
+   "word": "One",
+   "start": 11.032,
+   "end": 11.172
+  },
+  {
+   "word": "by",
+   "start": 11.432,
+   "end": 11.593
+  },
+  {
+   "word": "one.",
+   "start": 11.793,
+   "end": 11.933
+  },
+  {
+   "word": "The",
+   "start": 12.474,
+   "end": 12.574
+  },
+  {
+   "word": "cup.",
+   "start": 12.614,
+   "end": 12.874
+  },
+  {
+   "word": "The",
+   "start": 13.275,
+   "end": 13.375
+  },
+  {
+   "word": "keys.",
+   "start": 13.415,
+   "end": 13.815
+  },
+  {
+   "word": "The",
+   "start": 14.196,
+   "end": 14.276
+  },
+  {
+   "word": "bus.",
+   "start": 14.336,
+   "end": 14.636
+  },
+  {
+   "word": "Maple",
+   "start": 15.197,
+   "end": 15.517
+  },
+  {
+   "word": "Street.",
+   "start": 15.557,
+   "end": 15.857
+  },
+  {
+   "word": "Eleven",
+   "start": 16.478,
+   "end": 16.838
+  },
+  {
+   "word": "fifty-nine.",
+   "start": 16.898,
+   "end": 17.519
+  },
+  {
+   "word": "The",
+   "start": 18.08,
+   "end": 18.18
+  },
+  {
+   "word": "last",
+   "start": 18.22,
+   "end": 18.44
+  },
+  {
+   "word": "one's",
+   "start": 18.54,
+   "end": 18.7
+  },
+  {
+   "word": "gone.",
+   "start": 18.74,
+   "end": 19.041
+  },
+  {
+   "word": "The",
+   "start": 19.621,
+   "end": 19.702
+  },
+  {
+   "word": "phone",
+   "start": 19.762,
+   "end": 20.042
+  },
+  {
+   "word": "goes",
+   "start": 20.082,
+   "end": 20.302
+  },
+  {
+   "word": "quiet.",
+   "start": 20.402,
+   "end": 20.803
+  },
+  {
+   "word": "Midnight.",
+   "start": 21.386,
+   "end": 21.838
+  },
+  {
+   "word": "Buzz.",
+   "start": 22.405,
+   "end": 22.786
+  },
+  {
+   "word": "Not",
+   "start": 23.408,
+   "end": 23.589
+  },
+  {
+   "word": "Tomorrow.",
+   "start": 23.629,
+   "end": 24.091
+  },
+  {
+   "word": "Not",
+   "start": 24.432,
+   "end": 24.612
+  },
+  {
+   "word": "the",
+   "start": 24.653,
+   "end": 24.713
+  },
+  {
+   "word": "day",
+   "start": 24.773,
+   "end": 24.893
+  },
+  {
+   "word": "after.",
+   "start": 25.014,
+   "end": 25.295
+  },
+  {
+   "word": "Sam's",
+   "start": 25.837,
+   "end": 26.218
+  },
+  {
+   "word": "number.",
+   "start": 26.278,
+   "end": 26.62
+  },
+  {
+   "word": "Dated:",
+   "start": 27.101,
+   "end": 27.483
+  },
+  {
+   "word": "tomorrow.",
+   "start": 27.904,
+   "end": 28.366
+  },
+  {
+   "word": "You",
+   "start": 28.867,
+   "end": 28.987
+  },
+  {
+   "word": "scroll",
+   "start": 29.027,
+   "end": 29.347
+  },
+  {
+   "word": "up.",
+   "start": 29.447,
+   "end": 29.527
+  },
+  {
+   "word": "Sam's",
+   "start": 30.088,
+   "end": 30.428
+  },
+  {
+   "word": "last",
+   "start": 30.488,
+   "end": 30.728
+  },
+  {
+   "word": "real",
+   "start": 30.788,
+   "end": 30.988
+  },
+  {
+   "word": "text",
+   "start": 31.048,
+   "end": 31.368
+  },
+  {
+   "word": "was",
+   "start": 31.428,
+   "end": 31.548
+  },
+  {
+   "word": "at",
+   "start": 31.608,
+   "end": 31.669
+  },
+  {
+   "word": "nine-twelve.",
+   "start": 31.709,
+   "end": 32.369
+  },
+  {
+   "word": "Just:",
+   "start": 32.709,
+   "end": 32.949
+  },
+  {
+   "word": "\"ok.\"",
+   "start": 32.969,
+   "end": 33.81
+  },
+  {
+   "word": "Since",
+   "start": 34.27,
+   "end": 34.47
+  },
+  {
+   "word": "then,",
+   "start": 34.53,
+   "end": 34.75
+  },
+  {
+   "word": "nothing.",
+   "start": 35.27,
+   "end": 35.631
+  },
+  {
+   "word": "Sam's",
+   "start": 36.171,
+   "end": 36.511
+  },
+  {
+   "word": "texts",
+   "start": 36.571,
+   "end": 37.051
+  },
+  {
+   "word": "just...",
+   "start": 37.151,
+   "end": 37.411
+  },
+  {
+   "word": "stop.",
+   "start": 37.872,
+   "end": 38.272
+  },
+  {
+   "word": "Buzz.",
+   "start": 38.812,
+   "end": 39.194
+  },
+  {
+   "word": "The",
+   "start": 39.756,
+   "end": 39.856
+  },
+  {
+   "word": "day",
+   "start": 39.916,
+   "end": 40.097
+  },
+  {
+   "word": "after.",
+   "start": 40.217,
+   "end": 40.518
+  },
+  {
+   "word": "One",
+   "start": 41.06,
+   "end": 41.201
+  },
+  {
+   "word": "percent.",
+   "start": 41.281,
+   "end": 41.742
+  },
+  {
+   "word": "You",
+   "start": 42.204,
+   "end": 42.324
+  },
+  {
+   "word": "never",
+   "start": 42.364,
+   "end": 42.565
+  },
+  {
+   "word": "saw",
+   "start": 42.625,
+   "end": 42.825
+  },
+  {
+   "word": "a",
+   "start": 42.845,
+   "end": 42.865
+  },
+  {
+   "word": "photo.",
+   "start": 42.965,
+   "end": 43.366
+  },
+  {
+   "word": "But",
+   "start": 43.646,
+   "end": 43.806
+  },
+  {
+   "word": "it's",
+   "start": 43.947,
+   "end": 44.087
+  },
+  {
+   "word": "back",
+   "start": 44.127,
+   "end": 44.307
+  },
+  {
+   "word": "in",
+   "start": 44.347,
+   "end": 44.407
+  },
+  {
+   "word": "your",
+   "start": 44.427,
+   "end": 44.548
+  },
+  {
+   "word": "trash",
+   "start": 44.588,
+   "end": 44.868
+  },
+  {
+   "word": "folder.",
+   "start": 44.908,
+   "end": 45.269
+  },
+  {
+   "word": "Our",
+   "start": 45.689,
+   "end": 45.79
+  },
+  {
+   "word": "bus,",
+   "start": 45.85,
+   "end": 46.19
+  },
+  {
+   "word": "at",
+   "start": 46.451,
+   "end": 46.551
+  },
+  {
+   "word": "Maple",
+   "start": 46.591,
+   "end": 46.891
+  },
+  {
+   "word": "Street.",
+   "start": 46.911,
+   "end": 47.212
+  },
+  {
+   "word": "The",
+   "start": 47.612,
+   "end": 47.713
+  },
+  {
+   "word": "number",
+   "start": 47.753,
+   "end": 48.013
+  },
+  {
+   "word": "on",
+   "start": 48.073,
+   "end": 48.153
+  },
+  {
+   "word": "the",
+   "start": 48.173,
+   "end": 48.253
+  },
+  {
+   "word": "front",
+   "start": 48.333,
+   "end": 48.654
+  },
+  {
+   "word": "says",
+   "start": 48.714,
+   "end": 48.934
+  },
+  {
+   "word": "forty.",
+   "start": 49.095,
+   "end": 49.475
+  },
+  {
+   "word": "Our",
+   "start": 49.996,
+   "end": 50.116
+  },
+  {
+   "word": "bus",
+   "start": 50.156,
+   "end": 50.477
+  },
+  {
+   "word": "is",
+   "start": 50.657,
+   "end": 50.737
+  },
+  {
+   "word": "the",
+   "start": 50.777,
+   "end": 50.837
+  },
+  {
+   "word": "fourteen.",
+   "start": 50.917,
+   "end": 51.198
+  },
+  {
+   "word": "Biscuit",
+   "start": 51.959,
+   "end": 52.32
+  },
+  {
+   "word": "walks",
+   "start": 52.36,
+   "end": 52.621
+  },
+  {
+   "word": "to",
+   "start": 52.661,
+   "end": 52.761
+  },
+  {
+   "word": "the",
+   "start": 52.781,
+   "end": 52.861
+  },
+  {
+   "word": "front",
+   "start": 52.922,
+   "end": 53.122
+  },
+  {
+   "word": "door.",
+   "start": 53.162,
+   "end": 53.423
+  },
+  {
+   "word": "And",
+   "start": 53.823,
+   "end": 53.924
+  },
+  {
+   "word": "sits.",
+   "start": 54.024,
+   "end": 54.345
+  },
+  {
+   "word": "Waiting.",
+   "start": 54.906,
+   "end": 55.246
+  },
+  {
+   "word": "Do",
+   "start": 55.668,
+   "end": 55.769
+  },
+  {
+   "word": "you",
+   "start": 55.809,
+   "end": 55.909
+  },
+  {
+   "word": "call",
+   "start": 55.949,
+   "end": 56.169
+  },
+  {
+   "word": "Sam",
+   "start": 56.23,
+   "end": 56.51
+  },
+  {
+   "word": "right",
+   "start": 56.63,
+   "end": 56.831
+  },
+  {
+   "word": "now,",
+   "start": 56.891,
+   "end": 57.152
+  },
+  {
+   "word": "or",
+   "start": 57.472,
+   "end": 57.573
+  },
+  {
+   "word": "text",
+   "start": 57.633,
+   "end": 57.913
+  },
+  {
+   "word": "back",
+   "start": 57.973,
+   "end": 58.254
+  },
+  {
+   "word": "and",
+   "start": 58.354,
+   "end": 58.434
+  },
+  {
+   "word": "break",
+   "start": 58.495,
+   "end": 58.735
+  },
+  {
+   "word": "rule",
+   "start": 58.795,
+   "end": 59.016
+  },
+  {
+   "word": "one?",
+   "start": 59.176,
+   "end": 59.316
+  },
+  {
+   "word": "Vote.",
+   "start": 59.777,
+   "end": 60.058
+  },
+  {
+   "word": "Most",
+   "start": 60.479,
+   "end": 60.699
+  },
+  {
+   "word": "votes",
+   "start": 60.76,
+   "end": 61.0
+  },
+  {
+   "word": "decide",
+   "start": 61.06,
+   "end": 61.521
+  },
+  {
+   "word": "Day",
+   "start": 62.062,
+   "end": 62.263
+  },
+  {
+   "word": "4.",
+   "start": 62.383,
+   "end": 62.523
+  }
+ ]
+}

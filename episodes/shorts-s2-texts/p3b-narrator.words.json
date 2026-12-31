@@ -1,0 +1,953 @@
+{
+  "text": "Most of you said, lie and delete everything. So you lie. Sam doesn't laugh. 11.58 PM Rule 3. You delete them. One by one. The cup, the keys, the bus, Maple Street. 11.59. The last one's gone. The phone goes quiet. Midnight. Buzz, not tomorrow, not the day after. Sam's number, dated tomorrow. You scroll up. Sam's last real text was at 912, just okay. Since then, nothing. Sam's texts just stop. Buzz, the day after, 1%. You never saw a photo, but it's back in your trash folder. Our bus at Maple Street. The number on the front says 40. Our bus is the 14. This kid walks to the front door and sits, waiting. Do you call Sam right now or text back and break Rule 1? Vote. Most votes decide. Day 4.",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.171,
+      "end": 3.054,
+      "text": "Most of you said, lie and delete everything."
+    },
+    {
+      "start": 3.675,
+      "end": 4.315,
+      "text": "So you lie."
+    },
+    {
+      "start": 5.116,
+      "end": 7.058,
+      "text": "Sam doesn't laugh."
+    },
+    {
+      "start": 7.078,
+      "end": 9.261,
+      "text": "11.58 PM Rule 3."
+    },
+    {
+      "start": 9.761,
+      "end": 10.462,
+      "text": "You delete them."
+    },
+    {
+      "start": 11.042,
+      "end": 11.943,
+      "text": "One by one."
+    },
+    {
+      "start": 12.484,
+      "end": 16.828,
+      "text": "The cup, the keys, the bus, Maple Street."
+    },
+    {
+      "start": 16.848,
+      "end": 17.509,
+      "text": "11.59."
+    },
+    {
+      "start": 18.09,
+      "end": 19.051,
+      "text": "The last one's gone."
+    },
+    {
+      "start": 19.611,
+      "end": 20.813,
+      "text": "The phone goes quiet."
+    },
+    {
+      "start": 21.413,
+      "end": 21.834,
+      "text": "Midnight."
+    },
+    {
+      "start": 22.414,
+      "end": 25.295,
+      "text": "Buzz, not tomorrow, not the day after."
+    },
+    {
+      "start": 25.836,
+      "end": 28.397,
+      "text": "Sam's number, dated tomorrow."
+    },
+    {
+      "start": 28.857,
+      "end": 29.538,
+      "text": "You scroll up."
+    },
+    {
+      "start": 30.078,
+      "end": 33.8,
+      "text": "Sam's last real text was at 912, just okay."
+    },
+    {
+      "start": 34.26,
+      "end": 35.64,
+      "text": "Since then, nothing."
+    },
+    {
+      "start": 36.181,
+      "end": 38.262,
+      "text": "Sam's texts just stop."
+    },
+    {
+      "start": 38.822,
+      "end": 41.723,
+      "text": "Buzz, the day after, 1%."
+    },
+    {
+      "start": 42.204,
+      "end": 45.285,
+      "text": "You never saw a photo, but it's back in your trash folder."
+    },
+    {
+      "start": 45.685,
+      "end": 47.226,
+      "text": "Our bus at Maple Street."
+    },
+    {
+      "start": 47.606,
+      "end": 49.467,
+      "text": "The number on the front says 40."
+    },
+    {
+      "start": 49.987,
+      "end": 51.008,
+      "text": "Our bus is the 14."
+    },
+    {
+      "start": 51.969,
+      "end": 55.257,
+      "text": "This kid walks to the front door and sits, waiting."
+    },
+    {
+      "start": 55.678,
+      "end": 59.326,
+      "text": "Do you call Sam right now or text back and break Rule 1?"
+    },
+    {
+      "start": 59.787,
+      "end": 60.068,
+      "text": "Vote."
+    },
+    {
+      "start": 60.469,
+      "end": 61.552,
+      "text": "Most votes decide."
+    },
+    {
+      "start": 62.073,
+      "end": 62.534,
+      "text": "Day 4."
+    }
+  ],
+  "words": [
+    {
+      "word": "Most",
+      "start": 0.171,
+      "end": 0.431,
+      "score": 0.744
+    },
+    {
+      "word": "of",
+      "start": 0.471,
+      "end": 0.532,
+      "score": 0.951
+    },
+    {
+      "word": "you",
+      "start": 0.572,
+      "end": 0.692,
+      "score": 0.842
+    },
+    {
+      "word": "said,",
+      "start": 0.752,
+      "end": 1.072,
+      "score": 0.819
+    },
+    {
+      "word": "lie",
+      "start": 1.452,
+      "end": 1.773,
+      "score": 0.73
+    },
+    {
+      "word": "and",
+      "start": 1.893,
+      "end": 1.973,
+      "score": 0.884
+    },
+    {
+      "word": "delete",
+      "start": 2.033,
+      "end": 2.393,
+      "score": 0.796
+    },
+    {
+      "word": "everything.",
+      "start": 2.574,
+      "end": 3.054,
+      "score": 0.826
+    },
+    {
+      "word": "So",
+      "start": 3.675,
+      "end": 3.835,
+      "score": 0.742
+    },
+    {
+      "word": "you",
+      "start": 3.855,
+      "end": 3.975,
+      "score": 0.666
+    },
+    {
+      "word": "lie.",
+      "start": 4.035,
+      "end": 4.315,
+      "score": 0.783
+    },
+    {
+      "word": "Sam",
+      "start": 5.116,
+      "end": 5.377,
+      "score": 0.925
+    },
+    {
+      "word": "doesn't",
+      "start": 5.417,
+      "end": 5.677,
+      "score": 0.824
+    },
+    {
+      "word": "laugh.",
+      "start": 5.737,
+      "end": 7.058,
+      "score": 0.742
+    },
+    {
+      "word": "11.58",
+      "start": 7.078,
+      "end": 7.599,
+      "score": 0.595
+    },
+    {
+      "word": "PM",
+      "start": 7.659,
+      "end": 8.059,
+      "score": 0.671
+    },
+    {
+      "word": "Rule",
+      "start": 8.62,
+      "end": 8.86,
+      "score": 0.672
+    },
+    {
+      "word": "3.",
+      "start": 9.221,
+      "end": 9.261,
+      "score": 1.0
+    },
+    {
+      "word": "You",
+      "start": 9.761,
+      "end": 9.901,
+      "score": 0.949
+    },
+    {
+      "word": "delete",
+      "start": 9.941,
+      "end": 10.262,
+      "score": 0.821
+    },
+    {
+      "word": "them.",
+      "start": 10.302,
+      "end": 10.462,
+      "score": 0.98
+    },
+    {
+      "word": "One",
+      "start": 11.042,
+      "end": 11.183,
+      "score": 0.726
+    },
+    {
+      "word": "by",
+      "start": 11.443,
+      "end": 11.603,
+      "score": 0.828
+    },
+    {
+      "word": "one.",
+      "start": 11.803,
+      "end": 11.943,
+      "score": 0.727
+    },
+    {
+      "word": "The",
+      "start": 12.484,
+      "end": 12.584,
+      "score": 0.852
+    },
+    {
+      "word": "cup,",
+      "start": 12.624,
+      "end": 12.884,
+      "score": 0.948
+    },
+    {
+      "word": "the",
+      "start": 13.285,
+      "end": 13.365,
+      "score": 0.998
+    },
+    {
+      "word": "keys,",
+      "start": 13.425,
+      "end": 13.825,
+      "score": 0.872
+    },
+    {
+      "word": "the",
+      "start": 14.206,
+      "end": 14.286,
+      "score": 0.881
+    },
+    {
+      "word": "bus,",
+      "start": 14.346,
+      "end": 14.666,
+      "score": 0.868
+    },
+    {
+      "word": "Maple",
+      "start": 15.207,
+      "end": 15.527,
+      "score": 0.837
+    },
+    {
+      "word": "Street.",
+      "start": 15.567,
+      "end": 16.828,
+      "score": 0.851
+    },
+    {
+      "word": "11.59.",
+      "start": 16.848,
+      "end": 17.509,
+      "score": 0.752
+    },
+    {
+      "word": "The",
+      "start": 18.09,
+      "end": 18.19,
+      "score": 0.741
+    },
+    {
+      "word": "last",
+      "start": 18.23,
+      "end": 18.45,
+      "score": 0.894
+    },
+    {
+      "word": "one's",
+      "start": 18.55,
+      "end": 18.71,
+      "score": 0.734
+    },
+    {
+      "word": "gone.",
+      "start": 18.75,
+      "end": 19.051,
+      "score": 0.871
+    },
+    {
+      "word": "The",
+      "start": 19.611,
+      "end": 19.711,
+      "score": 0.935
+    },
+    {
+      "word": "phone",
+      "start": 19.772,
+      "end": 20.052,
+      "score": 0.908
+    },
+    {
+      "word": "goes",
+      "start": 20.092,
+      "end": 20.292,
+      "score": 0.651
+    },
+    {
+      "word": "quiet.",
+      "start": 20.412,
+      "end": 20.813,
+      "score": 0.911
+    },
+    {
+      "word": "Midnight.",
+      "start": 21.413,
+      "end": 21.834,
+      "score": 0.81
+    },
+    {
+      "word": "Buzz,",
+      "start": 22.414,
+      "end": 22.794,
+      "score": 0.967
+    },
+    {
+      "word": "not",
+      "start": 23.415,
+      "end": 23.575,
+      "score": 0.783
+    },
+    {
+      "word": "tomorrow,",
+      "start": 23.615,
+      "end": 24.095,
+      "score": 0.834
+    },
+    {
+      "word": "not",
+      "start": 24.435,
+      "end": 24.595,
+      "score": 0.775
+    },
+    {
+      "word": "the",
+      "start": 24.635,
+      "end": 24.715,
+      "score": 0.846
+    },
+    {
+      "word": "day",
+      "start": 24.755,
+      "end": 24.875,
+      "score": 0.999
+    },
+    {
+      "word": "after.",
+      "start": 24.995,
+      "end": 25.295,
+      "score": 0.757
+    },
+    {
+      "word": "Sam's",
+      "start": 25.836,
+      "end": 26.216,
+      "score": 0.754
+    },
+    {
+      "word": "number,",
+      "start": 26.276,
+      "end": 26.596,
+      "score": 0.928
+    },
+    {
+      "word": "dated",
+      "start": 27.096,
+      "end": 27.437,
+      "score": 0.898
+    },
+    {
+      "word": "tomorrow.",
+      "start": 27.877,
+      "end": 28.397,
+      "score": 0.878
+    },
+    {
+      "word": "You",
+      "start": 28.857,
+      "end": 28.997,
+      "score": 0.978
+    },
+    {
+      "word": "scroll",
+      "start": 29.037,
+      "end": 29.337,
+      "score": 0.88
+    },
+    {
+      "word": "up.",
+      "start": 29.437,
+      "end": 29.538,
+      "score": 0.974
+    },
+    {
+      "word": "Sam's",
+      "start": 30.078,
+      "end": 30.418,
+      "score": 0.774
+    },
+    {
+      "word": "last",
+      "start": 30.478,
+      "end": 30.738,
+      "score": 0.853
+    },
+    {
+      "word": "real",
+      "start": 30.798,
+      "end": 30.998,
+      "score": 0.744
+    },
+    {
+      "word": "text",
+      "start": 31.038,
+      "end": 31.378,
+      "score": 0.896
+    },
+    {
+      "word": "was",
+      "start": 31.418,
+      "end": 31.558,
+      "score": 0.735
+    },
+    {
+      "word": "at",
+      "start": 31.598,
+      "end": 31.659,
+      "score": 0.81
+    },
+    {
+      "word": "912,",
+      "start": 31.679,
+      "end": 32.359,
+      "score": 0.643
+    },
+    {
+      "word": "just",
+      "start": 32.699,
+      "end": 32.959,
+      "score": 0.708
+    },
+    {
+      "word": "okay.",
+      "start": 33.439,
+      "end": 33.8,
+      "score": 0.794
+    },
+    {
+      "word": "Since",
+      "start": 34.26,
+      "end": 34.48,
+      "score": 0.852
+    },
+    {
+      "word": "then,",
+      "start": 34.54,
+      "end": 34.76,
+      "score": 0.942
+    },
+    {
+      "word": "nothing.",
+      "start": 35.28,
+      "end": 35.64,
+      "score": 0.868
+    },
+    {
+      "word": "Sam's",
+      "start": 36.181,
+      "end": 36.501,
+      "score": 0.851
+    },
+    {
+      "word": "texts",
+      "start": 36.581,
+      "end": 37.041,
+      "score": 0.846
+    },
+    {
+      "word": "just",
+      "start": 37.161,
+      "end": 37.401,
+      "score": 0.894
+    },
+    {
+      "word": "stop.",
+      "start": 37.861,
+      "end": 38.262,
+      "score": 0.881
+    },
+    {
+      "word": "Buzz,",
+      "start": 38.822,
+      "end": 39.202,
+      "score": 0.965
+    },
+    {
+      "word": "the",
+      "start": 39.762,
+      "end": 39.862,
+      "score": 0.89
+    },
+    {
+      "word": "day",
+      "start": 39.902,
+      "end": 40.103,
+      "score": 0.759
+    },
+    {
+      "word": "after,",
+      "start": 40.223,
+      "end": 40.523,
+      "score": 0.796
+    },
+    {
+      "word": "1%.",
+      "start": 41.063,
+      "end": 41.723,
+      "score": 0.681
+    },
+    {
+      "word": "You",
+      "start": 42.204,
+      "end": 42.324,
+      "score": 0.999
+    },
+    {
+      "word": "never",
+      "start": 42.364,
+      "end": 42.564,
+      "score": 0.815
+    },
+    {
+      "word": "saw",
+      "start": 42.624,
+      "end": 42.824,
+      "score": 0.632
+    },
+    {
+      "word": "a",
+      "start": 42.864,
+      "end": 42.884,
+      "score": 0.631
+    },
+    {
+      "word": "photo,",
+      "start": 42.964,
+      "end": 43.364,
+      "score": 0.944
+    },
+    {
+      "word": "but",
+      "start": 43.644,
+      "end": 43.824,
+      "score": 0.747
+    },
+    {
+      "word": "it's",
+      "start": 43.944,
+      "end": 44.084,
+      "score": 0.769
+    },
+    {
+      "word": "back",
+      "start": 44.124,
+      "end": 44.305,
+      "score": 0.875
+    },
+    {
+      "word": "in",
+      "start": 44.345,
+      "end": 44.405,
+      "score": 0.75
+    },
+    {
+      "word": "your",
+      "start": 44.425,
+      "end": 44.565,
+      "score": 0.86
+    },
+    {
+      "word": "trash",
+      "start": 44.605,
+      "end": 44.845,
+      "score": 0.924
+    },
+    {
+      "word": "folder.",
+      "start": 44.925,
+      "end": 45.285,
+      "score": 0.875
+    },
+    {
+      "word": "Our",
+      "start": 45.685,
+      "end": 45.805,
+      "score": 0.889
+    },
+    {
+      "word": "bus",
+      "start": 45.845,
+      "end": 46.185,
+      "score": 0.871
+    },
+    {
+      "word": "at",
+      "start": 46.466,
+      "end": 46.546,
+      "score": 0.739
+    },
+    {
+      "word": "Maple",
+      "start": 46.586,
+      "end": 46.886,
+      "score": 0.856
+    },
+    {
+      "word": "Street.",
+      "start": 46.926,
+      "end": 47.226,
+      "score": 0.865
+    },
+    {
+      "word": "The",
+      "start": 47.606,
+      "end": 47.706,
+      "score": 0.95
+    },
+    {
+      "word": "number",
+      "start": 47.766,
+      "end": 48.026,
+      "score": 0.861
+    },
+    {
+      "word": "on",
+      "start": 48.066,
+      "end": 48.146,
+      "score": 0.833
+    },
+    {
+      "word": "the",
+      "start": 48.166,
+      "end": 48.246,
+      "score": 0.829
+    },
+    {
+      "word": "front",
+      "start": 48.326,
+      "end": 48.667,
+      "score": 0.792
+    },
+    {
+      "word": "says",
+      "start": 48.727,
+      "end": 48.927,
+      "score": 0.843
+    },
+    {
+      "word": "40.",
+      "start": 48.947,
+      "end": 49.467,
+      "score": 0.878
+    },
+    {
+      "word": "Our",
+      "start": 49.987,
+      "end": 50.107,
+      "score": 0.919
+    },
+    {
+      "word": "bus",
+      "start": 50.167,
+      "end": 50.467,
+      "score": 0.895
+    },
+    {
+      "word": "is",
+      "start": 50.648,
+      "end": 50.748,
+      "score": 0.655
+    },
+    {
+      "word": "the",
+      "start": 50.788,
+      "end": 50.848,
+      "score": 0.848
+    },
+    {
+      "word": "14.",
+      "start": 50.868,
+      "end": 51.008,
+      "score": 0.944
+    },
+    {
+      "word": "This",
+      "start": 51.969,
+      "end": 52.089,
+      "score": 0.6
+    },
+    {
+      "word": "kid",
+      "start": 52.149,
+      "end": 52.33,
+      "score": 0.45
+    },
+    {
+      "word": "walks",
+      "start": 52.37,
+      "end": 52.61,
+      "score": 0.952
+    },
+    {
+      "word": "to",
+      "start": 52.67,
+      "end": 52.751,
+      "score": 0.993
+    },
+    {
+      "word": "the",
+      "start": 52.791,
+      "end": 52.871,
+      "score": 0.834
+    },
+    {
+      "word": "front",
+      "start": 52.911,
+      "end": 53.131,
+      "score": 0.827
+    },
+    {
+      "word": "door",
+      "start": 53.172,
+      "end": 53.412,
+      "score": 0.656
+    },
+    {
+      "word": "and",
+      "start": 53.833,
+      "end": 53.933,
+      "score": 0.686
+    },
+    {
+      "word": "sits,",
+      "start": 54.014,
+      "end": 54.334,
+      "score": 0.941
+    },
+    {
+      "word": "waiting.",
+      "start": 54.916,
+      "end": 55.257,
+      "score": 0.909
+    },
+    {
+      "word": "Do",
+      "start": 55.678,
+      "end": 55.778,
+      "score": 0.988
+    },
+    {
+      "word": "you",
+      "start": 55.818,
+      "end": 55.918,
+      "score": 0.995
+    },
+    {
+      "word": "call",
+      "start": 55.978,
+      "end": 56.179,
+      "score": 0.87
+    },
+    {
+      "word": "Sam",
+      "start": 56.239,
+      "end": 56.52,
+      "score": 0.898
+    },
+    {
+      "word": "right",
+      "start": 56.64,
+      "end": 56.84,
+      "score": 0.849
+    },
+    {
+      "word": "now",
+      "start": 56.9,
+      "end": 57.141,
+      "score": 0.916
+    },
+    {
+      "word": "or",
+      "start": 57.482,
+      "end": 57.582,
+      "score": 0.595
+    },
+    {
+      "word": "text",
+      "start": 57.642,
+      "end": 57.923,
+      "score": 0.952
+    },
+    {
+      "word": "back",
+      "start": 57.983,
+      "end": 58.264,
+      "score": 0.944
+    },
+    {
+      "word": "and",
+      "start": 58.364,
+      "end": 58.444,
+      "score": 0.916
+    },
+    {
+      "word": "break",
+      "start": 58.504,
+      "end": 58.745,
+      "score": 0.9
+    },
+    {
+      "word": "Rule",
+      "start": 58.805,
+      "end": 59.026,
+      "score": 0.792
+    },
+    {
+      "word": "1?",
+      "start": 59.186,
+      "end": 59.326,
+      "score": 0.594
+    },
+    {
+      "word": "Vote.",
+      "start": 59.787,
+      "end": 60.068,
+      "score": 0.933
+    },
+    {
+      "word": "Most",
+      "start": 60.469,
+      "end": 60.71,
+      "score": 0.814
+    },
+    {
+      "word": "votes",
+      "start": 60.77,
+      "end": 61.01,
+      "score": 0.927
+    },
+    {
+      "word": "decide.",
+      "start": 61.07,
+      "end": 61.552,
+      "score": 0.894
+    },
+    {
+      "word": "Day",
+      "start": 62.073,
+      "end": 62.273,
+      "score": 0.985
+    },
+    {
+      "word": "4.",
+      "start": 62.394,
+      "end": 62.534,
+      "score": 1.0
+    }
+  ]
+}

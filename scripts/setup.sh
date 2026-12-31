@@ -25,7 +25,9 @@ mkdir -p ~/.claude/youtube && cp voice.md ~/.claude/youtube/voice.md
 apt-get install -y -qq libpango1.0-dev libcairo2-dev pkg-config xvfb libgl1-mesa-dri >/dev/null 2>&1 || true
 if [ ! -x .venv-tools/bin/python ]; then
   uv venv --python 3.12 .venv-tools
-  VIRTUAL_ENV="$PWD/.venv-tools" uv pip install librosa manimgl "setuptools<81"
+  VIRTUAL_ENV="$PWD/.venv-tools" uv pip install librosa soundfile scipy "setuptools<81"
+  # ManimGL needs the Cairo/Pango system libraries; skip it (don't abort setup) when they are missing
+  VIRTUAL_ENV="$PWD/.venv-tools" uv pip install manimgl || echo "ManimGL skipped (needs libpango1.0-dev)"
 fi
 # Video ShotCraft skill (~100 MB of shot recipes and demos, kept out of Git, pinned commit)
 if [ ! -d .agents/skills/video-shotcraft ]; then

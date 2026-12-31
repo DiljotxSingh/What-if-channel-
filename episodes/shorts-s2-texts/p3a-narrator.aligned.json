@@ -1,0 +1,673 @@
+{
+ "text": "Most of you said: tell Sam the truth. So you do. Rule two, broken. You hand Sam your phone. Sam scrolls. Laughs. Then stops laughing. You don't know. Buzz. Tomorrow. Three-fourteen a.m. The day after. One percent battery. Morning. The bus. Sam is quiet. Then Sam holds out a phone. A text. From Sam's own number. Dated: tomorrow. Two phones. Two tomorrows. And they don't agree. That night you text Sam: \"You okay?\" Delivered. Not read. Nine p.m. Ten. Midnight. Sam's texts just... stop. Then a photo arrives. From tomorrow. Our bus, at the Maple Street stop. But the number on the front says forty. Our bus is the fourteen. Do you trust Sam's phone, or yours? Vote. Most votes decide Day 4.",
+ "language": "en",
+ "segments": [
+  {
+   "start": 0.001,
+   "end": 5.983,
+   "text": "Most of you said: tell Sam the truth. So you do. Rule two, broken."
+  },
+  {
+   "start": 6.164,
+   "end": 12.126,
+   "text": "You hand Sam your phone. Sam scrolls. Laughs. Then stops laughing."
+  },
+  {
+   "start": 12.306,
+   "end": 13.266,
+   "text": "You don't know."
+  },
+  {
+   "start": 13.387,
+   "end": 15.767,
+   "text": "Buzz. Tomorrow."
+  },
+  {
+   "start": 15.767,
+   "end": 18.649,
+   "text": "Three-fourteen a.m. The day after. One percent battery."
+  },
+  {
+   "start": 19.509,
+   "end": 28.98,
+   "text": "Morning. The bus. Sam is quiet. Then Sam holds out a phone. A text. From Sam's own number. Dated: tomorrow."
+  },
+  {
+   "start": 29.02,
+   "end": 32.624,
+   "text": "Two phones. Two tomorrows. And they don't agree."
+  },
+  {
+   "start": 32.724,
+   "end": 42.527,
+   "text": "That night you text Sam: \"You okay?\" Delivered. Not read. Nine p.m. Ten. Midnight. Sam's texts just... stop."
+  },
+  {
+   "start": 42.628,
+   "end": 51.483,
+   "text": "Then a photo arrives. From tomorrow. Our bus, at the Maple Street stop. But the number on the front says forty. Our bus is the fourteen."
+  },
+  {
+   "start": 51.524,
+   "end": 57.574,
+   "text": "Do you trust Sam's phone, or yours? Vote. Most votes decide Day 4."
+  }
+ ],
+ "words": [
+  {
+   "word": "Most",
+   "start": 0.162,
+   "end": 0.402
+  },
+  {
+   "word": "of",
+   "start": 0.443,
+   "end": 0.503
+  },
+  {
+   "word": "you",
+   "start": 0.543,
+   "end": 0.663
+  },
+  {
+   "word": "said:",
+   "start": 0.724,
+   "end": 0.985
+  },
+  {
+   "word": "tell",
+   "start": 1.386,
+   "end": 1.627
+  },
+  {
+   "word": "Sam",
+   "start": 1.707,
+   "end": 1.948
+  },
+  {
+   "word": "the",
+   "start": 1.988,
+   "end": 2.089
+  },
+  {
+   "word": "truth.",
+   "start": 2.149,
+   "end": 2.47
+  },
+  {
+   "word": "So",
+   "start": 3.072,
+   "end": 3.233
+  },
+  {
+   "word": "you",
+   "start": 3.273,
+   "end": 3.414
+  },
+  {
+   "word": "do.",
+   "start": 3.474,
+   "end": 3.715
+  },
+  {
+   "word": "Rule",
+   "start": 4.317,
+   "end": 4.558
+  },
+  {
+   "word": "two,",
+   "start": 4.598,
+   "end": 4.879
+  },
+  {
+   "word": "broken.",
+   "start": 5.3,
+   "end": 5.682
+  },
+  {
+   "word": "You",
+   "start": 6.305,
+   "end": 6.445
+  },
+  {
+   "word": "hand",
+   "start": 6.485,
+   "end": 6.726
+  },
+  {
+   "word": "Sam",
+   "start": 6.786,
+   "end": 7.047
+  },
+  {
+   "word": "your",
+   "start": 7.067,
+   "end": 7.208
+  },
+  {
+   "word": "phone.",
+   "start": 7.248,
+   "end": 7.569
+  },
+  {
+   "word": "Sam",
+   "start": 8.191,
+   "end": 8.473
+  },
+  {
+   "word": "scrolls.",
+   "start": 8.493,
+   "end": 8.954
+  },
+  {
+   "word": "Laughs.",
+   "start": 9.516,
+   "end": 9.878
+  },
+  {
+   "word": "Then",
+   "start": 10.52,
+   "end": 10.781
+  },
+  {
+   "word": "stops",
+   "start": 10.962,
+   "end": 11.363
+  },
+  {
+   "word": "laughing.",
+   "start": 11.464,
+   "end": 11.865
+  },
+  {
+   "word": "You",
+   "start": 12.469,
+   "end": 12.572
+  },
+  {
+   "word": "don't",
+   "start": 12.612,
+   "end": 12.776
+  },
+  {
+   "word": "know.",
+   "start": 12.817,
+   "end": 13.0
+  },
+  {
+   "word": "Buzz.",
+   "start": 13.528,
+   "end": 13.911
+  },
+  {
+   "word": "Tomorrow.",
+   "start": 14.395,
+   "end": 14.88
+  },
+  {
+   "word": "Three-fourteen",
+   "start": 15.787,
+   "end": 16.069
+  },
+  {
+   "word": "a.m.",
+   "start": 16.17,
+   "end": 16.493
+  },
+  {
+   "word": "The",
+   "start": 16.996,
+   "end": 17.097
+  },
+  {
+   "word": "day",
+   "start": 17.137,
+   "end": 17.299
+  },
+  {
+   "word": "after.",
+   "start": 17.42,
+   "end": 17.682
+  },
+  {
+   "word": "One",
+   "start": 17.702,
+   "end": 17.762
+  },
+  {
+   "word": "percent",
+   "start": 18.206,
+   "end": 18.347
+  },
+  {
+   "word": "battery.",
+   "start": 18.387,
+   "end": 18.548
+  },
+  {
+   "word": "Morning.",
+   "start": 19.649,
+   "end": 20.01
+  },
+  {
+   "word": "The",
+   "start": 20.49,
+   "end": 20.59
+  },
+  {
+   "word": "bus.",
+   "start": 20.63,
+   "end": 20.931
+  },
+  {
+   "word": "Sam",
+   "start": 21.531,
+   "end": 21.772
+  },
+  {
+   "word": "is",
+   "start": 21.812,
+   "end": 21.912
+  },
+  {
+   "word": "quiet.",
+   "start": 21.972,
+   "end": 22.392
+  },
+  {
+   "word": "Then",
+   "start": 22.793,
+   "end": 23.053
+  },
+  {
+   "word": "Sam",
+   "start": 23.253,
+   "end": 23.514
+  },
+  {
+   "word": "holds",
+   "start": 23.554,
+   "end": 23.774
+  },
+  {
+   "word": "out",
+   "start": 23.834,
+   "end": 23.934
+  },
+  {
+   "word": "a",
+   "start": 23.954,
+   "end": 23.994
+  },
+  {
+   "word": "phone.",
+   "start": 24.054,
+   "end": 24.395
+  },
+  {
+   "word": "A",
+   "start": 24.855,
+   "end": 24.875
+  },
+  {
+   "word": "text.",
+   "start": 24.955,
+   "end": 25.356
+  },
+  {
+   "word": "From",
+   "start": 25.716,
+   "end": 25.876
+  },
+  {
+   "word": "Sam's",
+   "start": 25.956,
+   "end": 26.317
+  },
+  {
+   "word": "own",
+   "start": 26.437,
+   "end": 26.577
+  },
+  {
+   "word": "number.",
+   "start": 26.657,
+   "end": 26.998
+  },
+  {
+   "word": "Dated:",
+   "start": 27.398,
+   "end": 27.799
+  },
+  {
+   "word": "tomorrow.",
+   "start": 28.159,
+   "end": 28.68
+  },
+  {
+   "word": "Two",
+   "start": 29.161,
+   "end": 29.382
+  },
+  {
+   "word": "phones.",
+   "start": 29.443,
+   "end": 29.866
+  },
+  {
+   "word": "Two",
+   "start": 30.309,
+   "end": 30.53
+  },
+  {
+   "word": "tomorrows.",
+   "start": 30.57,
+   "end": 31.154
+  },
+  {
+   "word": "And",
+   "start": 31.537,
+   "end": 31.617
+  },
+  {
+   "word": "they",
+   "start": 31.658,
+   "end": 31.778
+  },
+  {
+   "word": "don't",
+   "start": 31.819,
+   "end": 32.04
+  },
+  {
+   "word": "agree.",
+   "start": 32.08,
+   "end": 32.322
+  },
+  {
+   "word": "That",
+   "start": 32.844,
+   "end": 33.025
+  },
+  {
+   "word": "night",
+   "start": 33.105,
+   "end": 33.265
+  },
+  {
+   "word": "you",
+   "start": 33.305,
+   "end": 33.446
+  },
+  {
+   "word": "text",
+   "start": 33.486,
+   "end": 33.766
+  },
+  {
+   "word": "Sam:",
+   "start": 33.827,
+   "end": 34.147
+  },
+  {
+   "word": "\"You",
+   "start": 34.167,
+   "end": 34.769
+  },
+  {
+   "word": "okay?\"",
+   "start": 34.789,
+   "end": 35.049
+  },
+  {
+   "word": "Delivered.",
+   "start": 35.511,
+   "end": 35.972
+  },
+  {
+   "word": "Not",
+   "start": 36.393,
+   "end": 36.593
+  },
+  {
+   "word": "read.",
+   "start": 36.653,
+   "end": 36.874
+  },
+  {
+   "word": "Nine",
+   "start": 37.395,
+   "end": 37.636
+  },
+  {
+   "word": "p.m.",
+   "start": 37.696,
+   "end": 38.157
+  },
+  {
+   "word": "Ten.",
+   "start": 38.558,
+   "end": 38.878
+  },
+  {
+   "word": "Midnight.",
+   "start": 39.4,
+   "end": 39.821
+  },
+  {
+   "word": "Sam's",
+   "start": 40.322,
+   "end": 40.683
+  },
+  {
+   "word": "texts",
+   "start": 40.723,
+   "end": 41.164
+  },
+  {
+   "word": "just...",
+   "start": 41.264,
+   "end": 41.505
+  },
+  {
+   "word": "stop.",
+   "start": 41.885,
+   "end": 42.286
+  },
+  {
+   "word": "Then",
+   "start": 42.788,
+   "end": 42.929
+  },
+  {
+   "word": "a",
+   "start": 42.969,
+   "end": 42.989
+  },
+  {
+   "word": "photo",
+   "start": 43.069,
+   "end": 43.389
+  },
+  {
+   "word": "arrives.",
+   "start": 43.449,
+   "end": 43.85
+  },
+  {
+   "word": "From",
+   "start": 44.151,
+   "end": 44.311
+  },
+  {
+   "word": "tomorrow.",
+   "start": 44.351,
+   "end": 44.852
+  },
+  {
+   "word": "Our",
+   "start": 45.272,
+   "end": 45.393
+  },
+  {
+   "word": "bus,",
+   "start": 45.453,
+   "end": 45.733
+  },
+  {
+   "word": "at",
+   "start": 45.934,
+   "end": 45.994
+  },
+  {
+   "word": "the",
+   "start": 46.034,
+   "end": 46.094
+  },
+  {
+   "word": "Maple",
+   "start": 46.134,
+   "end": 46.414
+  },
+  {
+   "word": "Street",
+   "start": 46.434,
+   "end": 46.695
+  },
+  {
+   "word": "stop.",
+   "start": 46.735,
+   "end": 47.055
+  },
+  {
+   "word": "But",
+   "start": 47.416,
+   "end": 47.556
+  },
+  {
+   "word": "the",
+   "start": 47.596,
+   "end": 47.697
+  },
+  {
+   "word": "number",
+   "start": 47.757,
+   "end": 48.017
+  },
+  {
+   "word": "on",
+   "start": 48.077,
+   "end": 48.137
+  },
+  {
+   "word": "the",
+   "start": 48.177,
+   "end": 48.238
+  },
+  {
+   "word": "front",
+   "start": 48.338,
+   "end": 48.658
+  },
+  {
+   "word": "says",
+   "start": 48.738,
+   "end": 48.959
+  },
+  {
+   "word": "forty.",
+   "start": 49.119,
+   "end": 49.52
+  },
+  {
+   "word": "Our",
+   "start": 50.0,
+   "end": 50.081
+  },
+  {
+   "word": "bus",
+   "start": 50.141,
+   "end": 50.341
+  },
+  {
+   "word": "is",
+   "start": 50.401,
+   "end": 50.501
+  },
+  {
+   "word": "the",
+   "start": 50.521,
+   "end": 50.581
+  },
+  {
+   "word": "fourteen.",
+   "start": 50.642,
+   "end": 51.142
+  },
+  {
+   "word": "Do",
+   "start": 51.664,
+   "end": 51.764
+  },
+  {
+   "word": "you",
+   "start": 51.804,
+   "end": 51.905
+  },
+  {
+   "word": "trust",
+   "start": 51.965,
+   "end": 52.225
+  },
+  {
+   "word": "Sam's",
+   "start": 52.385,
+   "end": 52.726
+  },
+  {
+   "word": "phone,",
+   "start": 52.786,
+   "end": 53.087
+  },
+  {
+   "word": "or",
+   "start": 53.407,
+   "end": 53.487
+  },
+  {
+   "word": "yours?",
+   "start": 53.547,
+   "end": 53.908
+  },
+  {
+   "word": "Vote.",
+   "start": 54.469,
+   "end": 54.749
+  },
+  {
+   "word": "Most",
+   "start": 55.19,
+   "end": 55.43
+  },
+  {
+   "word": "votes",
+   "start": 55.491,
+   "end": 55.751
+  },
+  {
+   "word": "decide",
+   "start": 55.811,
+   "end": 56.292
+  },
+  {
+   "word": "Day",
+   "start": 56.773,
+   "end": 56.953
+  },
+  {
+   "word": "4.",
+   "start": 56.973,
+   "end": 57.093
+  }
+ ]
+}
